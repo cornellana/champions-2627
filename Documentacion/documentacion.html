@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Champions · documentación</title>
+<style>
+@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+body { font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; color:#1d1d24; font-size: 10.2pt; line-height: 1.45; }
+h1 { font-size: 30pt; margin: 0 0 4px; letter-spacing: -0.5px; }
+h2 { font-size: 15pt; margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #2b2f6b; color:#2b2f6b; page-break-after: avoid; }
+h3 { font-size: 11.5pt; margin: 14px 0 4px; page-break-after: avoid; }
+.portada { background: linear-gradient(135deg,#090b24,#1b1f55 60%,#3a1c4f); color:#fff; padding: 34px 30px; border-radius: 14px; display:flex; gap:26px; align-items:center; }
+.portada img { width: 120px; height:120px; }
+.portada p { color:#c9cbf0; margin: 6px 0 0; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 9.4pt; page-break-inside: auto; }
+th, td { border-bottom: 1px solid #dfe0ea; text-align: left; padding: 4px 6px; vertical-align: top; }
+th { background: #eef0fa; color:#2b2f6b; }
+tr { page-break-inside: avoid; }
+code, .mono { font-family: Menlo, "SF Mono", monospace; font-size: 8.8pt; background:#f3f3f7; padding: 0 3px; border-radius: 3px; }
+pre { font-family: Menlo, monospace; font-size: 8.5pt; background:#f3f3f7; padding: 8px 10px; border-radius: 6px; white-space: pre-wrap; }
+.nota { background:#fff7e6; border-left: 4px solid #f0a020; padding: 6px 10px; margin: 8px 0; }
+.fotos { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 8px 0; }
+.fotos figure { margin:0; } .fotos img { width:100%; border-radius:6px; } figcaption { font-size: 8.5pt; color:#555; text-align:center; }
+.salto { page-break-before: always; }
+.clave { display:inline-block; min-width: 12px; padding: 0 5px; border:1px solid #bbb; border-radius:4px; font-size: 8.5pt; background:#fafafa; }
+.cuadro { display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align: middle; margin-right: 3px; }
+.sinicono{width:120px;height:120px;border-radius:26px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-size:54pt;font-weight:700;color:#fff}
+</style></head><body>
+
+<div class="portada">
+  <img src="icono.png" alt="">
+  <div>
+    <h1>Champions</h1>
+    <p style="font-size:13pt">La UEFA Champions League 2026-27 en el iPhone</p>
+    <p>App para iPhone · SwiftUI · versión 1.0 · diciembre de 2026</p>
+  </div>
+</div>
+
+<h2>1. Qué es</h2>
+<p>Champions sigue la temporada 2026-27 de la Liga de Campeones: calendario, resultados en directo, clasificación de la fase liga, cuadro de eliminatorias, goleadores y estadísticas de jugadores. Es la hermana de la app de La Liga («27») y usa el mismo formato de datos, con tres campos más que pide este torneo: la fase, la eliminatoria y si el partido es de ida o de vuelta.</p>
+<p>Los datos no salen de ningún servicio de pago: un actualizador propio que corre en el NAS publica cada 60 segundos, durante los partidos, un archivo <code>champions2627.json</code> en GitHub. La app lee ese archivo y, si no contesta, su copia en <code>laliga-api.cornellanas.net</code>.</p>
+
+<h2>2. Instalación</h2>
+<table><tr><th>Requisito</th><th>Detalle</th></tr><tr><td>Sistema</td><td>iOS 17 o posterior (iPhone).</td></tr><tr><td>Proyecto</td><td><code>Champions.xcodeproj</code>, generado con XcodeGen desde <code>project.yml</code>.</td></tr><tr><td>Firma</td><td>Equipo TJ6V4QM3GB, identificador <code>com.cornellana.Champions</code>.</td></tr><tr><td>Reparto</td><td><code>scripts/subir_testflight.sh</code> sube la compilación a TestFlight.</td></tr><tr><td>Carpeta</td><td><code>iCloud › Mio › Aplicaciones IA › Champions</code></td></tr></table>
+<pre>cd "Aplicaciones IA/Champions"
+xcodegen generate
+open Champions.xcodeproj     # elegir el iPhone y pulsar ▶︎</pre>
+
+<h2>3. Pantallas</h2>
+<table><tr><th>Pantalla</th><th>Qué enseña</th></tr><tr><td>Partidos</td><td>Lista por jornada o eliminatoria, con filtros por fase y por equipo. Se actualiza deslizando hacia abajo.</td></tr><tr><td>Detalle del partido</td><td>Marcador, goles, tarjetas, alineaciones y suplentes, gráfica de dominio («momentum») y predicción del resultado.</td></tr><tr><td>Clasificación</td><td>La tabla única de 36 equipos de la fase liga, con las zonas de octavos directos (1–8) y play-off (9–24).</td></tr><tr><td>Cuadro</td><td>El camino de las eliminatorias, de los play-off a la final, con ida y vuelta.</td></tr><tr><td>Goleadores</td><td>Máximos goleadores del torneo.</td></tr><tr><td>Jugadores</td><td>Plantillas y estadísticas por jugador, con foto.</td></tr><tr><td>Calendario del equipo</td><td>Todos los partidos de un club concreto.</td></tr><tr><td>Ajustes</td><td>Idioma (sistema, català, castellano, English), equipos seguidos y su color de resalte, notificaciones de goles y resultados.</td></tr></table>
+
+<h2>4. Cómo llegan los datos</h2>
+<ul>
+<li><b>Titular:</b> el contenedor <code>champions-updater</code> del NAS (<code>nas/</code>) consulta las fuentes públicas, escribe el JSON y lo publica en el repositorio <code>champions-2627</code> firmando como <code>champions-nas[bot]</code>.</li>
+<li><b>Suplente:</b> un flujo de GitHub Actions que solo actúa si el NAS lleva más de veinte minutos callado.</li>
+<li>Va completamente aparte de La Liga: otro contenedor, otra carpeta, otro repositorio y otra clave. <code>instalar.sh</code> comprueba que los contenedores de La Liga siguen igual antes y después de instalar.</li>
+<li>Escudos y plantillas se completan con las API públicas de ESPN y SofaScore.</li>
+</ul>
+
+<h2>5. Archivos del proyecto</h2>
+<table><tr><th>Archivo</th><th>Contenido</th></tr><tr><td><code>Models.swift</code></td><td>Fases, partidos, eliminatorias y equipos.</td></tr><tr><td><code>MatchStore.swift</code></td><td>Descarga del JSON con reserva y caché.</td></tr><tr><td><code>ContentView.swift</code>, <code>MatchDetailSheet.swift</code></td><td>Lista de partidos y detalle.</td></tr><tr><td><code>StandingsSheet.swift</code>, <code>BracketSheet.swift</code>, <code>CupPath.swift</code></td><td>Clasificación y cuadro.</td></tr><tr><td><code>TopScorersSheet.swift</code>, <code>PlayerStatsSheet.swift</code>, <code>RosterService.swift</code></td><td>Goleadores, jugadores y plantillas.</td></tr><tr><td><code>MatchPrediction.swift</code>, <code>MomentumChart.swift</code></td><td>Predicción y gráfica de dominio.</td></tr><tr><td><code>NotificationService.swift</code>, <code>HighlightSettings.swift</code></td><td>Avisos y equipos seguidos.</td></tr><tr><td><code>nas/</code></td><td>Demonio en Python, Dockerfile e instalador del actualizador.</td></tr><tr><td><code>scripts/</code></td><td>Descarga de la temporada, icono, textos traducidos y subida a TestFlight.</td></tr></table>
+
+<h2>6. Limitaciones conocidas</h2>
+<ul>
+<li>Sin el NAS ni GitHub no hay datos nuevos: la app enseña lo último que descargó.</li>
+<li>Las fotos de jugadores dependen de SofaScore y pueden faltar en algún caso.</li>
+</ul>
+
+</body></html>
