@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:32:48Z",
+  "lastUpdated": "2026-12-08T21:33:55Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "70'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61158,8 +61158,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40.8",
-                "away": "59.2"
+                "home": "41",
+                "away": "59"
               },
               {
                 "key": "totalShots",
@@ -61203,8 +61203,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "196",
-                "away": "307"
+                "home": "199",
+                "away": "310"
               },
               {
                 "key": "passPct",
@@ -61230,7 +61230,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61745,8 +61745,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "34.5",
-                "away": "65.5"
+                "home": "34",
+                "away": "66"
               },
               {
                 "key": "totalShots",
@@ -61791,7 +61791,7 @@
               {
                 "key": "accuratePasses",
                 "home": "204",
-                "away": "437"
+                "away": "449"
               },
               {
                 "key": "passPct",
@@ -61817,7 +61817,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62325,22 +62325,22 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "67.6",
-                "away": "32.4"
+                "home": "68.2",
+                "away": "31.8"
               },
               {
                 "key": "totalShots",
-                "home": "15",
+                "home": "16",
                 "away": "5"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "5",
+                "home": "6",
                 "away": "4"
               },
               {
                 "key": "wonCorners",
-                "home": "7",
+                "home": "9",
                 "away": "1"
               },
               {
@@ -62366,11 +62366,11 @@
               {
                 "key": "saves",
                 "home": "0",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "accuratePasses",
-                "home": "499",
+                "home": "514",
                 "away": "207"
               },
               {
@@ -62397,7 +62397,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62921,8 +62921,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "61.1",
-                "away": "38.9"
+                "home": "60.2",
+                "away": "39.8"
               },
               {
                 "key": "totalShots",
@@ -62966,8 +62966,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "415",
-                "away": "241"
+                "home": "418",
+                "away": "255"
               },
               {
                 "key": "passPct",
@@ -62993,7 +62993,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63561,7 +63561,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -64020,8 +64020,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Frank Anguissa",
+                "relatedPlayer": "Noa Lang",
                 "teamName": "Nápoles",
                 "text": null
               }
@@ -64101,7 +64101,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "71'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64588,8 +64588,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53.8",
-                "away": "46.2"
+                "home": "53.9",
+                "away": "46.1"
               },
               {
                 "key": "totalShots",
@@ -64608,7 +64608,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "16",
+                "home": "17",
                 "away": "13"
               },
               {
@@ -64633,8 +64633,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "308",
-                "away": "240"
+                "home": "313",
+                "away": "243"
               },
               {
                 "key": "passPct",
