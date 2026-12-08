@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T18:04:03Z",
+  "lastUpdated": "2026-12-08T18:05:10Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "18'",
+          "clock": "20'",
           "statusText": "First Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59682,12 +59682,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49",
-                "away": "51"
+                "home": "48.6",
+                "away": "51.4"
               },
               {
                 "key": "totalShots",
-                "home": "4",
+                "home": "6",
                 "away": "1"
               },
               {
@@ -59697,7 +59697,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "1",
+                "home": "2",
                 "away": "0"
               },
               {
@@ -59728,7 +59728,7 @@
               {
                 "key": "accuratePasses",
                 "home": "82",
-                "away": "88"
+                "away": "91"
               },
               {
                 "key": "passPct",
@@ -59754,7 +59754,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "19'",
+          "clock": "20'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60213,17 +60213,27 @@
                 "relatedPlayer": "Gerard Moreno with a cross",
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56213251_12",
+                "type": "SUBSTITUTION",
+                "minute": 17,
+                "extraTime": null,
+                "playerName": "Tani Oluwaseyi",
+                "relatedPlayer": "Tajon Buchanan because of an injury",
+                "teamName": "Villarreal",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.3",
-                "away": "43.7"
+                "home": "58.8",
+                "away": "41.2"
               },
               {
                 "key": "totalShots",
-                "home": "11",
+                "home": "12",
                 "away": "1"
               },
               {
@@ -60233,7 +60243,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "2",
+                "home": "3",
                 "away": "0"
               },
               {
@@ -60263,7 +60273,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "97",
+                "home": "107",
                 "away": "68"
               },
               {
