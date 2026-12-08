@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:47:01Z",
+  "lastUpdated": "2026-12-08T20:48:10Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61078,8 +61078,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.6",
-                "away": "58.4"
+                "home": "41.2",
+                "away": "58.8"
               },
               {
                 "key": "totalShots",
@@ -61123,8 +61123,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "110",
-                "away": "173"
+                "home": "111",
+                "away": "178"
               },
               {
                 "key": "passPct",
@@ -61653,12 +61653,12 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-2",
+          "result": "1-3",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "First Half",
+          "clock": "45'+2'",
+          "statusText": "Halftime",
           "stadium": "Allianz Arena",
           "venueCity": "München",
           "details": {
@@ -62080,13 +62080,23 @@
                 "relatedPlayer": "David Jurásek with a cross",
                 "teamName": "Slavia de Praga",
                 "text": null
+              },
+              {
+                "id": "56228134_6",
+                "type": "GOAL",
+                "minute": 45,
+                "extraTime": 1,
+                "playerName": "David Jurásek",
+                "relatedPlayer": "Michal Sadílek",
+                "teamName": "Slavia de Praga",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "70.7",
-                "away": "29.3"
+                "home": "70.8",
+                "away": "29.2"
               },
               {
                 "key": "totalShots",
@@ -62130,7 +62140,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "326",
+                "home": "328",
                 "away": "116"
               },
               {
@@ -62163,7 +62173,7 @@
           "venueCity": "Barcelona",
           "details": {
             "homeLineup": {
-              "formation": "4-2-3-1",
+              "formation": "4-3-3",
               "players": [
                 {
                   "id": "297362",
@@ -62694,7 +62704,7 @@
           "shootout": null,
           "state": "in",
           "clock": "44'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
           "details": {
@@ -63119,8 +63129,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.8",
-                "away": "48.2"
+                "home": "51.1",
+                "away": "48.9"
               },
               {
                 "key": "totalShots",
@@ -63140,7 +63150,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "7",
-                "away": "8"
+                "away": "9"
               },
               {
                 "key": "offsides",
@@ -63164,8 +63174,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "200",
-                "away": "186"
+                "home": "201",
+                "away": "192"
               },
               {
                 "key": "passPct",
@@ -63192,7 +63202,7 @@
           "shootout": null,
           "state": "in",
           "clock": "45'+1'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
           "details": {
