@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:37:16Z",
+  "lastUpdated": "2026-12-08T21:38:23Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61158,8 +61158,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.3",
-                "away": "55.7"
+                "home": "45.1",
+                "away": "54.9"
               },
               {
                 "key": "totalShots",
@@ -61173,7 +61173,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "3",
+                "home": "4",
                 "away": "4"
               },
               {
@@ -61203,13 +61203,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "239",
+                "home": "247",
                 "away": "317"
               },
               {
                 "key": "passPct",
                 "home": "0.8",
-                "away": "0.9"
+                "away": "0.8"
               }
             ],
             "penalties": null
@@ -61230,7 +61230,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61740,13 +61740,33 @@
                 "relatedPlayer": "Ousmane Dembélé",
                 "teamName": "Paris Saint-Germain",
                 "text": null
+              },
+              {
+                "id": "56237157_18",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "João Gomes",
+                "relatedPlayer": "Leon Goretzka",
+                "teamName": "Aston Villa",
+                "text": null
+              },
+              {
+                "id": "56237158_19",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Alysson",
+                "relatedPlayer": "Ibrahim Mbaye",
+                "teamName": "Aston Villa",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "33.5",
-                "away": "66.5"
+                "home": "34.5",
+                "away": "65.5"
               },
               {
                 "key": "totalShots",
@@ -61765,7 +61785,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "5",
+                "home": "6",
                 "away": "10"
               },
               {
@@ -61790,8 +61810,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "210",
-                "away": "473"
+                "home": "225",
+                "away": "482"
               },
               {
                 "key": "passPct",
@@ -61813,11 +61833,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "3-4",
+          "result": "3-5",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62330,23 +62350,33 @@
                 "relatedPlayer": "Joshua Kimmich following a corner",
                 "teamName": "Bayern de Múnich",
                 "text": null
+              },
+              {
+                "id": "56237036_19",
+                "type": "GOAL",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Mubarak Suleiman",
+                "relatedPlayer": null,
+                "teamName": "Slavia de Praga",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "68.2",
-                "away": "31.8"
+                "home": "68.4",
+                "away": "31.6"
               },
               {
                 "key": "totalShots",
                 "home": "19",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "8",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "wonCorners",
@@ -62380,7 +62410,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "519",
+                "home": "522",
                 "away": "210"
               },
               {
@@ -62407,7 +62437,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62941,8 +62971,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60",
-                "away": "40"
+                "home": "59.9",
+                "away": "40.1"
               },
               {
                 "key": "totalShots",
@@ -62987,7 +63017,7 @@
               {
                 "key": "accuratePasses",
                 "home": "432",
-                "away": "265"
+                "away": "267"
               },
               {
                 "key": "passPct",
@@ -63013,7 +63043,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63539,8 +63569,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.4",
-                "away": "48.6"
+                "home": "51.7",
+                "away": "48.3"
               },
               {
                 "key": "totalShots",
@@ -63584,7 +63614,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "366",
+                "home": "369",
                 "away": "345"
               },
               {
@@ -63611,7 +63641,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -64151,7 +64181,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64649,8 +64679,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Geny Catamo",
+                "relatedPlayer": "Luís Guilherme",
                 "teamName": "Sporting de Portugal",
                 "text": null
               },
@@ -64659,8 +64689,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Zeno Debast",
+                "relatedPlayer": "Eduardo Felicíssimo",
                 "teamName": "Sporting de Portugal",
                 "text": null
               }
@@ -64713,13 +64743,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "327",
-                "away": "249"
+                "home": "335",
+                "away": "258"
               },
               {
                 "key": "passPct",
                 "home": "0.8",
-                "away": "0.7"
+                "away": "0.8"
               }
             ],
             "penalties": null
