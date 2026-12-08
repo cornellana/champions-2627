@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:15:24Z",
+  "lastUpdated": "2026-12-08T19:16:30Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59742,13 +59742,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.3",
-                "away": "55.7"
+                "home": "43.6",
+                "away": "56.4"
               },
               {
                 "key": "totalShots",
                 "home": "15",
-                "away": "13"
+                "away": "14"
               },
               {
                 "key": "shotsOnTarget",
@@ -59763,7 +59763,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "12",
-                "away": "9"
+                "away": "10"
               },
               {
                 "key": "offsides",
@@ -59787,8 +59787,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "287",
-                "away": "388"
+                "home": "288",
+                "away": "399"
               },
               {
                 "key": "passPct",
@@ -59810,11 +59810,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-2",
+          "result": "3-2",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60373,6 +60373,16 @@
                 "relatedPlayer": null,
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56215808_28",
+                "type": "GOAL",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": "Pape Gueye",
+                "relatedPlayer": "Georges Mikautadze",
+                "teamName": "Villarreal",
+                "text": null
               }
             ],
             "teamStats": [
@@ -60383,12 +60393,12 @@
               },
               {
                 "key": "totalShots",
-                "home": "19",
+                "home": "23",
                 "away": "11"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "7",
+                "home": "8",
                 "away": "5"
               },
               {
@@ -60423,13 +60433,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "404",
-                "away": "233"
+                "home": "407",
+                "away": "234"
               },
               {
                 "key": "passPct",
                 "home": "0.9",
-                "away": "0.9"
+                "away": "0.8"
               }
             ],
             "penalties": null
