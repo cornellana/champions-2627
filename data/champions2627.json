@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T18:30:47Z",
+  "lastUpdated": "2026-12-08T18:31:53Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -60268,12 +60268,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.6",
-                "away": "41.4"
+                "home": "59.1",
+                "away": "40.9"
               },
               {
                 "key": "totalShots",
-                "home": "15",
+                "home": "16",
                 "away": "4"
               },
               {
@@ -60288,7 +60288,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "5",
+                "home": "6",
                 "away": "6"
               },
               {
@@ -60313,8 +60313,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "230",
-                "away": "150"
+                "home": "244",
+                "away": "155"
               },
               {
                 "key": "passPct",
