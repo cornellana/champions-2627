@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:38:41Z",
+  "lastUpdated": "2026-12-08T19:39:48Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59234,7 +59234,7 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "3-3",
+          "result": "3-2",
           "aggregate": null,
           "shootout": null,
           "state": "in",
@@ -59847,16 +59847,6 @@
                 "relatedPlayer": "Zlatko Tripic",
                 "teamName": "Viking",
                 "text": null
-              },
-              {
-                "id": "56216682_21",
-                "type": "GOAL",
-                "minute": 90,
-                "extraTime": 4,
-                "playerName": "Gaoussou Diarra",
-                "relatedPlayer": null,
-                "teamName": "Feyenoord",
-                "text": null
               }
             ],
             "teamStats": [
@@ -59868,12 +59858,12 @@
               {
                 "key": "totalShots",
                 "home": "22",
-                "away": "22"
+                "away": "21"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "8",
-                "away": "7"
+                "away": "6"
               },
               {
                 "key": "wonCorners",
@@ -59930,11 +59920,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "3-2",
+          "result": "4-2",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+4'",
+          "clock": "90'+6'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60545,30 +60535,40 @@
                 "text": null
               },
               {
-                "id": "56216651_33",
-                "type": "YELLOW_CARD",
+                "id": "56216692_35",
+                "type": "RED_CARD",
                 "minute": 90,
-                "extraTime": 2,
+                "extraTime": 5,
                 "playerName": "Júnior Almeida",
                 "relatedPlayer": null,
                 "teamName": "Sabah",
+                "text": null
+              },
+              {
+                "id": "56216693_36",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": "Georges Mikautadze",
+                "relatedPlayer": null,
+                "teamName": "Villarreal",
                 "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60.6",
-                "away": "39.4"
+                "home": "60.7",
+                "away": "39.3"
               },
               {
                 "key": "totalShots",
-                "home": "24",
+                "home": "25",
                 "away": "14"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "9",
+                "home": "10",
                 "away": "6"
               },
               {
@@ -60589,12 +60589,12 @@
               {
                 "key": "yellowCards",
                 "home": "2",
-                "away": "1"
+                "away": "0"
               },
               {
                 "key": "redCards",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "saves",
@@ -60603,8 +60603,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "516",
-                "away": "304"
+                "home": "517",
+                "away": "303"
               },
               {
                 "key": "passPct",
@@ -62263,6 +62263,13 @@
       "athleteID": null
     },
     {
+      "player": "Georges Mikautadze",
+      "team": "Villarreal",
+      "goals": 3,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
       "player": "Karim Adeyemi",
       "team": "FC Barcelona",
       "goals": 3,
@@ -62370,13 +62377,6 @@
     {
       "player": "Ayoze Pérez",
       "team": "Villarreal",
-      "goals": 2,
-      "penalties": 0,
-      "athleteID": null
-    },
-    {
-      "player": "Carlos Augusto",
-      "team": "Inter de Milán",
       "goals": 2,
       "penalties": 0,
       "athleteID": null
