@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:48:10Z",
+  "lastUpdated": "2026-12-08T20:49:17Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+2'",
+          "clock": "45'+3'",
           "statusText": "First Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61078,13 +61078,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.2",
-                "away": "58.8"
+                "home": "41.4",
+                "away": "58.6"
               },
               {
                 "key": "totalShots",
                 "home": "5",
-                "away": "12"
+                "away": "13"
               },
               {
                 "key": "shotsOnTarget",
@@ -61123,7 +61123,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "111",
+                "home": "112",
                 "away": "178"
               },
               {
@@ -62095,8 +62095,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "70.8",
-                "away": "29.2"
+                "home": "71.1",
+                "away": "28.9"
               },
               {
                 "key": "totalShots",
@@ -62110,7 +62110,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "4",
+                "home": "5",
                 "away": "1"
               },
               {
@@ -62140,7 +62140,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "328",
+                "home": "330",
                 "away": "116"
               },
               {
@@ -62221,13 +62221,13 @@
                   "athleteID": "231692"
                 },
                 {
-                  "id": "354334",
-                  "jersey": 7,
-                  "name": "Fermín López",
-                  "position": "AM",
+                  "id": "231828",
+                  "jersey": 16,
+                  "name": "Rodri",
+                  "position": "CM",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "354334"
+                  "athleteID": "231828"
                 },
                 {
                   "id": "227765",
@@ -62239,13 +62239,13 @@
                   "athleteID": "227765"
                 },
                 {
-                  "id": "231828",
-                  "jersey": 16,
-                  "name": "Rodri",
+                  "id": "354334",
+                  "jersey": 7,
+                  "name": "Fermín López",
                   "position": "RM",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "231828"
+                  "athleteID": "354334"
                 },
                 {
                   "id": "231050",
@@ -62260,7 +62260,7 @@
                   "id": "268782",
                   "jersey": 17,
                   "name": "Anthony Gordon",
-                  "position": "AM-L",
+                  "position": "LF",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "268782"
@@ -62269,7 +62269,7 @@
                   "id": "274913",
                   "jersey": 14,
                   "name": "Karim Adeyemi",
-                  "position": "AM-R",
+                  "position": "RF",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "274913"
@@ -63629,8 +63629,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "38",
-                "away": "62"
+                "home": "38.2",
+                "away": "61.8"
               },
               {
                 "key": "totalShots",
@@ -63674,8 +63674,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "184",
-                "away": "304"
+                "home": "197",
+                "away": "324"
               },
               {
                 "key": "passPct",
@@ -63701,7 +63701,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64138,8 +64138,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56",
-                "away": "44"
+                "home": "56.9",
+                "away": "43.1"
               },
               {
                 "key": "totalShots",
@@ -64163,7 +64163,7 @@
               },
               {
                 "key": "offsides",
-                "home": "2",
+                "home": "3",
                 "away": "0"
               },
               {
@@ -64183,8 +64183,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "208",
-                "away": "148"
+                "home": "219",
+                "away": "149"
               },
               {
                 "key": "passPct",
