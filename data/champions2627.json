@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:40:54Z",
+  "lastUpdated": "2026-12-08T19:42:01Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59919,13 +59919,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "4-2",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+7'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
           "details": {
@@ -60558,8 +60558,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60.6",
-                "away": "39.4"
+                "home": "60.4",
+                "away": "39.6"
               },
               {
                 "key": "totalShots",
@@ -60603,8 +60603,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "517",
-                "away": "304"
+                "home": "518",
+                "away": "308"
               },
               {
                 "key": "passPct",
