@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:08:47Z",
+  "lastUpdated": "2026-12-08T19:09:52Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59717,13 +59717,23 @@
                 "relatedPlayer": null,
                 "teamName": "Feyenoord",
                 "text": null
+              },
+              {
+                "id": "56215567_8",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Gonçalo Borges",
+                "relatedPlayer": "Reiss Nelson",
+                "teamName": "Feyenoord",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.1",
-                "away": "56.9"
+                "home": "44.1",
+                "away": "55.9"
               },
               {
                 "key": "totalShots",
@@ -59732,7 +59742,7 @@
               },
               {
                 "key": "shotsOnTarget",
-                "home": "5",
+                "home": "4",
                 "away": "3"
               },
               {
@@ -59743,7 +59753,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "10",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "offsides",
@@ -59763,11 +59773,11 @@
               {
                 "key": "saves",
                 "home": "1",
-                "away": "3"
+                "away": "2"
               },
               {
                 "key": "accuratePasses",
-                "home": "251",
+                "home": "263",
                 "away": "359"
               },
               {
@@ -59790,11 +59800,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-1",
+          "result": "2-2",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "64'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60309,8 +60319,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Du Queiroz",
+                "relatedPlayer": "Veljko Simic",
                 "teamName": "Sabah",
                 "text": null
               },
@@ -60319,8 +60329,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Carlos Maciá",
+                "relatedPlayer": "Gerard Moreno",
                 "teamName": "Villarreal",
                 "text": null
               },
@@ -60329,32 +60339,42 @@
                 "type": "SUBSTITUTION",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Georges Mikautadze",
+                "relatedPlayer": "Ayoze Pérez",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56215586_26",
+                "type": "GOAL",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Steve Solvet",
+                "relatedPlayer": null,
+                "teamName": "Sabah",
                 "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60.6",
-                "away": "39.4"
+                "home": "59.7",
+                "away": "40.3"
               },
               {
                 "key": "totalShots",
                 "home": "19",
-                "away": "8"
+                "away": "10"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "7",
-                "away": "3"
+                "away": "5"
               },
               {
                 "key": "wonCorners",
                 "home": "5",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "foulsCommitted",
@@ -60378,13 +60398,13 @@
               },
               {
                 "key": "saves",
-                "home": "2",
+                "home": "3",
                 "away": "5"
               },
               {
                 "key": "accuratePasses",
                 "home": "363",
-                "away": "219"
+                "away": "226"
               },
               {
                 "key": "passPct",
