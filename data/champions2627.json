@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:30:54Z",
+  "lastUpdated": "2026-12-08T19:32:00Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59234,11 +59234,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "3-1",
+          "result": "3-2",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59807,6 +59807,16 @@
                 "relatedPlayer": null,
                 "teamName": "Feyenoord",
                 "text": null
+              },
+              {
+                "id": "56216428_17",
+                "type": "GOAL",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Luciano Valente",
+                "relatedPlayer": null,
+                "teamName": "Feyenoord",
+                "text": null
               }
             ],
             "teamStats": [
@@ -59818,17 +59828,17 @@
               {
                 "key": "totalShots",
                 "home": "21",
-                "away": "15"
+                "away": "18"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "7",
-                "away": "4"
+                "away": "6"
               },
               {
                 "key": "wonCorners",
                 "home": "4",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "foulsCommitted",
@@ -59852,13 +59862,13 @@
               },
               {
                 "key": "saves",
-                "home": "2",
+                "home": "3",
                 "away": "4"
               },
               {
                 "key": "accuratePasses",
-                "home": "324",
-                "away": "447"
+                "home": "326",
+                "away": "451"
               },
               {
                 "key": "passPct",
@@ -59884,7 +59894,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "87'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60498,12 +60508,12 @@
               },
               {
                 "key": "yellowCards",
-                "home": "3",
+                "home": "2",
                 "away": "0"
               },
               {
                 "key": "redCards",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
