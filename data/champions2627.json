@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:45:54Z",
+  "lastUpdated": "2026-12-08T20:47:01Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61078,8 +61078,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40.6",
-                "away": "59.4"
+                "home": "41.6",
+                "away": "58.4"
               },
               {
                 "key": "totalShots",
@@ -61123,8 +61123,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "103",
-                "away": "168"
+                "home": "110",
+                "away": "173"
               },
               {
                 "key": "passPct",
@@ -61151,7 +61151,7 @@
           "shootout": null,
           "state": "in",
           "clock": "45'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
           "details": {
@@ -61585,12 +61585,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "37",
-                "away": "63"
+                "home": "35",
+                "away": "65"
               },
               {
                 "key": "totalShots",
-                "home": "9",
+                "home": "11",
                 "away": "6"
               },
               {
@@ -61611,7 +61611,7 @@
               {
                 "key": "offsides",
                 "home": "1",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "yellowCards",
@@ -61631,7 +61631,7 @@
               {
                 "key": "accuratePasses",
                 "home": "137",
-                "away": "258"
+                "away": "284"
               },
               {
                 "key": "passPct",
@@ -62085,18 +62085,18 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "70.9",
-                "away": "29.1"
+                "home": "70.7",
+                "away": "29.3"
               },
               {
                 "key": "totalShots",
                 "home": "11",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "4",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "wonCorners",
@@ -62131,7 +62131,7 @@
               {
                 "key": "accuratePasses",
                 "home": "326",
-                "away": "115"
+                "away": "116"
               },
               {
                 "key": "passPct",
@@ -62157,8 +62157,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
-          "statusText": "First Half",
+          "clock": "45'",
+          "statusText": "Halftime",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -62621,8 +62621,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.6",
-                "away": "42.4"
+                "home": "57.8",
+                "away": "42.2"
               },
               {
                 "key": "totalShots",
@@ -62646,7 +62646,7 @@
               },
               {
                 "key": "offsides",
-                "home": "0",
+                "home": "1",
                 "away": "2"
               },
               {
@@ -62667,7 +62667,7 @@
               {
                 "key": "accuratePasses",
                 "home": "218",
-                "away": "146"
+                "away": "145"
               },
               {
                 "key": "passPct",
@@ -62693,7 +62693,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "43'",
+          "clock": "44'",
           "statusText": "First Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63119,13 +63119,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53",
-                "away": "47"
+                "home": "51.8",
+                "away": "48.2"
               },
               {
                 "key": "totalShots",
                 "home": "3",
-                "away": "13"
+                "away": "14"
               },
               {
                 "key": "shotsOnTarget",
@@ -63139,7 +63139,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "6",
+                "home": "7",
                 "away": "8"
               },
               {
@@ -63164,8 +63164,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "196",
-                "away": "173"
+                "home": "200",
+                "away": "186"
               },
               {
                 "key": "passPct",
@@ -63191,7 +63191,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -63691,7 +63691,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64128,12 +64128,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.1",
-                "away": "43.9"
+                "home": "56",
+                "away": "44"
               },
               {
                 "key": "totalShots",
-                "home": "3",
+                "home": "5",
                 "away": "7"
               },
               {
@@ -64173,8 +64173,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "202",
-                "away": "145"
+                "home": "208",
+                "away": "148"
               },
               {
                 "key": "passPct",
