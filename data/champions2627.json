@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:55:10Z",
+  "lastUpdated": "2026-12-08T21:56:17Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60626,11 +60626,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-3",
+          "result": "3-3",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61203,6 +61203,26 @@
                 "relatedPlayer": "Barış Alper Yilmaz",
                 "teamName": "Galatasaray",
                 "text": null
+              },
+              {
+                "id": "56239431_35",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": "Eren Elmalı",
+                "relatedPlayer": null,
+                "teamName": "Galatasaray",
+                "text": null
+              },
+              {
+                "id": "56239451_36",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Zine",
+                "relatedPlayer": null,
+                "teamName": "AEK Atenas",
+                "text": null
               }
             ],
             "teamStats": [
@@ -61213,12 +61233,12 @@
               },
               {
                 "key": "totalShots",
-                "home": "12",
+                "home": "14",
                 "away": "22"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "3",
+                "home": "5",
                 "away": "6"
               },
               {
@@ -61249,7 +61269,7 @@
               {
                 "key": "saves",
                 "home": "3",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "accuratePasses",
@@ -66204,12 +66224,12 @@
     },
     {
       "team": "Brujas",
-      "played": 5,
+      "played": 6,
       "won": 3,
       "drawn": 0,
-      "lost": 2,
-      "goalsFor": 11,
-      "goalsAgainst": 10,
+      "lost": 3,
+      "goalsFor": 12,
+      "goalsAgainst": 12,
       "position": 13
     },
     {
@@ -66293,6 +66313,16 @@
       "position": 21
     },
     {
+      "team": "Nápoles",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 10,
+      "goalsAgainst": 14,
+      "position": 22
+    },
+    {
       "team": "RB Leipzig",
       "played": 6,
       "won": 2,
@@ -66300,7 +66330,7 @@
       "lost": 3,
       "goalsFor": 9,
       "goalsAgainst": 13,
-      "position": 22
+      "position": 23
     },
     {
       "team": "Bodø/Glimt",
@@ -66310,7 +66340,7 @@
       "lost": 2,
       "goalsFor": 5,
       "goalsAgainst": 9,
-      "position": 23
+      "position": 24
     },
     {
       "team": "LASK",
@@ -66320,7 +66350,7 @@
       "lost": 3,
       "goalsFor": 10,
       "goalsAgainst": 10,
-      "position": 24
+      "position": 25
     },
     {
       "team": "Oporto",
@@ -66330,7 +66360,7 @@
       "lost": 3,
       "goalsFor": 7,
       "goalsAgainst": 7,
-      "position": 25
+      "position": 26
     },
     {
       "team": "Roma",
@@ -66340,7 +66370,7 @@
       "lost": 2,
       "goalsFor": 12,
       "goalsAgainst": 10,
-      "position": 26
+      "position": 27
     },
     {
       "team": "Shajtar Donetsk",
@@ -66350,7 +66380,7 @@
       "lost": 3,
       "goalsFor": 4,
       "goalsAgainst": 5,
-      "position": 27
+      "position": 28
     },
     {
       "team": "Slavia de Praga",
@@ -66359,16 +66389,6 @@
       "drawn": 1,
       "lost": 4,
       "goalsFor": 10,
-      "goalsAgainst": 13,
-      "position": 28
-    },
-    {
-      "team": "Nápoles",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 8,
       "goalsAgainst": 13,
       "position": 29
     },
