@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:22:28Z",
+  "lastUpdated": "2026-12-08T20:23:36Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "21'",
+          "clock": "22'",
           "statusText": "First Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61027,8 +61027,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.4",
-                "away": "56.6"
+                "home": "44.4",
+                "away": "55.6"
               },
               {
                 "key": "totalShots",
@@ -61047,8 +61047,8 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "4",
-                "away": "3"
+                "home": "5",
+                "away": "4"
               },
               {
                 "key": "offsides",
@@ -61072,8 +61072,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "56",
-                "away": "78"
+                "home": "62",
+                "away": "83"
               },
               {
                 "key": "passPct",
@@ -61099,7 +61099,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "22'",
+          "clock": "23'",
           "statusText": "First Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61595,8 +61595,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "22'",
-          "statusText": "First Half",
+          "clock": "23'",
+          "statusText": "In Progress",
           "stadium": "Allianz Arena",
           "venueCity": "München",
           "details": {
@@ -62085,13 +62085,13 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "21'",
+          "clock": "22'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
             "homeLineup": {
-              "formation": "4-3-3",
+              "formation": "4-2-3-1",
               "players": [
                 {
                   "id": "297362",
@@ -62139,10 +62139,19 @@
                   "athleteID": "231692"
                 },
                 {
+                  "id": "274913",
+                  "jersey": 14,
+                  "name": "Karim Adeyemi",
+                  "position": "AM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "274913"
+                },
+                {
                   "id": "231828",
                   "jersey": 16,
                   "name": "Rodri",
-                  "position": "CM",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "231828"
@@ -62151,19 +62160,10 @@
                   "id": "227765",
                   "jersey": 20,
                   "name": "Dani Olmo",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "227765"
-                },
-                {
-                  "id": "354334",
-                  "jersey": 7,
-                  "name": "Fermín López",
                   "position": "RM",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "354334"
+                  "athleteID": "227765"
                 },
                 {
                   "id": "231050",
@@ -62178,19 +62178,19 @@
                   "id": "268782",
                   "jersey": 17,
                   "name": "Anthony Gordon",
-                  "position": "LF",
+                  "position": "AM-L",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "268782"
                 },
                 {
-                  "id": "274913",
-                  "jersey": 14,
-                  "name": "Karim Adeyemi",
-                  "position": "RF",
+                  "id": "354334",
+                  "jersey": 7,
+                  "name": "Fermín López",
+                  "position": "AM-R",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "274913"
+                  "athleteID": "354334"
                 },
                 {
                   "id": "131634",
@@ -62529,23 +62529,23 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54",
-                "away": "46"
+                "home": "52.7",
+                "away": "47.3"
               },
               {
                 "key": "totalShots",
                 "home": "2",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "foulsCommitted",
@@ -62569,13 +62569,13 @@
               },
               {
                 "key": "saves",
-                "home": "0",
+                "home": "1",
                 "away": "1"
               },
               {
                 "key": "accuratePasses",
                 "home": "113",
-                "away": "90"
+                "away": "95"
               },
               {
                 "key": "passPct",
@@ -62601,7 +62601,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63016,18 +63016,18 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.3",
-                "away": "43.7"
+                "home": "54.1",
+                "away": "45.9"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "6"
+                "away": "7"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "wonCorners",
@@ -63056,13 +63056,13 @@
               },
               {
                 "key": "saves",
-                "home": "2",
+                "home": "3",
                 "away": "0"
               },
               {
                 "key": "accuratePasses",
-                "home": "91",
-                "away": "63"
+                "home": "93",
+                "away": "73"
               },
               {
                 "key": "passPct",
@@ -63088,7 +63088,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "21'",
+          "clock": "22'",
           "statusText": "First Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -63506,8 +63506,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "33.8",
-                "away": "66.2"
+                "home": "40.1",
+                "away": "59.9"
               },
               {
                 "key": "totalShots",
@@ -63551,8 +63551,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "67",
-                "away": "135"
+                "home": "91",
+                "away": "136"
               },
               {
                 "key": "passPct",
@@ -63578,7 +63578,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
