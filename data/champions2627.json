@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:05:28Z",
+  "lastUpdated": "2026-12-08T19:06:34Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59794,7 +59794,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60293,18 +60293,28 @@
                 "relatedPlayer": null,
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56215496_22",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Sabah",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60.1",
-                "away": "39.9"
+                "home": "59.8",
+                "away": "40.2"
               },
               {
                 "key": "totalShots",
                 "home": "19",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "shotsOnTarget",
@@ -60344,7 +60354,7 @@
               {
                 "key": "accuratePasses",
                 "home": "349",
-                "away": "214"
+                "away": "216"
               },
               {
                 "key": "passPct",
