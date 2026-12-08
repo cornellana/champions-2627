@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:35:02Z",
+  "lastUpdated": "2026-12-08T21:36:09Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61230,7 +61230,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61745,8 +61745,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "33.9",
-                "away": "66.1"
+                "home": "33.5",
+                "away": "66.5"
               },
               {
                 "key": "totalShots",
@@ -61766,7 +61766,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "5",
-                "away": "9"
+                "away": "10"
               },
               {
                 "key": "offsides",
@@ -61790,8 +61790,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "209",
-                "away": "458"
+                "home": "210",
+                "away": "473"
               },
               {
                 "key": "passPct",
@@ -61813,11 +61813,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-4",
+          "result": "3-4",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62320,22 +62320,32 @@
                 "relatedPlayer": "Josip Stanisic",
                 "teamName": "Bayern de Múnich",
                 "text": null
+              },
+              {
+                "id": "56236650_16",
+                "type": "GOAL",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": "Michael Olise",
+                "relatedPlayer": "Joshua Kimmich following a corner",
+                "teamName": "Bayern de Múnich",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "68.4",
-                "away": "31.6"
+                "home": "68.5",
+                "away": "31.5"
               },
               {
                 "key": "totalShots",
-                "home": "18",
+                "home": "19",
                 "away": "5"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "7",
+                "home": "8",
                 "away": "4"
               },
               {
@@ -62370,7 +62380,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "518",
+                "home": "519",
                 "away": "207"
               },
               {
@@ -62393,11 +62403,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "2-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62993,7 +63003,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63509,8 +63519,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.5",
-                "away": "48.5"
+                "home": "51.8",
+                "away": "48.2"
               },
               {
                 "key": "totalShots",
@@ -63529,7 +63539,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "13",
+                "home": "14",
                 "away": "13"
               },
               {
@@ -63554,8 +63564,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "346",
-                "away": "326"
+                "home": "363",
+                "away": "336"
               },
               {
                 "key": "passPct",
@@ -63581,7 +63591,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -64049,12 +64059,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.6",
-                "away": "57.4"
+                "home": "43.1",
+                "away": "56.9"
               },
               {
                 "key": "totalShots",
-                "home": "11",
+                "home": "12",
                 "away": "18"
               },
               {
@@ -64094,8 +64104,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "360",
-                "away": "493"
+                "home": "371",
+                "away": "499"
               },
               {
                 "key": "passPct",
@@ -64121,7 +64131,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64618,8 +64628,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.1",
-                "away": "45.9"
+                "home": "54.4",
+                "away": "45.6"
               },
               {
                 "key": "totalShots",
@@ -64633,7 +64643,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "4",
+                "home": "5",
                 "away": "4"
               },
               {
@@ -64663,8 +64673,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "321",
-                "away": "246"
+                "home": "326",
+                "away": "247"
               },
               {
                 "key": "passPct",
@@ -66211,6 +66221,13 @@
       "athleteID": null
     },
     {
+      "player": "Michael Olise",
+      "team": "Bayern de Múnich",
+      "goals": 3,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
       "player": "Nico Paz",
       "team": "Como",
       "goals": 3,
@@ -66283,13 +66300,6 @@
     {
       "player": "Ayase Ueda",
       "team": "Lille",
-      "goals": 2,
-      "penalties": 0,
-      "athleteID": null
-    },
-    {
-      "player": "Ayoze Pérez",
-      "team": "Villarreal",
       "goals": 2,
       "penalties": 0,
       "athleteID": null
