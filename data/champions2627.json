@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:37:34Z",
+  "lastUpdated": "2026-12-08T19:38:41Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+5'",
+          "clock": "90'+6'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59847,23 +59847,33 @@
                 "relatedPlayer": "Zlatko Tripic",
                 "teamName": "Viking",
                 "text": null
+              },
+              {
+                "id": "56216682_21",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 4,
+                "playerName": "Gaoussou Diarra",
+                "relatedPlayer": null,
+                "teamName": "Feyenoord",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.4",
-                "away": "57.6"
+                "home": "42.3",
+                "away": "57.7"
               },
               {
                 "key": "totalShots",
                 "home": "22",
-                "away": "20"
+                "away": "22"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "8",
-                "away": "6"
+                "away": "7"
               },
               {
                 "key": "wonCorners",
@@ -59898,7 +59908,7 @@
               {
                 "key": "accuratePasses",
                 "home": "326",
-                "away": "470"
+                "away": "471"
               },
               {
                 "key": "passPct",
