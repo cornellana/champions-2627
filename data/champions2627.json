@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:57:21Z",
+  "lastUpdated": "2026-12-08T17:58:29Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "11'",
+          "clock": "13'",
           "statusText": "First Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59671,8 +59671,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49.2",
-                "away": "50.8"
+                "home": "44.9",
+                "away": "55.1"
               },
               {
                 "key": "totalShots",
@@ -59692,7 +59692,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "2",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "offsides",
@@ -59716,12 +59716,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "51",
-                "away": "56"
+                "home": "52",
+                "away": "68"
               },
               {
                 "key": "passPct",
-                "home": "0.9",
+                "home": "0.8",
                 "away": "0.9"
               }
             ],
@@ -59739,11 +59739,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "11'",
+          "clock": "13'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60192,22 +60192,32 @@
                 "relatedPlayer": null,
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56212978_7",
+                "type": "GOAL",
+                "minute": 12,
+                "extraTime": null,
+                "playerName": "Ayoze Pérez",
+                "relatedPlayer": "Gerard Moreno with a cross",
+                "teamName": "Villarreal",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.6",
-                "away": "41.4"
+                "home": "57.1",
+                "away": "42.9"
               },
               {
                 "key": "totalShots",
-                "home": "9",
+                "home": "10",
                 "away": "1"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "5",
+                "home": "6",
                 "away": "1"
               },
               {
@@ -60242,8 +60252,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "68",
-                "away": "42"
+                "home": "69",
+                "away": "47"
               },
               {
                 "key": "passPct",
@@ -62000,6 +62010,13 @@
       "athleteID": null
     },
     {
+      "player": "Ayoze Pérez",
+      "team": "Villarreal",
+      "goals": 2,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
       "player": "Carlos Augusto",
       "team": "Inter de Milán",
       "goals": 2,
@@ -62009,13 +62026,6 @@
     {
       "player": "Carlos Forbs",
       "team": "Brujas",
-      "goals": 2,
-      "penalties": 0,
-      "athleteID": null
-    },
-    {
-      "player": "Danijel Sturm",
-      "team": "Slavia de Praga",
       "goals": 2,
       "penalties": 0,
       "athleteID": null
