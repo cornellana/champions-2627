@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:36:09Z",
+  "lastUpdated": "2026-12-08T21:37:16Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61158,12 +61158,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.4",
-                "away": "57.6"
+                "home": "44.3",
+                "away": "55.7"
               },
               {
                 "key": "totalShots",
-                "home": "8",
+                "home": "9",
                 "away": "19"
               },
               {
@@ -61203,8 +61203,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "220",
-                "away": "316"
+                "home": "239",
+                "away": "317"
               },
               {
                 "key": "passPct",
@@ -61817,7 +61817,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62335,8 +62335,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "68.5",
-                "away": "31.5"
+                "home": "68.2",
+                "away": "31.8"
               },
               {
                 "key": "totalShots",
@@ -62381,7 +62381,7 @@
               {
                 "key": "accuratePasses",
                 "home": "519",
-                "away": "207"
+                "away": "210"
               },
               {
                 "key": "passPct",
@@ -62926,22 +62926,32 @@
                 "relatedPlayer": null,
                 "teamName": "Manchester City",
                 "text": null
+              },
+              {
+                "id": "56236909_16",
+                "type": "GOAL",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Raphinha",
+                "relatedPlayer": "Dani Olmo with a through ball",
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59.9",
-                "away": "40.1"
+                "home": "60",
+                "away": "40"
               },
               {
                 "key": "totalShots",
-                "home": "15",
+                "home": "16",
                 "away": "6"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "5",
+                "home": "6",
                 "away": "4"
               },
               {
@@ -62952,7 +62962,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "12",
-                "away": "15"
+                "away": "16"
               },
               {
                 "key": "offsides",
@@ -62976,8 +62986,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "426",
-                "away": "263"
+                "home": "432",
+                "away": "265"
               },
               {
                 "key": "passPct",
@@ -63003,7 +63013,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63514,13 +63524,23 @@
                 "relatedPlayer": "Matheus Cunha",
                 "teamName": "Manchester United",
                 "text": null
+              },
+              {
+                "id": "56237053_15",
+                "type": "YELLOW_CARD",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Christoph Baumgartner",
+                "relatedPlayer": null,
+                "teamName": "RB Leipzig",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.8",
-                "away": "48.2"
+                "home": "51.4",
+                "away": "48.6"
               },
               {
                 "key": "totalShots",
@@ -63539,8 +63559,8 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "14",
-                "away": "13"
+                "home": "15",
+                "away": "14"
               },
               {
                 "key": "offsides",
@@ -63550,7 +63570,7 @@
               {
                 "key": "yellowCards",
                 "home": "2",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "redCards",
@@ -63564,8 +63584,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "363",
-                "away": "336"
+                "home": "366",
+                "away": "345"
               },
               {
                 "key": "passPct",
@@ -63591,7 +63611,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -64059,8 +64079,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.1",
-                "away": "56.9"
+                "home": "42.9",
+                "away": "57.1"
               },
               {
                 "key": "totalShots",
@@ -64104,8 +64124,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "371",
-                "away": "499"
+                "home": "372",
+                "away": "505"
               },
               {
                 "key": "passPct",
@@ -64131,7 +64151,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64623,17 +64643,37 @@
                 "relatedPlayer": null,
                 "teamName": "Roma",
                 "text": null
+              },
+              {
+                "id": "56237076_22",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Sporting de Portugal",
+                "text": null
+              },
+              {
+                "id": "56237077_23",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Sporting de Portugal",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.4",
-                "away": "45.6"
+                "home": "54.2",
+                "away": "45.8"
               },
               {
                 "key": "totalShots",
-                "home": "9",
+                "home": "10",
                 "away": "11"
               },
               {
@@ -64643,7 +64683,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "5",
+                "home": "4",
                 "away": "4"
               },
               {
@@ -64673,8 +64713,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "326",
-                "away": "247"
+                "home": "327",
+                "away": "249"
               },
               {
                 "key": "passPct",
@@ -66067,6 +66107,13 @@
       "athleteID": null
     },
     {
+      "player": "Raphinha",
+      "team": "FC Barcelona",
+      "goals": 5,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
       "player": "Aleksey Batrakov",
       "team": "Galatasaray",
       "goals": 4,
@@ -66106,13 +66153,6 @@
       "team": "Paris Saint-Germain",
       "goals": 4,
       "penalties": 1,
-      "athleteID": null
-    },
-    {
-      "player": "Raphinha",
-      "team": "FC Barcelona",
-      "goals": 4,
-      "penalties": 0,
       "athleteID": null
     },
     {
