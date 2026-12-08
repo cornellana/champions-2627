@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:52:57Z",
+  "lastUpdated": "2026-12-08T21:54:03Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61179,41 +61179,41 @@
                 "type": "SUBSTITUTION",
                 "minute": 88,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Leroy Sané",
+                "relatedPlayer": "Yunus Akgün",
                 "teamName": "Galatasaray",
                 "text": null
               },
               {
-                "id": "56239098_33",
+                "id": "56239321_33",
                 "type": "SUBSTITUTION",
                 "minute": 88,
+                "extraTime": null,
+                "playerName": "Domagoj Vida",
+                "relatedPlayer": "Razvan Marin",
+                "teamName": "AEK Atenas",
+                "text": null
+              },
+              {
+                "id": "56239098_34",
+                "type": "SUBSTITUTION",
+                "minute": 89,
                 "extraTime": null,
                 "playerName": "Deniz Gül",
                 "relatedPlayer": "Barış Alper Yilmaz",
                 "teamName": "Galatasaray",
-                "text": null
-              },
-              {
-                "id": "56239321_34",
-                "type": "SUBSTITUTION",
-                "minute": 89,
-                "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
-                "teamName": "AEK Atenas",
                 "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "47.1",
-                "away": "52.9"
+                "home": "47.5",
+                "away": "52.5"
               },
               {
                 "key": "totalShots",
-                "home": "11",
+                "home": "12",
                 "away": "22"
               },
               {
@@ -61223,7 +61223,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "4",
+                "home": "5",
                 "away": "5"
               },
               {
@@ -61253,8 +61253,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "321",
-                "away": "376"
+                "home": "326",
+                "away": "377"
               },
               {
                 "key": "passPct",
@@ -63816,13 +63816,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-1",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
           "details": {
@@ -64374,17 +64374,27 @@
                 "relatedPlayer": "Kevin De Bruyne",
                 "teamName": "Nápoles",
                 "text": null
+              },
+              {
+                "id": "56239363_21",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 4,
+                "playerName": "Costantino Favasuli",
+                "relatedPlayer": null,
+                "teamName": "Nápoles",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.8",
-                "away": "57.2"
+                "home": "42.9",
+                "away": "57.1"
               },
               {
                 "key": "totalShots",
-                "home": "17",
+                "home": "18",
                 "away": "19"
               },
               {
@@ -64400,7 +64410,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "9",
-                "away": "6"
+                "away": "7"
               },
               {
                 "key": "offsides",
@@ -64409,8 +64419,8 @@
               },
               {
                 "key": "yellowCards",
-                "home": "2",
-                "away": "2"
+                "home": "3",
+                "away": "3"
               },
               {
                 "key": "redCards",
@@ -64424,8 +64434,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "405",
-                "away": "552"
+                "home": "409",
+                "away": "553"
               },
               {
                 "key": "passPct",
@@ -64451,7 +64461,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
