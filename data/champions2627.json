@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:18:17Z",
+  "lastUpdated": "2026-12-08T21:19:24Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60631,7 +60631,7 @@
           "shootout": null,
           "state": "in",
           "clock": "56'",
-          "statusText": "Second Half",
+          "statusText": "In Progress",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
           "details": {
@@ -61098,8 +61098,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "39.3",
-                "away": "60.7"
+                "home": "38.9",
+                "away": "61.1"
               },
               {
                 "key": "totalShots",
@@ -61119,7 +61119,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "6",
-                "away": "11"
+                "away": "12"
               },
               {
                 "key": "offsides",
@@ -61143,8 +61143,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "139",
-                "away": "237"
+                "home": "142",
+                "away": "248"
               },
               {
                 "key": "passPct",
@@ -61170,7 +61170,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61610,13 +61610,33 @@
                 "relatedPlayer": "Maghnes Akliouche",
                 "teamName": "Paris Saint-Germain",
                 "text": null
+              },
+              {
+                "id": "56233113_5",
+                "type": "YELLOW_CARD",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Willian Pacho",
+                "relatedPlayer": null,
+                "teamName": "Paris Saint-Germain",
+                "text": null
+              },
+              {
+                "id": "56233115_6",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Mika Godts",
+                "relatedPlayer": "Senny Mayulu",
+                "teamName": "Paris Saint-Germain",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "34.5",
-                "away": "65.5"
+                "home": "34.2",
+                "away": "65.8"
               },
               {
                 "key": "totalShots",
@@ -61660,8 +61680,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "171",
-                "away": "371"
+                "home": "172",
+                "away": "376"
               },
               {
                 "key": "passPct",
@@ -61687,7 +61707,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62155,12 +62175,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "69",
-                "away": "31"
+                "home": "68.9",
+                "away": "31.1"
               },
               {
                 "key": "totalShots",
-                "home": "13",
+                "home": "14",
                 "away": "4"
               },
               {
@@ -62170,7 +62190,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "6",
+                "home": "7",
                 "away": "1"
               },
               {
@@ -62200,8 +62220,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "423",
-                "away": "165"
+                "home": "425",
+                "away": "167"
               },
               {
                 "key": "passPct",
@@ -62227,7 +62247,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62701,8 +62721,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59.8",
-                "away": "40.2"
+                "home": "61.8",
+                "away": "38.2"
               },
               {
                 "key": "totalShots",
@@ -62721,7 +62741,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "9",
+                "home": "10",
                 "away": "13"
               },
               {
@@ -62746,7 +62766,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "315",
+                "home": "346",
                 "away": "193"
               },
               {
@@ -62773,7 +62793,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63239,13 +63259,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.9",
-                "away": "45.1"
+                "home": "54.3",
+                "away": "45.7"
               },
               {
                 "key": "totalShots",
                 "home": "4",
-                "away": "20"
+                "away": "21"
               },
               {
                 "key": "shotsOnTarget",
@@ -63259,7 +63279,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "9",
+                "home": "10",
                 "away": "10"
               },
               {
@@ -63284,8 +63304,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "294",
-                "away": "237"
+                "home": "306",
+                "away": "255"
               },
               {
                 "key": "passPct",
@@ -63311,7 +63331,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -63739,8 +63759,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40.5",
-                "away": "59.5"
+                "home": "40",
+                "away": "60"
               },
               {
                 "key": "totalShots",
@@ -63760,7 +63780,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "3",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "offsides",
@@ -63785,7 +63805,7 @@
               {
                 "key": "accuratePasses",
                 "home": "276",
-                "away": "414"
+                "away": "424"
               },
               {
                 "key": "passPct",
@@ -64288,18 +64308,18 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.5",
-                "away": "45.5"
+                "home": "54.3",
+                "away": "45.7"
               },
               {
                 "key": "totalShots",
                 "home": "6",
-                "away": "10"
+                "away": "11"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "2",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "wonCorners",
@@ -64313,13 +64333,13 @@
               },
               {
                 "key": "offsides",
-                "home": "3",
+                "home": "4",
                 "away": "0"
               },
               {
                 "key": "yellowCards",
                 "home": "2",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "redCards",
@@ -64334,7 +64354,7 @@
               {
                 "key": "accuratePasses",
                 "home": "272",
-                "away": "208"
+                "away": "211"
               },
               {
                 "key": "passPct",
