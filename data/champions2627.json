@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:06:48Z",
+  "lastUpdated": "2026-12-08T20:07:55Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61027,17 +61027,17 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.1",
-                "away": "45.9"
+                "home": "54.8",
+                "away": "45.2"
               },
               {
                 "key": "totalShots",
-                "home": "1",
+                "home": "2",
                 "away": "1"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
@@ -61047,7 +61047,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "0",
+                "home": "1",
                 "away": "1"
               },
               {
@@ -61099,7 +61099,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61374,22 +61374,22 @@
                   "athleteID": "288897"
                 },
                 {
-                  "id": "355061",
-                  "jersey": 87,
-                  "name": "João Neves",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "355061"
-                },
-                {
                   "id": "345581",
                   "jersey": 33,
                   "name": "Warren Zaïre-Emery",
-                  "position": "RM",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "345581"
+                },
+                {
+                  "id": "355061",
+                  "jersey": 87,
+                  "name": "João Neves",
+                  "position": "RM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "355061"
                 },
                 {
                   "id": "229744",
@@ -61523,8 +61523,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "36.2",
-                "away": "63.8"
+                "home": "40.7",
+                "away": "59.3"
               },
               {
                 "key": "totalShots",
@@ -61568,8 +61568,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "17",
-                "away": "38"
+                "home": "23",
+                "away": "41"
               },
               {
                 "key": "passPct",
@@ -61595,7 +61595,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "7'",
+          "clock": "8'",
           "statusText": "First Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62075,7 +62075,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62508,22 +62508,22 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "47.5",
-                "away": "52.5"
+                "home": "49.2",
+                "away": "50.8"
               },
               {
                 "key": "totalShots",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
                 "key": "wonCorners",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
@@ -62580,7 +62580,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "4'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -62995,23 +62995,23 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "46.9",
-                "away": "53.1"
+                "home": "41",
+                "away": "59"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
                 "home": "0",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "foulsCommitted",
@@ -63021,7 +63021,7 @@
               {
                 "key": "offsides",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "yellowCards",
@@ -63041,12 +63041,12 @@
               {
                 "key": "accuratePasses",
                 "home": "7",
-                "away": "9"
+                "away": "13"
               },
               {
                 "key": "passPct",
-                "home": "0.5",
-                "away": "0.5"
+                "home": "0.4",
+                "away": "0.6"
               }
             ],
             "penalties": null
@@ -63067,7 +63067,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -63464,8 +63464,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "48.6",
-                "away": "51.4"
+                "home": "48.3",
+                "away": "51.7"
               },
               {
                 "key": "totalShots",
@@ -63480,7 +63480,7 @@
               {
                 "key": "wonCorners",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "foulsCommitted",
@@ -63509,12 +63509,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "29",
-                "away": "33"
+                "home": "35",
+                "away": "39"
               },
               {
                 "key": "passPct",
-                "home": "0.9",
+                "home": "0.8",
                 "away": "0.9"
               }
             ],
@@ -63536,7 +63536,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "5'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
