@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:03:28Z",
+  "lastUpdated": "2026-12-08T20:04:34Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61027,12 +61027,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "34.8",
-                "away": "65.2"
+                "home": "46.8",
+                "away": "53.2"
               },
               {
                 "key": "totalShots",
-                "home": "0",
+                "home": "1",
                 "away": "1"
               },
               {
@@ -61072,13 +61072,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "6",
-                "away": "14"
+                "home": "18",
+                "away": "22"
               },
               {
                 "key": "passPct",
                 "home": "0.8",
-                "away": "1.0"
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -61099,7 +61099,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61595,7 +61595,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -61649,22 +61649,22 @@
                   "athleteID": "276329"
                 },
                 {
-                  "id": "324660",
-                  "jersey": 8,
-                  "name": "Tom Bischof",
-                  "position": "AM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "324660"
-                },
-                {
                   "id": "359370",
                   "jersey": 45,
                   "name": "Aleksandar Pavlovic",
-                  "position": "LM",
+                  "position": "AM",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "359370"
+                },
+                {
+                  "id": "324660",
+                  "jersey": 8,
+                  "name": "Tom Bischof",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "324660"
                 },
                 {
                   "id": "190161",
@@ -61676,22 +61676,22 @@
                   "athleteID": "190161"
                 },
                 {
-                  "id": "257390",
-                  "jersey": 14,
-                  "name": "Luis Díaz",
-                  "position": "F",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "257390"
-                },
-                {
                   "id": "402841",
                   "jersey": 42,
                   "name": "Lennart Karl",
-                  "position": "AM-L",
+                  "position": "F",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "402841"
+                },
+                {
+                  "id": "257390",
+                  "jersey": 14,
+                  "name": "Luis Díaz",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "257390"
                 },
                 {
                   "id": "286831",
@@ -61992,8 +61992,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "61.5",
-                "away": "38.5"
+                "home": "80",
+                "away": "20"
               },
               {
                 "key": "totalShots",
@@ -62007,7 +62007,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
@@ -62037,13 +62037,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "6",
-                "away": "1"
+                "home": "31",
+                "away": "4"
               },
               {
                 "key": "passPct",
-                "home": "0.8",
-                "away": "0.2"
+                "home": "0.9",
+                "away": "0.4"
               }
             ],
             "penalties": null
@@ -62064,7 +62064,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62497,8 +62497,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "23.5",
-                "away": "76.5"
+                "home": "32.4",
+                "away": "67.6"
               },
               {
                 "key": "totalShots",
@@ -62517,7 +62517,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "2",
+                "home": "3",
                 "away": "0"
               },
               {
@@ -62542,13 +62542,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "2",
-                "away": "11"
+                "home": "9",
+                "away": "20"
               },
               {
                 "key": "passPct",
-                "home": "0.5",
-                "away": "0.8"
+                "home": "0.8",
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -62569,7 +62569,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "1'",
+          "clock": "2'",
           "statusText": "In Progress",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -62984,8 +62984,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "0",
-                "away": "100"
+                "home": "55.6",
+                "away": "44.4"
               },
               {
                 "key": "totalShots",
@@ -63005,7 +63005,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "offsides",
@@ -63029,13 +63029,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "0",
-                "away": "1"
+                "home": "3",
+                "away": "2"
               },
               {
                 "key": "passPct",
-                "home": "0.0",
-                "away": "1.0"
+                "home": "0.6",
+                "away": "0.5"
               }
             ],
             "penalties": null
@@ -63056,7 +63056,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -63453,8 +63453,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "100",
-                "away": "0"
+                "home": "86.8",
+                "away": "13.2"
               },
               {
                 "key": "totalShots",
@@ -63473,7 +63473,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
@@ -63498,13 +63498,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "1",
-                "away": "0"
+                "home": "29",
+                "away": "4"
               },
               {
                 "key": "passPct",
-                "home": "1.0",
-                "away": "0.0"
+                "home": "0.9",
+                "away": "0.8"
               }
             ],
             "penalties": null
@@ -63525,8 +63525,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
-          "statusText": "First Half",
+          "clock": "3'",
+          "statusText": "In Progress",
           "stadium": "Olimpico",
           "venueCity": "Roma",
           "details": {
@@ -63728,13 +63728,13 @@
                   "athleteID": "177898"
                 },
                 {
-                  "id": "398054",
-                  "jersey": 73,
-                  "name": "Eduardo Felicíssimo",
+                  "id": "105237",
+                  "jersey": 55,
+                  "name": "Ibrahima Ba",
                   "position": "CD",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "398054"
+                  "athleteID": "105237"
                 },
                 {
                   "id": "304106",
@@ -63746,13 +63746,13 @@
                   "athleteID": "304106"
                 },
                 {
-                  "id": "105237",
-                  "jersey": 55,
-                  "name": "Ibrahima Ba",
+                  "id": "398054",
+                  "jersey": 73,
+                  "name": "Eduardo Felicíssimo",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "105237"
+                  "athleteID": "398054"
                 },
                 {
                   "id": "331426",
@@ -63931,8 +63931,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.1",
-                "away": "42.9"
+                "home": "43.3",
+                "away": "56.7"
               },
               {
                 "key": "totalShots",
@@ -63951,7 +63951,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "0",
+                "home": "2",
                 "away": "0"
               },
               {
@@ -63977,12 +63977,12 @@
               {
                 "key": "accuratePasses",
                 "home": "9",
-                "away": "6"
+                "away": "12"
               },
               {
                 "key": "passPct",
-                "home": "0.8",
-                "away": "0.7"
+                "home": "0.7",
+                "away": "0.8"
               }
             ],
             "penalties": null
