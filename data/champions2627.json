@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:57:23Z",
+  "lastUpdated": "2026-12-08T21:58:29Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+4'",
+          "clock": "90'+5'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61223,6 +61223,26 @@
                 "relatedPlayer": null,
                 "teamName": "AEK Atenas",
                 "text": null
+              },
+              {
+                "id": "56239464_37",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": "Mario Lemina",
+                "relatedPlayer": null,
+                "teamName": "Galatasaray",
+                "text": null
+              },
+              {
+                "id": "56239465_38",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": "Lazaros Rota",
+                "relatedPlayer": null,
+                "teamName": "AEK Atenas",
+                "text": null
               }
             ],
             "teamStats": [
@@ -61258,8 +61278,8 @@
               },
               {
                 "key": "yellowCards",
-                "home": "2",
-                "away": "3"
+                "home": "3",
+                "away": "4"
               },
               {
                 "key": "redCards",
@@ -66173,6 +66193,16 @@
       "position": 7
     },
     {
+      "team": "Sporting de Portugal",
+      "played": 6,
+      "won": 3,
+      "drawn": 2,
+      "lost": 1,
+      "goalsFor": 10,
+      "goalsAgainst": 6,
+      "position": 8
+    },
+    {
       "team": "Aston Villa",
       "played": 6,
       "won": 3,
@@ -66180,7 +66210,7 @@
       "lost": 2,
       "goalsFor": 13,
       "goalsAgainst": 8,
-      "position": 8
+      "position": 9
     },
     {
       "team": "Manchester City",
@@ -66190,16 +66220,6 @@
       "lost": 2,
       "goalsFor": 15,
       "goalsAgainst": 11,
-      "position": 9
-    },
-    {
-      "team": "Sporting de Portugal",
-      "played": 5,
-      "won": 3,
-      "drawn": 1,
-      "lost": 1,
-      "goalsFor": 10,
-      "goalsAgainst": 6,
       "position": 10
     },
     {
@@ -66343,6 +66363,16 @@
       "position": 24
     },
     {
+      "team": "Roma",
+      "played": 6,
+      "won": 1,
+      "drawn": 3,
+      "lost": 2,
+      "goalsFor": 12,
+      "goalsAgainst": 10,
+      "position": 25
+    },
+    {
       "team": "LASK",
       "played": 5,
       "won": 2,
@@ -66350,7 +66380,7 @@
       "lost": 3,
       "goalsFor": 10,
       "goalsAgainst": 10,
-      "position": 25
+      "position": 26
     },
     {
       "team": "Oporto",
@@ -66360,16 +66390,6 @@
       "lost": 3,
       "goalsFor": 7,
       "goalsAgainst": 7,
-      "position": 26
-    },
-    {
-      "team": "Roma",
-      "played": 5,
-      "won": 1,
-      "drawn": 2,
-      "lost": 2,
-      "goalsFor": 12,
-      "goalsAgainst": 10,
       "position": 27
     },
     {
