@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T22:00:41Z",
+  "lastUpdated": "2026-12-08T22:01:48Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,8 +60630,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+8'",
-          "statusText": "Second Half",
+          "clock": "90'+9'",
+          "statusText": "In Progress",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
           "details": {
@@ -61225,7 +61225,17 @@
                 "text": null
               },
               {
-                "id": "56239464_37",
+                "id": "56239465_37",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Lazaros Rota",
+                "relatedPlayer": null,
+                "teamName": "AEK Atenas",
+                "text": null
+              },
+              {
+                "id": "56239464_38",
                 "type": "YELLOW_CARD",
                 "minute": 90,
                 "extraTime": 5,
@@ -61235,13 +61245,23 @@
                 "text": null
               },
               {
-                "id": "56239465_38",
-                "type": "YELLOW_CARD",
+                "id": "56239489_39",
+                "type": "RED_CARD",
                 "minute": 90,
-                "extraTime": 3,
-                "playerName": "Lazaros Rota",
+                "extraTime": 8,
+                "playerName": "Second yellow card to Lazaros Rota",
                 "relatedPlayer": null,
                 "teamName": "AEK Atenas",
+                "text": null
+              },
+              {
+                "id": "56239490_40",
+                "type": "RED_CARD",
+                "minute": 90,
+                "extraTime": 8,
+                "playerName": "Barış Alper Yilmaz",
+                "relatedPlayer": null,
+                "teamName": "Galatasaray",
                 "text": null
               }
             ],
@@ -61278,13 +61298,13 @@
               },
               {
                 "key": "yellowCards",
-                "home": "3",
+                "home": "2",
                 "away": "4"
               },
               {
                 "key": "redCards",
-                "home": "0",
-                "away": "0"
+                "home": "1",
+                "away": "1"
               },
               {
                 "key": "saves",
