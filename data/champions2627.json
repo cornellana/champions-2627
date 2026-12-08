@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:24:59Z",
+  "lastUpdated": "2026-12-08T21:26:07Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61180,7 +61180,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61655,8 +61655,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "34.3",
-                "away": "65.7"
+                "home": "34.1",
+                "away": "65.9"
               },
               {
                 "key": "totalShots",
@@ -61671,7 +61671,7 @@
               {
                 "key": "wonCorners",
                 "home": "4",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "foulsCommitted",
@@ -61700,8 +61700,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "185",
-                "away": "405"
+                "home": "187",
+                "away": "412"
               },
               {
                 "key": "passPct",
@@ -61727,7 +61727,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62200,13 +62200,23 @@
                 "relatedPlayer": "David Jurásek with a cross following a fast break",
                 "teamName": "Slavia de Praga",
                 "text": null
+              },
+              {
+                "id": "56234717_13",
+                "type": "SUBSTITUTION",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Slavia de Praga",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "67.8",
-                "away": "32.2"
+                "home": "67.7",
+                "away": "32.3"
               },
               {
                 "key": "totalShots",
@@ -62250,8 +62260,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "446",
-                "away": "183"
+                "home": "450",
+                "away": "184"
               },
               {
                 "key": "passPct",
@@ -62277,7 +62287,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62746,13 +62756,43 @@
                 "relatedPlayer": "Elliot Anderson",
                 "teamName": "Manchester City",
                 "text": null
+              },
+              {
+                "id": "56234578_11",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Rayan Cherki",
+                "relatedPlayer": "Enzo Fernández",
+                "teamName": "Manchester City",
+                "text": null
+              },
+              {
+                "id": "56234579_12",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Rico Lewis",
+                "relatedPlayer": "Matheus Nunes",
+                "teamName": "Manchester City",
+                "text": null
+              },
+              {
+                "id": "56234580_13",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Antoine Semenyo",
+                "relatedPlayer": "Jérémy Doku",
+                "teamName": "Manchester City",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "61.2",
-                "away": "38.8"
+                "home": "61.5",
+                "away": "38.5"
               },
               {
                 "key": "totalShots",
@@ -62796,13 +62836,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "390",
-                "away": "226"
+                "home": "397",
+                "away": "227"
               },
               {
                 "key": "passPct",
                 "home": "0.9",
-                "away": "0.9"
+                "away": "0.8"
               }
             ],
             "penalties": null
@@ -62823,7 +62863,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63304,13 +63344,23 @@
                 "relatedPlayer": null,
                 "teamName": "RB Leipzig",
                 "text": null
+              },
+              {
+                "id": "56234635_10",
+                "type": "SUBSTITUTION",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "RB Leipzig",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53",
-                "away": "47"
+                "home": "52.6",
+                "away": "47.4"
               },
               {
                 "key": "totalShots",
@@ -63354,13 +63404,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "314",
-                "away": "276"
+                "home": "317",
+                "away": "286"
               },
               {
                 "key": "passPct",
                 "home": "0.8",
-                "away": "0.8"
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -63381,7 +63431,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -63808,7 +63858,7 @@
               {
                 "id": "56234387_6",
                 "type": "YELLOW_CARD",
-                "minute": 66,
+                "minute": 65,
                 "extraTime": null,
                 "playerName": "Scott McTominay",
                 "relatedPlayer": null,
@@ -63819,13 +63869,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.6",
-                "away": "58.4"
+                "home": "42",
+                "away": "58"
               },
               {
                 "key": "totalShots",
                 "home": "10",
-                "away": "13"
+                "away": "15"
               },
               {
                 "key": "shotsOnTarget",
@@ -63864,8 +63914,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "311",
-                "away": "445"
+                "home": "320",
+                "away": "452"
               },
               {
                 "key": "passPct",
@@ -63891,7 +63941,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64378,8 +64428,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "52.5",
-                "away": "47.5"
+                "home": "52",
+                "away": "48"
               },
               {
                 "key": "totalShots",
@@ -64404,7 +64454,7 @@
               {
                 "key": "offsides",
                 "home": "5",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "yellowCards",
@@ -64423,8 +64473,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "273",
-                "away": "229"
+                "home": "274",
+                "away": "235"
               },
               {
                 "key": "passPct",
