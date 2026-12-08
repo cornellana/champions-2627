@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:57:01Z",
+  "lastUpdated": "2026-12-08T20:58:09Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -62757,13 +62757,13 @@
                   "athleteID": "239350"
                 },
                 {
-                  "id": "124091",
-                  "jersey": 8,
-                  "name": "Bruno Fernandes",
+                  "id": "276327",
+                  "jersey": 11,
+                  "name": "Joshua Zirkzee",
                   "position": "AM",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "124091"
+                  "athleteID": "276327"
                 },
                 {
                   "id": "231167",
@@ -62784,22 +62784,22 @@
                   "athleteID": "314858"
                 },
                 {
-                  "id": "276327",
-                  "jersey": 11,
-                  "name": "Joshua Zirkzee",
-                  "position": "F",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "276327"
-                },
-                {
                   "id": "259902",
                   "jersey": 10,
                   "name": "Matheus Cunha",
-                  "position": "AM-L",
+                  "position": "F",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "259902"
+                },
+                {
+                  "id": "124091",
+                  "jersey": 8,
+                  "name": "Bruno Fernandes",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "124091"
                 },
                 {
                   "id": "271170",
@@ -64148,7 +64148,7 @@
               },
               {
                 "key": "shotsOnTarget",
-                "home": "1",
+                "home": "2",
                 "away": "2"
               },
               {
