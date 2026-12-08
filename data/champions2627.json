@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:46:21Z",
+  "lastUpdated": "2026-12-08T20:01:13Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60647,15 +60647,490 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": null,
+          "result": "0-0",
           "aggregate": null,
           "shootout": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
+          "state": "in",
+          "clock": "1'",
+          "statusText": "First Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
-          "details": null
+          "details": {
+            "homeLineup": {
+              "formation": "4-2-3-1",
+              "players": [
+                {
+                  "id": "265958",
+                  "jersey": 1,
+                  "name": "Zion Suzuki",
+                  "position": "G",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "265958"
+                },
+                {
+                  "id": "251100",
+                  "jersey": 14,
+                  "name": "Pau Torres",
+                  "position": "CD-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "251100"
+                },
+                {
+                  "id": "204679",
+                  "jersey": 3,
+                  "name": "Victor Lindelöf",
+                  "position": "CD-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "204679"
+                },
+                {
+                  "id": "281125",
+                  "jersey": 22,
+                  "name": "Ian Maatsen",
+                  "position": "LB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "281125"
+                },
+                {
+                  "id": "281121",
+                  "jersey": 4,
+                  "name": "Taylor Harwood-Bellis",
+                  "position": "RB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "281121"
+                },
+                {
+                  "id": "386992",
+                  "jersey": 44,
+                  "name": "Johan Manzambi",
+                  "position": "AM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "386992"
+                },
+                {
+                  "id": "174550",
+                  "jersey": 27,
+                  "name": "Leon Goretzka",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "174550"
+                },
+                {
+                  "id": "250936",
+                  "jersey": 8,
+                  "name": "Boubacar Kamara",
+                  "position": "RM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "250936"
+                },
+                {
+                  "id": "308524",
+                  "jersey": 11,
+                  "name": "Nicolas Jackson",
+                  "position": "F",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "308524"
+                },
+                {
+                  "id": "388522",
+                  "jersey": 19,
+                  "name": "Ibrahim Mbaye",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "388522"
+                },
+                {
+                  "id": "162843",
+                  "jersey": 7,
+                  "name": "John McGinn",
+                  "position": "AM-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "162843"
+                },
+                {
+                  "id": "152469",
+                  "jersey": 6,
+                  "name": "Ross Barkley",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "152469"
+                },
+                {
+                  "id": "301524",
+                  "jersey": 35,
+                  "name": "João Gomes",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "301524"
+                },
+                {
+                  "id": "236209",
+                  "jersey": 18,
+                  "name": "Tammy Abraham",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "236209"
+                },
+                {
+                  "id": "366248",
+                  "jersey": 53,
+                  "name": "George Hemmings",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "366248"
+                },
+                {
+                  "id": "214375",
+                  "jersey": 10,
+                  "name": "Emiliano Buendía",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "214375"
+                },
+                {
+                  "id": "132233",
+                  "jersey": 40,
+                  "name": "Marco Bizot",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "132233"
+                },
+                {
+                  "id": "234698",
+                  "jersey": 2,
+                  "name": "Matty Cash",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "234698"
+                },
+                {
+                  "id": "235319",
+                  "jersey": 42,
+                  "name": "James Wright",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "235319"
+                },
+                {
+                  "id": "310607",
+                  "jersey": 26,
+                  "name": "Lamare Bogarde",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "310607"
+                },
+                {
+                  "id": "250945",
+                  "jersey": 29,
+                  "name": "Aaron Wan-Bissaka",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "250945"
+                },
+                {
+                  "id": "181312",
+                  "jersey": 5,
+                  "name": "Tyrone Mings",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "181312"
+                },
+                {
+                  "id": "382839",
+                  "jersey": 47,
+                  "name": "Alysson",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "382839"
+                }
+              ]
+            },
+            "awayLineup": {
+              "formation": "4-3-3",
+              "players": [
+                {
+                  "id": "248699",
+                  "jersey": 39,
+                  "name": "Matvei Safonov",
+                  "position": "G",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "248699"
+                },
+                {
+                  "id": "287005",
+                  "jersey": 51,
+                  "name": "Willian Pacho",
+                  "position": "CD-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "287005"
+                },
+                {
+                  "id": "304503",
+                  "jersey": 6,
+                  "name": "Illia Zabarnyi",
+                  "position": "CD-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "304503"
+                },
+                {
+                  "id": "290591",
+                  "jersey": 25,
+                  "name": "Nuno Mendes",
+                  "position": "LB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "290591"
+                },
+                {
+                  "id": "240233",
+                  "jersey": 2,
+                  "name": "Achraf Hakimi",
+                  "position": "RB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "240233"
+                },
+                {
+                  "id": "288897",
+                  "jersey": 17,
+                  "name": "Vitinha",
+                  "position": "CM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "288897"
+                },
+                {
+                  "id": "355061",
+                  "jersey": 87,
+                  "name": "João Neves",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "355061"
+                },
+                {
+                  "id": "345581",
+                  "jersey": 33,
+                  "name": "Warren Zaïre-Emery",
+                  "position": "RM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "345581"
+                },
+                {
+                  "id": "229744",
+                  "jersey": 10,
+                  "name": "Ousmane Dembélé",
+                  "position": "F",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "229744"
+                },
+                {
+                  "id": "379088",
+                  "jersey": 24,
+                  "name": "Senny Mayulu",
+                  "position": "LF",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "379088"
+                },
+                {
+                  "id": "329690",
+                  "jersey": 11,
+                  "name": "Maghnes Akliouche",
+                  "position": "RF",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "329690"
+                },
+                {
+                  "id": "160115",
+                  "jersey": 12,
+                  "name": "Lucas Digne",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "160115"
+                },
+                {
+                  "id": "5328183",
+                  "jersey": 90,
+                  "name": "Arthur Bar",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "5328183"
+                },
+                {
+                  "id": "403578",
+                  "jersey": 27,
+                  "name": "Dro Fernández",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "403578"
+                },
+                {
+                  "id": "288925",
+                  "jersey": 30,
+                  "name": "Lucas Chevalier",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "288925"
+                },
+                {
+                  "id": "265869",
+                  "jersey": 9,
+                  "name": "Ferran Torres",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "265869"
+                },
+                {
+                  "id": "196200",
+                  "jersey": 21,
+                  "name": "Lucas Hernández",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "196200"
+                },
+                {
+                  "id": "159047",
+                  "jersey": 5,
+                  "name": "Marquinhos",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "159047"
+                },
+                {
+                  "id": "403981",
+                  "jersey": 42,
+                  "name": "David Boly",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "403981"
+                },
+                {
+                  "id": "316128",
+                  "jersey": 4,
+                  "name": "Lucas Beraldo",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "316128"
+                },
+                {
+                  "id": "403419",
+                  "jersey": 47,
+                  "name": "Quentin Ndjantou",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "403419"
+                },
+                {
+                  "id": "353363",
+                  "jersey": 22,
+                  "name": "Mika Godts",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "353363"
+                }
+              ]
+            },
+            "events": null,
+            "teamStats": [
+              {
+                "key": "possessionPct",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "totalShots",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "shotsOnTarget",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "wonCorners",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "foulsCommitted",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "offsides",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "yellowCards",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "redCards",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "saves",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "accuratePasses",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "passPct",
+                "home": "0.0",
+                "away": "0.0"
+              }
+            ],
+            "penalties": null
+          }
         },
         {
           "id": "401915284",
@@ -60668,15 +61143,463 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": null,
+          "result": "0-0",
           "aggregate": null,
           "shootout": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
+          "state": "in",
+          "clock": "1'",
+          "statusText": "First Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
-          "details": null
+          "details": {
+            "homeLineup": {
+              "formation": "4-2-3-1",
+              "players": [
+                {
+                  "id": "113733",
+                  "jersey": 26,
+                  "name": "Sven Ulreich",
+                  "position": "G",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "113733"
+                },
+                {
+                  "id": "157688",
+                  "jersey": 3,
+                  "name": "Kim Min-Jae",
+                  "position": "CD-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "157688"
+                },
+                {
+                  "id": "222793",
+                  "jersey": 2,
+                  "name": "Dayot Upamecano",
+                  "position": "CD-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "222793"
+                },
+                {
+                  "id": "97111",
+                  "jersey": 21,
+                  "name": "Hiroki Ito",
+                  "position": "LB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "97111"
+                },
+                {
+                  "id": "276329",
+                  "jersey": 44,
+                  "name": "Josip Stanisic",
+                  "position": "RB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "276329"
+                },
+                {
+                  "id": "324660",
+                  "jersey": 8,
+                  "name": "Tom Bischof",
+                  "position": "AM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "324660"
+                },
+                {
+                  "id": "359370",
+                  "jersey": 45,
+                  "name": "Aleksandar Pavlovic",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "359370"
+                },
+                {
+                  "id": "190161",
+                  "jersey": 6,
+                  "name": "Joshua Kimmich",
+                  "position": "RM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "190161"
+                },
+                {
+                  "id": "257390",
+                  "jersey": 14,
+                  "name": "Luis Díaz",
+                  "position": "F",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "257390"
+                },
+                {
+                  "id": "402841",
+                  "jersey": 42,
+                  "name": "Lennart Karl",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "402841"
+                },
+                {
+                  "id": "286831",
+                  "jersey": 17,
+                  "name": "Michael Olise",
+                  "position": "AM-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "286831"
+                },
+                {
+                  "id": "3104145",
+                  "jersey": 36,
+                  "name": "Noah Codjo-Evora",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "3104145"
+                },
+                {
+                  "id": "120829",
+                  "jersey": 11,
+                  "name": "Nathaniel Brown",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "120829"
+                },
+                {
+                  "id": "3110056",
+                  "jersey": 38,
+                  "name": "David Podar-Stiube",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "3110056"
+                },
+                {
+                  "id": "409016",
+                  "jersey": 39,
+                  "name": "Bara Sapoko Ndiaye",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "409016"
+                },
+                {
+                  "id": "236721",
+                  "jersey": 19,
+                  "name": "Alphonso Davies",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "236721"
+                },
+                {
+                  "id": "287225",
+                  "jersey": 23,
+                  "name": "Sacha Boey",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "287225"
+                },
+                {
+                  "id": "188052",
+                  "jersey": 4,
+                  "name": "Jonathan Tah",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "188052"
+                },
+                {
+                  "id": "3104151",
+                  "jersey": 46,
+                  "name": "Tim Binder",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "3104151"
+                },
+                {
+                  "id": "409827",
+                  "jersey": 35,
+                  "name": "Jannis Bärtl",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "409827"
+                }
+              ]
+            },
+            "awayLineup": {
+              "formation": "3-4-2-1",
+              "players": [
+                {
+                  "id": "291407",
+                  "jersey": 35,
+                  "name": "Jakub Markovic",
+                  "position": "G",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "291407"
+                },
+                {
+                  "id": "290116",
+                  "jersey": 4,
+                  "name": "David Zima",
+                  "position": "CD",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "290116"
+                },
+                {
+                  "id": "220165",
+                  "jersey": 6,
+                  "name": "Ange N'Guessan",
+                  "position": "CD-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "220165"
+                },
+                {
+                  "id": "280885",
+                  "jersey": 3,
+                  "name": "Tomás Holes",
+                  "position": "CD-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "280885"
+                },
+                {
+                  "id": "249525",
+                  "jersey": 23,
+                  "name": "Michal Sadílek",
+                  "position": "CM-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "249525"
+                },
+                {
+                  "id": "410093",
+                  "jersey": 30,
+                  "name": "Wiktor Nowak",
+                  "position": "CM-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "410093"
+                },
+                {
+                  "id": "335996",
+                  "jersey": 39,
+                  "name": "David Jurásek",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "335996"
+                },
+                {
+                  "id": "283008",
+                  "jersey": 27,
+                  "name": "Tomás Vlcek",
+                  "position": "RM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "283008"
+                },
+                {
+                  "id": "3098601",
+                  "jersey": 20,
+                  "name": "Emmanuel Dennis Ayaosi",
+                  "position": "F",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "3098601"
+                },
+                {
+                  "id": "418535",
+                  "jersey": 15,
+                  "name": "Mubarak Suleiman",
+                  "position": "CF-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "418535"
+                },
+                {
+                  "id": "3099524",
+                  "jersey": 8,
+                  "name": "Oskar Kubiak",
+                  "position": "CF-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "3099524"
+                },
+                {
+                  "id": "175766",
+                  "jersey": 26,
+                  "name": "Ivan Schranz",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "175766"
+                },
+                {
+                  "id": "3111595",
+                  "jersey": 53,
+                  "name": "Matěj Kotrba",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "3111595"
+                },
+                {
+                  "id": "413940",
+                  "jersey": 43,
+                  "name": "Eliás Piták",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "413940"
+                },
+                {
+                  "id": "412120",
+                  "jersey": 29,
+                  "name": "Nazar Domchak",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "412120"
+                },
+                {
+                  "id": "395008",
+                  "jersey": 45,
+                  "name": "Jakub Kolísek",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "395008"
+                },
+                {
+                  "id": "403926",
+                  "jersey": 47,
+                  "name": "David Barcot",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "403926"
+                },
+                {
+                  "id": "417931",
+                  "jersey": 14,
+                  "name": "Samuel Isife",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "417931"
+                },
+                {
+                  "id": "343733",
+                  "jersey": 13,
+                  "name": "Mojmír Chytil",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "343733"
+                },
+                {
+                  "id": "411696",
+                  "jersey": 40,
+                  "name": "Adam Rezek",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "411696"
+                },
+                {
+                  "id": "352303",
+                  "jersey": 42,
+                  "name": "Mikulás Konecny",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "352303"
+                },
+                {
+                  "id": "420913",
+                  "jersey": 32,
+                  "name": "Pavel Kacor",
+                  "position": "SUB",
+                  "isStarter": false,
+                  "events": null,
+                  "athleteID": "420913"
+                }
+              ]
+            },
+            "events": null,
+            "teamStats": [
+              {
+                "key": "possessionPct",
+                "home": "33.3",
+                "away": "66.7"
+              },
+              {
+                "key": "totalShots",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "shotsOnTarget",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "wonCorners",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "foulsCommitted",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "offsides",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "yellowCards",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "redCards",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "saves",
+                "home": "0",
+                "away": "0"
+              },
+              {
+                "key": "accuratePasses",
+                "home": "1",
+                "away": "1"
+              },
+              {
+                "key": "passPct",
+                "home": "1.0",
+                "away": "0.5"
+              }
+            ],
+            "penalties": null
+          }
         },
         {
           "id": "401915285",
