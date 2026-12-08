@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:27:32Z",
+  "lastUpdated": "2026-12-08T19:28:40Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59812,12 +59812,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44",
-                "away": "56"
+                "home": "44.2",
+                "away": "55.8"
               },
               {
                 "key": "totalShots",
-                "home": "18",
+                "home": "21",
                 "away": "15"
               },
               {
@@ -59827,7 +59827,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "3",
+                "home": "4",
                 "away": "3"
               },
               {
@@ -59857,8 +59857,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "316",
-                "away": "425"
+                "home": "324",
+                "away": "429"
               },
               {
                 "key": "passPct",
@@ -59884,7 +59884,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "83'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60468,13 +60468,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60",
-                "away": "40"
+                "home": "60.1",
+                "away": "39.9"
               },
               {
                 "key": "totalShots",
                 "home": "24",
-                "away": "12"
+                "away": "13"
               },
               {
                 "key": "shotsOnTarget",
@@ -60489,7 +60489,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "11",
-                "away": "8"
+                "away": "9"
               },
               {
                 "key": "offsides",
@@ -60513,8 +60513,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "464",
-                "away": "283"
+                "home": "471",
+                "away": "285"
               },
               {
                 "key": "passPct",
