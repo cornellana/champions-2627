@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:00:25Z",
+  "lastUpdated": "2026-12-08T21:02:37Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -61150,8 +61150,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
           "details": {
@@ -61580,6 +61580,16 @@
                 "relatedPlayer": "Johan Manzambi following a fast break",
                 "teamName": "Aston Villa",
                 "text": null
+              },
+              {
+                "id": "56229619_3",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Ferran Torres",
+                "relatedPlayer": "Maghnes Akliouche",
+                "teamName": "Paris Saint-Germain",
+                "text": null
               }
             ],
             "teamStats": [
@@ -61630,8 +61640,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "137",
-                "away": "284"
+                "home": "138",
+                "away": "283"
               },
               {
                 "key": "passPct",
