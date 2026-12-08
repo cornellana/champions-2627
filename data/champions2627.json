@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T18:13:01Z",
+  "lastUpdated": "2026-12-08T18:14:08Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "28'",
+          "clock": "29'",
           "statusText": "First Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59780,11 +59780,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "2-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "28'",
+          "clock": "29'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60253,23 +60253,33 @@
                 "relatedPlayer": "Tajon Buchanan because of an injury",
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56213555_17",
+                "type": "GOAL",
+                "minute": 27,
+                "extraTime": null,
+                "playerName": "Veljko Simic",
+                "relatedPlayer": "Ivan Lepinjica",
+                "teamName": "Sabah",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.9",
-                "away": "45.1"
+                "home": "55.2",
+                "away": "44.8"
               },
               {
                 "key": "totalShots",
                 "home": "12",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "6",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "wonCorners",
@@ -60303,7 +60313,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "146",
+                "home": "148",
                 "away": "113"
               },
               {
