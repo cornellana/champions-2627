@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:20:54Z",
+  "lastUpdated": "2026-12-08T19:22:01Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59234,11 +59234,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-1",
+          "result": "3-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59757,13 +59757,23 @@
                 "relatedPlayer": "Kristoffer Haugen",
                 "teamName": "Viking",
                 "text": null
+              },
+              {
+                "id": "56215919_12",
+                "type": "GOAL",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Gianni Stensness",
+                "relatedPlayer": "Zlatko Tripic with a through ball following a set piece situation",
+                "teamName": "Viking",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.2",
-                "away": "55.8"
+                "home": "44.1",
+                "away": "55.9"
               },
               {
                 "key": "totalShots",
@@ -59808,7 +59818,7 @@
               {
                 "key": "accuratePasses",
                 "home": "300",
-                "away": "403"
+                "away": "404"
               },
               {
                 "key": "passPct",
@@ -59834,7 +59844,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "76'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60408,8 +60418,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59",
-                "away": "41"
+                "home": "59.6",
+                "away": "40.4"
               },
               {
                 "key": "totalShots",
@@ -60453,8 +60463,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "409",
-                "away": "260"
+                "home": "435",
+                "away": "270"
               },
               {
                 "key": "passPct",
