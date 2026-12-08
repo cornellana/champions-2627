@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T18:05:10Z",
+  "lastUpdated": "2026-12-08T18:06:16Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59234,11 +59234,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59677,22 +59677,32 @@
                 "relatedPlayer": null,
                 "teamName": "Viking",
                 "text": null
+              },
+              {
+                "id": "56213288_2",
+                "type": "GOAL",
+                "minute": 19,
+                "extraTime": null,
+                "playerName": "Peter Christiansen",
+                "relatedPlayer": "Henrik Bjørdal with a through ball",
+                "teamName": "Viking",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "48.6",
-                "away": "51.4"
+                "home": "48.8",
+                "away": "51.2"
               },
               {
                 "key": "totalShots",
-                "home": "6",
+                "home": "7",
                 "away": "1"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "1",
+                "home": "2",
                 "away": "0"
               },
               {
@@ -59702,7 +59712,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "2",
+                "home": "3",
                 "away": "2"
               },
               {
@@ -59727,12 +59737,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "82",
-                "away": "91"
+                "home": "83",
+                "away": "92"
               },
               {
                 "key": "passPct",
-                "home": "0.9",
+                "home": "0.8",
                 "away": "0.9"
               }
             ],
@@ -59754,7 +59764,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60228,8 +60238,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.8",
-                "away": "41.2"
+                "home": "56.8",
+                "away": "43.2"
               },
               {
                 "key": "totalShots",
@@ -60273,13 +60283,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "107",
-                "away": "68"
+                "home": "110",
+                "away": "79"
               },
               {
                 "key": "passPct",
                 "home": "0.9",
-                "away": "0.8"
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -61975,6 +61985,13 @@
       "athleteID": null
     },
     {
+      "player": "Peter Christiansen",
+      "team": "Viking",
+      "goals": 3,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
       "player": "Phil Foden",
       "team": "Manchester City",
       "goals": 3,
@@ -62040,13 +62057,6 @@
     {
       "player": "Carlos Augusto",
       "team": "Inter de Milán",
-      "goals": 2,
-      "penalties": 0,
-      "athleteID": null
-    },
-    {
-      "player": "Carlos Forbs",
-      "team": "Brujas",
       "goals": 2,
       "penalties": 0,
       "athleteID": null
