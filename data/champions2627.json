@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:55:08Z",
+  "lastUpdated": "2026-12-08T17:56:15Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "9'",
+          "clock": "10'",
           "statusText": "First Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59671,8 +59671,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53.7",
-                "away": "46.3"
+                "home": "57.1",
+                "away": "42.9"
               },
               {
                 "key": "totalShots",
@@ -59716,8 +59716,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "40",
-                "away": "35"
+                "home": "51",
+                "away": "39"
               },
               {
                 "key": "passPct",
@@ -59739,11 +59739,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "10'",
+          "clock": "11'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60172,21 +60172,32 @@
                 }
               ]
             },
-            "events": null,
+            "events": [
+              {
+                "id": "56212875_1",
+                "type": "GOAL",
+                "minute": 10,
+                "extraTime": null,
+                "playerName": "Ayoze Pérez",
+                "relatedPlayer": "Nicolas Pepe",
+                "teamName": "Villarreal",
+                "text": null
+              }
+            ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59.2",
-                "away": "40.8"
+                "home": "60.3",
+                "away": "39.7"
               },
               {
                 "key": "totalShots",
-                "home": "8",
+                "home": "9",
                 "away": "1"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "4",
+                "home": "5",
                 "away": "1"
               },
               {
@@ -60221,8 +60232,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "62",
-                "away": "37"
+                "home": "67",
+                "away": "38"
               },
               {
                 "key": "passPct",
