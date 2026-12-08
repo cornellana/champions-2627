@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:19:49Z",
+  "lastUpdated": "2026-12-08T19:20:54Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59747,22 +59747,32 @@
                 "relatedPlayer": null,
                 "teamName": "Viking",
                 "text": null
+              },
+              {
+                "id": "56215914_11",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Vetle Auklend",
+                "relatedPlayer": "Kristoffer Haugen",
+                "teamName": "Viking",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.1",
-                "away": "55.9"
+                "home": "44.2",
+                "away": "55.8"
               },
               {
                 "key": "totalShots",
-                "home": "16",
+                "home": "17",
                 "away": "15"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "5",
+                "home": "6",
                 "away": "4"
               },
               {
@@ -59773,7 +59783,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "13",
-                "away": "10"
+                "away": "11"
               },
               {
                 "key": "offsides",
@@ -59792,12 +59802,12 @@
               },
               {
                 "key": "saves",
-                "home": "1",
+                "home": "2",
                 "away": "3"
               },
               {
                 "key": "accuratePasses",
-                "home": "298",
+                "home": "300",
                 "away": "403"
               },
               {
@@ -59824,7 +59834,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
