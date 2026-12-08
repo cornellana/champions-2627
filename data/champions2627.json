@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T18:10:44Z",
+  "lastUpdated": "2026-12-08T18:11:53Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59234,11 +59234,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "2-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "25'",
+          "clock": "26'",
           "statusText": "First Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59687,23 +59687,33 @@
                 "relatedPlayer": "Henrik Bjørdal with a through ball following a fast break",
                 "teamName": "Viking",
                 "text": null
+              },
+              {
+                "id": "56213506_3",
+                "type": "GOAL",
+                "minute": 25,
+                "extraTime": null,
+                "playerName": "Givairo Read",
+                "relatedPlayer": "Jerayno Schaken",
+                "teamName": "Feyenoord",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.9",
-                "away": "57.1"
+                "home": "42.7",
+                "away": "57.3"
               },
               {
                 "key": "totalShots",
                 "home": "7",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "2",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
@@ -59737,8 +59747,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "87",
-                "away": "126"
+                "home": "89",
+                "away": "130"
               },
               {
                 "key": "passPct",
@@ -59764,7 +59774,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "26'",
+          "clock": "27'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60238,8 +60248,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.9",
-                "away": "43.1"
+                "home": "57.5",
+                "away": "42.5"
               },
               {
                 "key": "totalShots",
@@ -60283,8 +60293,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "138",
-                "away": "98"
+                "home": "146",
+                "away": "100"
               },
               {
                 "key": "passPct",
