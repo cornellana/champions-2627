@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:07:06Z",
+  "lastUpdated": "2026-12-08T21:08:13Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -61073,6 +61073,16 @@
                 "relatedPlayer": "Aleksey Batrakov with a cross following a corner",
                 "teamName": "Galatasaray",
                 "text": null
+              },
+              {
+                "id": "56230634_17",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Zine",
+                "relatedPlayer": "Lovro Majer",
+                "teamName": "AEK Atenas",
+                "text": null
               }
             ],
             "teamStats": [
@@ -61150,7 +61160,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "50'",
+          "clock": "51'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61667,7 +61677,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "48'",
+          "clock": "50'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62197,7 +62207,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "49'",
+          "clock": "51'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62661,12 +62671,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.7",
-                "away": "41.3"
+                "home": "59.4",
+                "away": "40.6"
               },
               {
                 "key": "totalShots",
-                "home": "11",
+                "home": "12",
                 "away": "2"
               },
               {
@@ -62676,7 +62686,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "3",
+                "home": "4",
                 "away": "3"
               },
               {
@@ -62706,7 +62716,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "248",
+                "home": "255",
                 "away": "158"
               },
               {
@@ -62733,7 +62743,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "49'",
+          "clock": "50'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63159,13 +63169,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.5",
-                "away": "48.5"
+                "home": "51.6",
+                "away": "48.4"
               },
               {
                 "key": "totalShots",
                 "home": "3",
-                "away": "16"
+                "away": "18"
               },
               {
                 "key": "shotsOnTarget",
@@ -63204,8 +63214,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "219",
-                "away": "205"
+                "home": "225",
+                "away": "212"
               },
               {
                 "key": "passPct",
@@ -63659,8 +63669,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "38.9",
-                "away": "61.1"
+                "home": "39.2",
+                "away": "60.8"
               },
               {
                 "key": "totalShots",
@@ -63704,7 +63714,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "217",
+                "home": "220",
                 "away": "350"
               },
               {
@@ -63731,7 +63741,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "46'",
+          "clock": "47'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64173,13 +64183,23 @@
                 "relatedPlayer": "Rodrigo Mora",
                 "teamName": "Roma",
                 "text": null
+              },
+              {
+                "id": "56230482_13",
+                "type": "YELLOW_CARD",
+                "minute": 46,
+                "extraTime": null,
+                "playerName": "Leonardo Balerdi",
+                "relatedPlayer": null,
+                "teamName": "Roma",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.1",
-                "away": "43.9"
+                "home": "55.3",
+                "away": "44.7"
               },
               {
                 "key": "totalShots",
@@ -64198,7 +64218,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "11",
+                "home": "12",
                 "away": "10"
               },
               {
@@ -64208,7 +64228,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "1",
+                "home": "2",
                 "away": "2"
               },
               {
@@ -64224,7 +64244,7 @@
               {
                 "key": "accuratePasses",
                 "home": "229",
-                "away": "163"
+                "away": "168"
               },
               {
                 "key": "passPct",
