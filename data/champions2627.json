@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:22:01Z",
+  "lastUpdated": "2026-12-08T19:23:06Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59767,13 +59767,43 @@
                 "relatedPlayer": "Zlatko Tripic with a through ball following a set piece situation",
                 "teamName": "Viking",
                 "text": null
+              },
+              {
+                "id": "56215974_13",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Feyenoord",
+                "text": null
+              },
+              {
+                "id": "56215975_14",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Feyenoord",
+                "text": null
+              },
+              {
+                "id": "56215976_15",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Feyenoord",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.1",
-                "away": "55.9"
+                "home": "44",
+                "away": "56"
               },
               {
                 "key": "totalShots",
@@ -59818,7 +59848,7 @@
               {
                 "key": "accuratePasses",
                 "home": "300",
-                "away": "404"
+                "away": "406"
               },
               {
                 "key": "passPct",
@@ -59844,7 +59874,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60418,22 +60448,22 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59.6",
-                "away": "40.4"
+                "home": "59.9",
+                "away": "40.1"
               },
               {
                 "key": "totalShots",
-                "home": "23",
+                "home": "24",
                 "away": "11"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "8",
+                "home": "9",
                 "away": "5"
               },
               {
                 "key": "wonCorners",
-                "home": "5",
+                "home": "7",
                 "away": "3"
               },
               {
@@ -60459,12 +60489,12 @@
               {
                 "key": "saves",
                 "home": "3",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "accuratePasses",
-                "home": "435",
-                "away": "270"
+                "home": "447",
+                "away": "274"
               },
               {
                 "key": "passPct",
