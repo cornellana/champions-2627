@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:49:34Z",
+  "lastUpdated": "2026-12-08T21:50:43Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61250,7 +61250,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61805,8 +61805,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "35.2",
-                "away": "64.8"
+                "home": "35.7",
+                "away": "64.3"
               },
               {
                 "key": "totalShots",
@@ -61825,7 +61825,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "9",
+                "home": "10",
                 "away": "10"
               },
               {
@@ -61850,7 +61850,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "250",
+                "home": "258",
                 "away": "515"
               },
               {
@@ -61877,7 +61877,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62426,8 +62426,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 90,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Mojmír Chytil",
+                "relatedPlayer": "Emmanuel Ayaosi",
                 "teamName": "Slavia de Praga",
                 "text": null
               }
@@ -62507,7 +62507,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -63071,13 +63071,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.5",
-                "away": "41.5"
+                "home": "57.5",
+                "away": "42.5"
               },
               {
                 "key": "totalShots",
                 "home": "16",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "shotsOnTarget",
@@ -63087,7 +63087,7 @@
               {
                 "key": "wonCorners",
                 "home": "5",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "foulsCommitted",
@@ -63116,8 +63116,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "487",
-                "away": "324"
+                "home": "490",
+                "away": "340"
               },
               {
                 "key": "passPct",
@@ -63143,7 +63143,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -63719,12 +63719,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.6",
-                "away": "48.4"
+                "home": "51.5",
+                "away": "48.5"
               },
               {
                 "key": "totalShots",
-                "home": "7",
+                "home": "8",
                 "away": "27"
               },
               {
@@ -63739,7 +63739,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "16",
+                "home": "17",
                 "away": "16"
               },
               {
@@ -63765,7 +63765,7 @@
               {
                 "key": "accuratePasses",
                 "home": "402",
-                "away": "383"
+                "away": "384"
               },
               {
                 "key": "passPct",
@@ -63791,7 +63791,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -64330,8 +64330,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 90,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Andrej Vasovic",
+                "relatedPlayer": "Cheveyo Tsawa",
                 "teamName": "Brujas",
                 "text": null
               }
@@ -64339,13 +64339,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.4",
-                "away": "56.6"
+                "home": "43.1",
+                "away": "56.9"
               },
               {
                 "key": "totalShots",
                 "home": "16",
-                "away": "18"
+                "away": "19"
               },
               {
                 "key": "shotsOnTarget",
@@ -64355,7 +64355,7 @@
               {
                 "key": "wonCorners",
                 "home": "4",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "foulsCommitted",
@@ -64385,7 +64385,7 @@
               {
                 "key": "accuratePasses",
                 "home": "399",
-                "away": "530"
+                "away": "535"
               },
               {
                 "key": "passPct",
@@ -64411,7 +64411,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64963,6 +64963,16 @@
                 "relatedPlayer": "Issa Doumbia",
                 "teamName": "Sporting de Portugal",
                 "text": null
+              },
+              {
+                "id": "56239011_28",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Gianluca Mancini",
+                "relatedPlayer": "Leonardo Balerdi",
+                "teamName": "Roma",
+                "text": null
               }
             ],
             "teamStats": [
@@ -64973,7 +64983,7 @@
               },
               {
                 "key": "totalShots",
-                "home": "11",
+                "home": "12",
                 "away": "11"
               },
               {
@@ -64989,7 +64999,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "20",
-                "away": "13"
+                "away": "14"
               },
               {
                 "key": "offsides",
@@ -65013,8 +65023,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "427",
-                "away": "279"
+                "home": "429",
+                "away": "281"
               },
               {
                 "key": "passPct",
