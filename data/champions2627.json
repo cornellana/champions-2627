@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:04:23Z",
+  "lastUpdated": "2026-12-08T19:05:28Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,7 +59238,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59707,22 +59707,32 @@
                 "relatedPlayer": "Thijs Kraaijeveld",
                 "teamName": "Feyenoord",
                 "text": null
+              },
+              {
+                "id": "56215454_7",
+                "type": "YELLOW_CARD",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Charles Vanhoutte",
+                "relatedPlayer": null,
+                "teamName": "Feyenoord",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.2",
-                "away": "55.8"
+                "home": "43.6",
+                "away": "56.4"
               },
               {
                 "key": "totalShots",
-                "home": "13",
+                "home": "14",
                 "away": "10"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "4",
+                "home": "5",
                 "away": "3"
               },
               {
@@ -59733,7 +59743,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "8",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "offsides",
@@ -59743,7 +59753,7 @@
               {
                 "key": "yellowCards",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -59753,12 +59763,12 @@
               {
                 "key": "saves",
                 "home": "1",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "accuratePasses",
-                "home": "240",
-                "away": "327"
+                "home": "245",
+                "away": "343"
               },
               {
                 "key": "passPct",
@@ -59784,7 +59794,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60273,6 +60283,16 @@
                 "relatedPlayer": "Sergi Cardona",
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56215461_21",
+                "type": "YELLOW_CARD",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Carlos Romero",
+                "relatedPlayer": null,
+                "teamName": "Villarreal",
+                "text": null
               }
             ],
             "teamStats": [
@@ -60308,7 +60328,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "1",
+                "home": "2",
                 "away": "0"
               },
               {
