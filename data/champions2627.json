@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:36:27Z",
+  "lastUpdated": "2026-12-08T19:37:34Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59234,11 +59234,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "3-2",
+          "result": "3-3",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+5'",
           "statusText": "Second Half",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
@@ -59827,18 +59827,38 @@
                 "relatedPlayer": null,
                 "teamName": "Feyenoord",
                 "text": null
+              },
+              {
+                "id": "56216664_19",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Herman Haugen",
+                "relatedPlayer": "Peter Christiansen",
+                "teamName": "Viking",
+                "text": null
+              },
+              {
+                "id": "56216665_20",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Viljar Vevatne",
+                "relatedPlayer": "Zlatko Tripic",
+                "teamName": "Viking",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.5",
-                "away": "57.5"
+                "home": "42.4",
+                "away": "57.6"
               },
               {
                 "key": "totalShots",
                 "home": "22",
-                "away": "19"
+                "away": "20"
               },
               {
                 "key": "shotsOnTarget",
@@ -59878,7 +59898,7 @@
               {
                 "key": "accuratePasses",
                 "home": "326",
-                "away": "466"
+                "away": "470"
               },
               {
                 "key": "passPct",
@@ -59904,7 +59924,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -60513,6 +60533,16 @@
                 "relatedPlayer": "Nicolas Pepe",
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56216651_33",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Júnior Almeida",
+                "relatedPlayer": null,
+                "teamName": "Sabah",
+                "text": null
               }
             ],
             "teamStats": [
@@ -60539,7 +60569,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "12",
-                "away": "10"
+                "away": "11"
               },
               {
                 "key": "offsides",
@@ -60549,7 +60579,7 @@
               {
                 "key": "yellowCards",
                 "home": "2",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -60563,8 +60593,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "515",
-                "away": "303"
+                "home": "516",
+                "away": "304"
               },
               {
                 "key": "passPct",
