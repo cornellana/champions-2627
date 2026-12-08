@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:15:46Z",
+  "lastUpdated": "2026-12-08T20:16:54Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "15'",
+          "clock": "16'",
           "statusText": "First Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61027,13 +61027,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51",
-                "away": "49"
+                "home": "50",
+                "away": "50"
               },
               {
                 "key": "totalShots",
                 "home": "2",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "shotsOnTarget",
@@ -61072,12 +61072,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "43",
-                "away": "42"
+                "home": "45",
+                "away": "46"
               },
               {
                 "key": "passPct",
-                "home": "0.9",
+                "home": "0.8",
                 "away": "0.9"
               }
             ],
@@ -61099,7 +61099,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "15'",
+          "clock": "16'",
           "statusText": "First Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61347,13 +61347,13 @@
                   "athleteID": "304503"
                 },
                 {
-                  "id": "290591",
-                  "jersey": 25,
-                  "name": "Nuno Mendes",
+                  "id": "345581",
+                  "jersey": 33,
+                  "name": "Warren Zaïre-Emery",
                   "position": "LB",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "290591"
+                  "athleteID": "345581"
                 },
                 {
                   "id": "240233",
@@ -61365,31 +61365,22 @@
                   "athleteID": "240233"
                 },
                 {
-                  "id": "345581",
-                  "jersey": 33,
-                  "name": "Warren Zaïre-Emery",
-                  "position": "CM-L",
+                  "id": "379088",
+                  "jersey": 24,
+                  "name": "Senny Mayulu",
+                  "position": "AM",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "345581"
+                  "athleteID": "379088"
                 },
                 {
                   "id": "288897",
                   "jersey": 17,
                   "name": "Vitinha",
-                  "position": "CM-R",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "288897"
-                },
-                {
-                  "id": "379088",
-                  "jersey": 24,
-                  "name": "Senny Mayulu",
                   "position": "LM",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "379088"
+                  "athleteID": "288897"
                 },
                 {
                   "id": "355061",
@@ -61404,16 +61395,25 @@
                   "id": "229744",
                   "jersey": 10,
                   "name": "Ousmane Dembélé",
-                  "position": "CF-L",
+                  "position": "F",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "229744"
                 },
                 {
+                  "id": "290591",
+                  "jersey": 25,
+                  "name": "Nuno Mendes",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "290591"
+                },
+                {
                   "id": "329690",
                   "jersey": 11,
                   "name": "Maghnes Akliouche",
-                  "position": "CF-R",
+                  "position": "AM-R",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "329690"
@@ -61523,8 +61523,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "48.8",
-                "away": "51.2"
+                "home": "50.3",
+                "away": "49.7"
               },
               {
                 "key": "totalShots",
@@ -61544,12 +61544,12 @@
               {
                 "key": "foulsCommitted",
                 "home": "0",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "offsides",
                 "home": "0",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "yellowCards",
@@ -61568,7 +61568,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "64",
+                "home": "68",
                 "away": "69"
               },
               {
@@ -61595,7 +61595,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "15'",
+          "clock": "16'",
           "statusText": "First Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62003,8 +62003,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "75.9",
-                "away": "24.1"
+                "home": "74.4",
+                "away": "25.6"
               },
               {
                 "key": "totalShots",
@@ -62018,7 +62018,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "1",
+                "home": "2",
                 "away": "0"
               },
               {
@@ -62044,12 +62044,12 @@
               {
                 "key": "saves",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "accuratePasses",
-                "home": "128",
-                "away": "35"
+                "home": "135",
+                "away": "40"
               },
               {
                 "key": "passPct",
@@ -62075,7 +62075,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "15'",
+          "clock": "16'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -62508,8 +62508,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "47.7",
-                "away": "52.3"
+                "home": "51.2",
+                "away": "48.8"
               },
               {
                 "key": "totalShots",
@@ -62553,13 +62553,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "60",
-                "away": "65"
+                "home": "75",
+                "away": "70"
               },
               {
                 "key": "passPct",
                 "home": "0.9",
-                "away": "0.8"
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -62580,7 +62580,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "14'",
+          "clock": "15'",
           "statusText": "First Half",
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
@@ -62995,13 +62995,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59.6",
-                "away": "40.4"
+                "home": "58",
+                "away": "42"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "shotsOnTarget",
@@ -63041,7 +63041,7 @@
               {
                 "key": "accuratePasses",
                 "home": "69",
-                "away": "37"
+                "away": "41"
               },
               {
                 "key": "passPct",
@@ -63067,7 +63067,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "14'",
+          "clock": "16'",
           "statusText": "First Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
@@ -63485,13 +63485,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.2",
-                "away": "56.8"
+                "home": "41.9",
+                "away": "58.1"
               },
               {
                 "key": "totalShots",
                 "home": "3",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "shotsOnTarget",
@@ -63530,8 +63530,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "52",
-                "away": "70"
+                "home": "56",
+                "away": "80"
               },
               {
                 "key": "passPct",
@@ -63557,7 +63557,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "14'",
+          "clock": "15'",
           "statusText": "First Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -63963,13 +63963,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "48.6",
-                "away": "51.4"
+                "home": "49.3",
+                "away": "50.7"
               },
               {
                 "key": "totalShots",
                 "home": "2",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "shotsOnTarget",
