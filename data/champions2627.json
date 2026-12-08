@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:42:01Z",
+  "lastUpdated": "2026-12-08T19:44:11Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -61930,6 +61930,16 @@
       "position": 19
     },
     {
+      "team": "Viking",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 12,
+      "goalsAgainst": 14,
+      "position": 20
+    },
+    {
       "team": "Bodø/Glimt",
       "played": 5,
       "won": 2,
@@ -61937,7 +61947,7 @@
       "lost": 2,
       "goalsFor": 5,
       "goalsAgainst": 9,
-      "position": 20
+      "position": 21
     },
     {
       "team": "LASK",
@@ -61947,7 +61957,7 @@
       "lost": 3,
       "goalsFor": 10,
       "goalsAgainst": 10,
-      "position": 21
+      "position": 22
     },
     {
       "team": "Oporto",
@@ -61957,7 +61967,7 @@
       "lost": 3,
       "goalsFor": 7,
       "goalsAgainst": 7,
-      "position": 22
+      "position": 23
     },
     {
       "team": "RB Leipzig",
@@ -61967,7 +61977,7 @@
       "lost": 3,
       "goalsFor": 8,
       "goalsAgainst": 12,
-      "position": 23
+      "position": 24
     },
     {
       "team": "Villarreal",
@@ -61977,7 +61987,7 @@
       "lost": 3,
       "goalsFor": 9,
       "goalsAgainst": 14,
-      "position": 24
+      "position": 25
     },
     {
       "team": "Roma",
@@ -61987,7 +61997,7 @@
       "lost": 2,
       "goalsFor": 12,
       "goalsAgainst": 10,
-      "position": 25
+      "position": 26
     },
     {
       "team": "Shajtar Donetsk",
@@ -61997,16 +62007,6 @@
       "lost": 3,
       "goalsFor": 4,
       "goalsAgainst": 5,
-      "position": 26
-    },
-    {
-      "team": "Viking",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 9,
-      "goalsAgainst": 12,
       "position": 27
     },
     {
@@ -62051,12 +62051,12 @@
     },
     {
       "team": "Feyenoord",
-      "played": 5,
+      "played": 6,
       "won": 1,
       "drawn": 0,
-      "lost": 4,
-      "goalsFor": 4,
-      "goalsAgainst": 12,
+      "lost": 5,
+      "goalsFor": 6,
+      "goalsAgainst": 15,
       "position": 32
     },
     {
