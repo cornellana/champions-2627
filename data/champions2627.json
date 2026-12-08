@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:32:00Z",
+  "lastUpdated": "2026-12-08T19:33:07Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -59238,8 +59238,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
-          "statusText": "Second Half",
+          "clock": "90'",
+          "statusText": "In Progress",
           "stadium": "Viking Stadion",
           "venueCity": "Stavanger",
           "details": {
@@ -59822,8 +59822,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.3",
-                "away": "56.7"
+                "home": "43",
+                "away": "57"
               },
               {
                 "key": "totalShots",
@@ -59843,7 +59843,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "15",
-                "away": "12"
+                "away": "13"
               },
               {
                 "key": "offsides",
@@ -59868,7 +59868,7 @@
               {
                 "key": "accuratePasses",
                 "home": "326",
-                "away": "451"
+                "away": "455"
               },
               {
                 "key": "passPct",
@@ -60472,6 +60472,36 @@
                 "playerName": "Xayal Aliyev",
                 "relatedPlayer": "Christian Nwachukwu",
                 "teamName": "Sabah",
+                "text": null
+              },
+              {
+                "id": "56216445_30",
+                "type": "RED_CARD",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Second yellow card to Carlos Romero",
+                "relatedPlayer": null,
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56216446_31",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Orphé Mbina",
+                "relatedPlayer": "Umarali Rakhmonaliev",
+                "teamName": "Sabah",
+                "text": null
+              },
+              {
+                "id": "56216447_32",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Santiago Mouriño",
+                "relatedPlayer": "Nicolas Pepe",
+                "teamName": "Villarreal",
                 "text": null
               }
             ],
