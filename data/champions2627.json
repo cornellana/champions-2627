@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:50:43Z",
+  "lastUpdated": "2026-12-08T21:51:50Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -60630,7 +60630,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "OPAP Arena",
           "venueCity": "Athens",
@@ -61173,13 +61173,23 @@
                 "relatedPlayer": "Aleksey Batrakov",
                 "teamName": "Galatasaray",
                 "text": null
+              },
+              {
+                "id": "56239098_32",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Galatasaray",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "46",
-                "away": "54"
+                "home": "47",
+                "away": "53"
               },
               {
                 "key": "totalShots",
@@ -61223,13 +61233,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "301",
+                "home": "317",
                 "away": "373"
               },
               {
                 "key": "passPct",
                 "home": "0.8",
-                "away": "0.9"
+                "away": "0.8"
               }
             ],
             "penalties": null
@@ -61250,8 +61260,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+4'",
-          "statusText": "Second Half",
+          "clock": "90'+5'",
+          "statusText": "In Progress",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
           "details": {
@@ -61805,8 +61815,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "35.7",
-                "away": "64.3"
+                "home": "36.6",
+                "away": "63.4"
               },
               {
                 "key": "totalShots",
@@ -61850,7 +61860,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "258",
+                "home": "269",
                 "away": "515"
               },
               {
@@ -61877,7 +61887,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Allianz Arena",
           "venueCity": "München",
@@ -62435,8 +62445,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "71.2",
-                "away": "28.8"
+                "home": "71.4",
+                "away": "28.6"
               },
               {
                 "key": "totalShots",
@@ -62450,7 +62460,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "12",
+                "home": "13",
                 "away": "1"
               },
               {
@@ -62480,8 +62490,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "632",
-                "away": "215"
+                "home": "647",
+                "away": "217"
               },
               {
                 "key": "passPct",
@@ -62502,13 +62512,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-1",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -63071,8 +63081,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.5",
-                "away": "42.5"
+                "home": "57.4",
+                "away": "42.6"
               },
               {
                 "key": "totalShots",
@@ -63096,7 +63106,7 @@
               },
               {
                 "key": "offsides",
-                "home": "1",
+                "home": "2",
                 "away": "2"
               },
               {
@@ -63116,7 +63126,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "490",
+                "home": "491",
                 "away": "340"
               },
               {
@@ -63138,13 +63148,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-1",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Old Trafford",
           "venueCity": "Manchester",
           "details": {
@@ -64334,22 +64344,32 @@
                 "relatedPlayer": "Cheveyo Tsawa",
                 "teamName": "Brujas",
                 "text": null
+              },
+              {
+                "id": "56239159_20",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Nápoles",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.1",
-                "away": "56.9"
+                "home": "43",
+                "away": "57"
               },
               {
                 "key": "totalShots",
-                "home": "16",
+                "home": "17",
                 "away": "19"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "6",
+                "home": "7",
                 "away": "7"
               },
               {
@@ -64384,8 +64404,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "399",
-                "away": "535"
+                "home": "401",
+                "away": "541"
               },
               {
                 "key": "passPct",
@@ -64411,7 +64431,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "Olimpico",
           "venueCity": "Roma",
@@ -64973,22 +64993,32 @@
                 "relatedPlayer": "Leonardo Balerdi",
                 "teamName": "Roma",
                 "text": null
+              },
+              {
+                "id": "56239100_29",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "João Simões",
+                "relatedPlayer": null,
+                "teamName": "Sporting de Portugal",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.3",
-                "away": "42.7"
+                "home": "57",
+                "away": "43"
               },
               {
                 "key": "totalShots",
-                "home": "12",
+                "home": "13",
                 "away": "11"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "2",
+                "home": "3",
                 "away": "3"
               },
               {
@@ -65009,7 +65039,7 @@
               {
                 "key": "yellowCards",
                 "home": "4",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "redCards",
@@ -65019,17 +65049,17 @@
               {
                 "key": "saves",
                 "home": "3",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "accuratePasses",
                 "home": "429",
-                "away": "281"
+                "away": "285"
               },
               {
                 "key": "passPct",
                 "home": "0.9",
-                "away": "0.7"
+                "away": "0.8"
               }
             ],
             "penalties": null
