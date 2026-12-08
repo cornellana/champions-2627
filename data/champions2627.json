@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:02:37Z",
+  "lastUpdated": "2026-12-08T21:03:44Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -61150,7 +61150,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "46'",
+          "clock": "47'",
           "statusText": "Second Half",
           "stadium": "Villa Park",
           "venueCity": "Birmingham",
@@ -61595,8 +61595,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "34.9",
-                "away": "65.1"
+                "home": "35.5",
+                "away": "64.5"
               },
               {
                 "key": "totalShots",
@@ -61616,7 +61616,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "3",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "offsides",
@@ -61640,8 +61640,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "138",
-                "away": "283"
+                "home": "143",
+                "away": "288"
               },
               {
                 "key": "passPct",
@@ -62100,13 +62100,23 @@
                 "relatedPlayer": "Michal Sadílek",
                 "teamName": "Slavia de Praga",
                 "text": null
+              },
+              {
+                "id": "56229796_8",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Bayern de Múnich",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "71.1",
-                "away": "28.9"
+                "home": "70.4",
+                "away": "29.6"
               },
               {
                 "key": "totalShots",
@@ -62150,12 +62160,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "330",
-                "away": "116"
+                "home": "328",
+                "away": "118"
               },
               {
                 "key": "passPct",
-                "home": "0.9",
+                "home": "0.8",
                 "away": "0.7"
               }
             ],
@@ -62177,8 +62187,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -62686,7 +62696,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "218",
+                "home": "219",
                 "away": "145"
               },
               {
@@ -63139,8 +63149,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51",
-                "away": "49"
+                "home": "51.1",
+                "away": "48.9"
               },
               {
                 "key": "totalShots",
@@ -63184,7 +63194,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "201",
+                "home": "203",
                 "away": "193"
               },
               {
@@ -63211,8 +63221,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Stadio Diego Armando Maradona",
           "venueCity": "Napoli",
           "details": {
