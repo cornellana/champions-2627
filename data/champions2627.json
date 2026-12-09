@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:35:15Z",
+  "lastUpdated": "2026-12-09T21:36:22Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "74'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67046,8 +67046,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "46.7",
-                "away": "53.3"
+                "home": "45.8",
+                "away": "54.2"
               },
               {
                 "key": "totalShots",
@@ -67066,7 +67066,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "12",
+                "home": "13",
                 "away": "4"
               },
               {
@@ -67092,7 +67092,7 @@
               {
                 "key": "accuratePasses",
                 "home": "329",
-                "away": "391"
+                "away": "408"
               },
               {
                 "key": "passPct",
@@ -67118,7 +67118,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67726,7 +67726,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68236,7 +68236,7 @@
                 "minute": 76,
                 "extraTime": null,
                 "playerName": "Mason Greenwood",
-                "relatedPlayer": null,
+                "relatedPlayer": "Archie Brown with a cross",
                 "teamName": "Fenerbahçe",
                 "text": null
               }
@@ -68244,8 +68244,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.8",
-                "away": "56.2"
+                "home": "43.9",
+                "away": "56.1"
               },
               {
                 "key": "totalShots",
@@ -68316,8 +68316,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
-          "statusText": "In Progress",
+          "clock": "78'",
+          "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
           "details": {
@@ -68842,12 +68842,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "50.8",
-                "away": "49.2"
+                "home": "51.3",
+                "away": "48.7"
               },
               {
                 "key": "totalShots",
-                "home": "13",
+                "home": "14",
                 "away": "7"
               },
               {
@@ -68887,8 +68887,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "326",
-                "away": "312"
+                "home": "342",
+                "away": "320"
               },
               {
                 "key": "passPct",
@@ -68914,7 +68914,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69424,6 +69424,16 @@
                 "relatedPlayer": null,
                 "teamName": "Oporto",
                 "text": null
+              },
+              {
+                "id": "56260252_12",
+                "type": "SUBSTITUTION",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Oporto",
+                "text": null
               }
             ],
             "teamStats": [
@@ -69501,7 +69511,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69988,8 +69998,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.9",
-                "away": "48.1"
+                "home": "51.3",
+                "away": "48.7"
               },
               {
                 "key": "totalShots",
@@ -70034,7 +70044,7 @@
               {
                 "key": "accuratePasses",
                 "home": "337",
-                "away": "313"
+                "away": "324"
               },
               {
                 "key": "passPct",
@@ -70060,7 +70070,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -72078,6 +72088,12 @@
       "athleteID": null
     },
     {
+      "player": "Archie Brown with a cross",
+      "team": "Fenerbahçe",
+      "goals": 2,
+      "athleteID": null
+    },
+    {
       "player": "Arda Güler",
       "team": "Real Madrid",
       "goals": 2,
@@ -72290,12 +72306,6 @@
     {
       "player": "Aleksandar Stankovic following a fast break",
       "team": "Inter de Milán",
-      "goals": 1,
-      "athleteID": null
-    },
-    {
-      "player": "Aleksey Batrakov",
-      "team": "Galatasaray",
       "goals": 1,
       "athleteID": null
     }
