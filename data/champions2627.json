@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:14:19Z",
+  "lastUpdated": "2026-12-09T19:15:26Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "71'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65684,8 +65684,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 70,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Ivan Smolcic",
+                "relatedPlayer": "Assane Diao",
                 "teamName": "Como",
                 "text": null
               },
@@ -65694,8 +65694,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 70,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Martin Baturina",
+                "relatedPlayer": "Maxence Caqueret",
                 "teamName": "Como",
                 "text": null
               }
@@ -65703,13 +65703,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.2",
-                "away": "56.8"
+                "home": "41.7",
+                "away": "58.3"
               },
               {
                 "key": "totalShots",
                 "home": "8",
-                "away": "10"
+                "away": "11"
               },
               {
                 "key": "shotsOnTarget",
@@ -65749,7 +65749,7 @@
               {
                 "key": "accuratePasses",
                 "home": "266",
-                "away": "383"
+                "away": "413"
               },
               {
                 "key": "passPct",
@@ -65775,7 +65775,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66289,17 +66289,17 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "24.7",
-                "away": "75.3"
+                "home": "26.5",
+                "away": "73.5"
               },
               {
                 "key": "totalShots",
-                "home": "3",
+                "home": "5",
                 "away": "19"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "0",
+                "home": "1",
                 "away": "6"
               },
               {
@@ -66330,12 +66330,12 @@
               {
                 "key": "saves",
                 "home": "3",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "accuratePasses",
-                "home": "148",
-                "away": "553"
+                "home": "174",
+                "away": "579"
               },
               {
                 "key": "passPct",
