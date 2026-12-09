@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:48:34Z",
+  "lastUpdated": "2026-12-09T21:49:41Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67066,8 +67066,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49.4",
-                "away": "50.6"
+                "home": "49.2",
+                "away": "50.8"
               },
               {
                 "key": "totalShots",
@@ -67112,7 +67112,7 @@
               {
                 "key": "accuratePasses",
                 "home": "409",
-                "away": "427"
+                "away": "431"
               },
               {
                 "key": "passPct",
@@ -67138,7 +67138,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67746,7 +67746,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68299,13 +68299,23 @@
                 "relatedPlayer": "Mason Greenwood",
                 "teamName": "Fenerbahçe",
                 "text": null
+              },
+              {
+                "id": "56261963_19",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Archie Brown",
+                "relatedPlayer": null,
+                "teamName": "Fenerbahçe",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.9",
-                "away": "55.1"
+                "home": "45.3",
+                "away": "54.7"
               },
               {
                 "key": "totalShots",
@@ -68349,7 +68359,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "316",
+                "home": "324",
                 "away": "385"
               },
               {
@@ -68376,7 +68386,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68933,8 +68943,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 88,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Jonathan Gradit",
+                "relatedPlayer": "Florian Thauvin",
                 "teamName": "Lens",
                 "text": null
               }
@@ -68942,8 +68952,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.9",
-                "away": "48.1"
+                "home": "50.4",
+                "away": "49.6"
               },
               {
                 "key": "totalShots",
@@ -68987,8 +68997,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "391",
-                "away": "355"
+                "home": "392",
+                "away": "380"
               },
               {
                 "key": "passPct",
@@ -69010,11 +69020,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69604,6 +69614,16 @@
                 "relatedPlayer": "Pepê",
                 "teamName": "Oporto",
                 "text": null
+              },
+              {
+                "id": "56261958_20",
+                "type": "GOAL",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": "Borja Sainz",
+                "relatedPlayer": null,
+                "teamName": "Oporto",
+                "text": null
               }
             ],
             "teamStats": [
@@ -69615,12 +69635,12 @@
               {
                 "key": "totalShots",
                 "home": "21",
-                "away": "11"
+                "away": "12"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "7",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "wonCorners",
@@ -69640,7 +69660,7 @@
               {
                 "key": "yellowCards",
                 "home": "2",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "redCards",
@@ -69681,7 +69701,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "88'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -70203,13 +70223,33 @@
                 "relatedPlayer": null,
                 "teamName": "PSV",
                 "text": null
+              },
+              {
+                "id": "56262043_25",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Morten Hjulmand",
+                "relatedPlayer": "Johnny Cardoso",
+                "teamName": "Atlético de Madrid",
+                "text": null
+              },
+              {
+                "id": "56262044_26",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Arnau Ortiz",
+                "relatedPlayer": "Koke",
+                "teamName": "Atlético de Madrid",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "52.5",
-                "away": "47.5"
+                "home": "52.7",
+                "away": "47.3"
               },
               {
                 "key": "totalShots",
@@ -70253,7 +70293,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "394",
+                "home": "398",
                 "away": "352"
               },
               {
@@ -70280,7 +70320,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
