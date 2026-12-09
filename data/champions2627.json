@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:16:32Z",
+  "lastUpdated": "2026-12-09T19:17:39Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65698,13 +65698,23 @@
                 "relatedPlayer": "Maxence Caqueret",
                 "teamName": "Como",
                 "text": null
+              },
+              {
+                "id": "56244716_25",
+                "type": "YELLOW_CARD",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Ivan Smolcic",
+                "relatedPlayer": null,
+                "teamName": "Como",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.1",
-                "away": "58.9"
+                "home": "40.9",
+                "away": "59.1"
               },
               {
                 "key": "totalShots",
@@ -65719,12 +65729,12 @@
               {
                 "key": "wonCorners",
                 "home": "6",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "foulsCommitted",
                 "home": "8",
-                "away": "16"
+                "away": "17"
               },
               {
                 "key": "offsides",
@@ -65734,7 +65744,7 @@
               {
                 "key": "yellowCards",
                 "home": "1",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "redCards",
@@ -65748,8 +65758,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "267",
-                "away": "427"
+                "home": "268",
+                "away": "431"
               },
               {
                 "key": "passPct",
@@ -65775,7 +65785,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66290,8 +66300,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Cristian Martínez",
+                "relatedPlayer": "Artur Gajdos",
                 "teamName": "Slovan Bratislava",
                 "text": null
               }
@@ -66299,12 +66309,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "26.5",
-                "away": "73.5"
+                "home": "27.7",
+                "away": "72.3"
               },
               {
                 "key": "totalShots",
-                "home": "5",
+                "home": "7",
                 "away": "19"
               },
               {
@@ -66314,13 +66324,13 @@
               },
               {
                 "key": "wonCorners",
-                "home": "1",
+                "home": "2",
                 "away": "4"
               },
               {
                 "key": "foulsCommitted",
                 "home": "8",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "offsides",
@@ -66344,7 +66354,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "174",
+                "home": "186",
                 "away": "579"
               },
               {
