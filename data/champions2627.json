@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:37:35Z",
+  "lastUpdated": "2026-12-09T19:38:41Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+5'",
+          "clock": "90'+6'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -67565,6 +67565,16 @@
       "position": 18
     },
     {
+      "team": "Shajtar Donetsk",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 7,
+      "goalsAgainst": 5,
+      "position": 19
+    },
+    {
       "team": "Stuttgart",
       "played": 5,
       "won": 2,
@@ -67572,7 +67582,7 @@
       "lost": 2,
       "goalsFor": 7,
       "goalsAgainst": 6,
-      "position": 19
+      "position": 20
     },
     {
       "team": "Atlético de Madrid",
@@ -67582,7 +67592,7 @@
       "lost": 2,
       "goalsFor": 6,
       "goalsAgainst": 5,
-      "position": 20
+      "position": 21
     },
     {
       "team": "Viking",
@@ -67592,7 +67602,7 @@
       "lost": 3,
       "goalsFor": 12,
       "goalsAgainst": 14,
-      "position": 21
+      "position": 22
     },
     {
       "team": "Nápoles",
@@ -67602,7 +67612,7 @@
       "lost": 3,
       "goalsFor": 10,
       "goalsAgainst": 14,
-      "position": 22
+      "position": 23
     },
     {
       "team": "RB Leipzig",
@@ -67612,7 +67622,7 @@
       "lost": 3,
       "goalsFor": 9,
       "goalsAgainst": 13,
-      "position": 23
+      "position": 24
     },
     {
       "team": "Bodø/Glimt",
@@ -67622,7 +67632,7 @@
       "lost": 2,
       "goalsFor": 5,
       "goalsAgainst": 9,
-      "position": 24
+      "position": 25
     },
     {
       "team": "Roma",
@@ -67632,7 +67642,7 @@
       "lost": 2,
       "goalsFor": 12,
       "goalsAgainst": 10,
-      "position": 25
+      "position": 26
     },
     {
       "team": "LASK",
@@ -67642,7 +67652,7 @@
       "lost": 3,
       "goalsFor": 10,
       "goalsAgainst": 10,
-      "position": 26
+      "position": 27
     },
     {
       "team": "Oporto",
@@ -67652,16 +67662,6 @@
       "lost": 3,
       "goalsFor": 7,
       "goalsAgainst": 7,
-      "position": 27
-    },
-    {
-      "team": "Shajtar Donetsk",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 4,
-      "goalsAgainst": 5,
       "position": 28
     },
     {
@@ -67736,12 +67736,12 @@
     },
     {
       "team": "Slovan Bratislava",
-      "played": 5,
+      "played": 6,
       "won": 0,
       "drawn": 0,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 1,
-      "goalsAgainst": 19,
+      "goalsAgainst": 22,
       "position": 36
     }
   ],
