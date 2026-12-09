@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:20:08Z",
+  "lastUpdated": "2026-12-09T20:21:15Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66477,11 +66477,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-2",
+          "result": "1-3",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "19'",
+          "clock": "20'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66931,23 +66931,33 @@
                 "relatedPlayer": "Myles Lewis-Skelly",
                 "teamName": "Arsenal",
                 "text": null
+              },
+              {
+                "id": "56250046_4",
+                "type": "GOAL",
+                "minute": 19,
+                "extraTime": null,
+                "playerName": "Kylian Mbappé",
+                "relatedPlayer": "Federico Valverde following a fast break",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.1",
-                "away": "58.9"
+                "home": "40.9",
+                "away": "59.1"
               },
               {
                 "key": "totalShots",
                 "home": "3",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "2",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "wonCorners",
@@ -66982,7 +66992,7 @@
               {
                 "key": "accuratePasses",
                 "home": "68",
-                "away": "103"
+                "away": "104"
               },
               {
                 "key": "passPct",
@@ -67008,7 +67018,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "18'",
+          "clock": "19'",
           "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67423,8 +67433,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "69.4",
-                "away": "30.6"
+                "home": "65.2",
+                "away": "34.8"
               },
               {
                 "key": "totalShots",
@@ -67444,7 +67454,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "3",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "offsides",
@@ -67468,13 +67478,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "133",
-                "away": "53"
+                "home": "158",
+                "away": "79"
               },
               {
                 "key": "passPct",
                 "home": "0.9",
-                "away": "0.8"
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -67495,7 +67505,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "19'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -67892,12 +67902,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49.7",
-                "away": "50.3"
+                "home": "47.6",
+                "away": "52.4"
               },
               {
                 "key": "totalShots",
-                "home": "5",
+                "home": "6",
                 "away": "5"
               },
               {
@@ -67912,7 +67922,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "2",
+                "home": "3",
                 "away": "1"
               },
               {
@@ -67938,7 +67948,7 @@
               {
                 "key": "accuratePasses",
                 "home": "75",
-                "away": "85"
+                "away": "93"
               },
               {
                 "key": "passPct",
@@ -67960,12 +67970,12 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "18'",
-          "statusText": "In Progress",
+          "clock": "21'",
+          "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
           "details": {
@@ -68451,8 +68461,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "18'",
-          "statusText": "First Half",
+          "clock": "19'",
+          "statusText": "In Progress",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
           "details": {
@@ -68886,8 +68896,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "71.2",
-                "away": "28.8"
+                "home": "73.7",
+                "away": "26.3"
               },
               {
                 "key": "totalShots",
@@ -68907,7 +68917,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "2",
-                "away": "3"
+                "away": "5"
               },
               {
                 "key": "offsides",
@@ -68931,7 +68941,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "87",
+                "home": "102",
                 "away": "27"
               },
               {
@@ -68954,11 +68964,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "19'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69360,22 +69370,43 @@
                 }
               ]
             },
-            "events": null,
+            "events": [
+              {
+                "id": "56249951_6",
+                "type": "YELLOW_CARD",
+                "minute": 19,
+                "extraTime": null,
+                "playerName": "Matej Kovár",
+                "relatedPlayer": null,
+                "teamName": "PSV",
+                "text": null
+              },
+              {
+                "id": "56249957_8",
+                "type": "PENALTY",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": "Alejandro Grimaldo",
+                "relatedPlayer": null,
+                "teamName": "Atlético de Madrid",
+                "text": null
+              }
+            ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "37.1",
-                "away": "62.9"
+                "home": "37.5",
+                "away": "62.5"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
@@ -69384,7 +69415,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "4",
+                "home": "5",
                 "away": "1"
               },
               {
@@ -69394,7 +69425,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
@@ -69409,12 +69440,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "38",
+                "home": "39",
                 "away": "76"
               },
               {
                 "key": "passPct",
-                "home": "0.6",
+                "home": "0.7",
                 "away": "0.8"
               }
             ],
@@ -69436,7 +69467,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "19'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -69517,13 +69548,13 @@
                   "athleteID": "259878"
                 },
                 {
-                  "id": "269136",
-                  "jersey": 9,
-                  "name": "Ermedin Demirovic",
+                  "id": "336595",
+                  "jersey": 11,
+                  "name": "Bilal El Khannouss",
                   "position": "F",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "269136"
+                  "athleteID": "336595"
                 },
                 {
                   "id": "268951",
@@ -69535,13 +69566,13 @@
                   "athleteID": "268951"
                 },
                 {
-                  "id": "336595",
-                  "jersey": 11,
-                  "name": "Bilal El Khannouss",
+                  "id": "269136",
+                  "jersey": 9,
+                  "name": "Ermedin Demirovic",
                   "position": "AM-R",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "336595"
+                  "athleteID": "269136"
                 },
                 {
                   "id": "201123",
@@ -69853,8 +69884,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.1",
-                "away": "58.9"
+                "home": "39.1",
+                "away": "60.9"
               },
               {
                 "key": "totalShots",
@@ -69873,7 +69904,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "1",
+                "home": "2",
                 "away": "1"
               },
               {
@@ -69898,8 +69929,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "85",
-                "away": "124"
+                "home": "86",
+                "away": "136"
               },
               {
                 "key": "passPct",
@@ -71056,7 +71087,7 @@
     {
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
-      "goals": 7,
+      "goals": 8,
       "penalties": 0,
       "athleteID": null
     },
