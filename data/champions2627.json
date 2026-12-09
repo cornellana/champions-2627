@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:41:25Z",
+  "lastUpdated": "2026-12-09T20:42:33Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "40'",
+          "clock": "41'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66961,13 +66961,23 @@
                 "relatedPlayer": "Declan Rice with a cross following a corner",
                 "teamName": "Arsenal",
                 "text": null
+              },
+              {
+                "id": "56253528_7",
+                "type": "YELLOW_CARD",
+                "minute": 41,
+                "extraTime": null,
+                "playerName": "Aurélien Tchouaméni",
+                "relatedPlayer": null,
+                "teamName": "Real Madrid",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51",
-                "away": "49"
+                "home": "52.1",
+                "away": "47.9"
               },
               {
                 "key": "totalShots",
@@ -66987,7 +66997,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "6",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "offsides",
@@ -66997,7 +67007,7 @@
               {
                 "key": "yellowCards",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -67011,7 +67021,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "177",
+                "home": "186",
                 "away": "172"
               },
               {
@@ -67038,7 +67048,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "40'",
+          "clock": "41'",
           "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67464,8 +67474,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "68.5",
-                "away": "31.5"
+                "home": "67.5",
+                "away": "32.5"
               },
               {
                 "key": "totalShots",
@@ -67509,8 +67519,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "267",
-                "away": "105"
+                "home": "272",
+                "away": "112"
               },
               {
                 "key": "passPct",
@@ -67536,7 +67546,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "41'",
+          "clock": "42'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68036,7 +68046,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "40'",
+          "clock": "41'",
           "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68554,7 +68564,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -68984,13 +68994,23 @@
                 "relatedPlayer": null,
                 "teamName": "Liverpool",
                 "text": null
+              },
+              {
+                "id": "56253521_2",
+                "type": "YELLOW_CARD",
+                "minute": 39,
+                "extraTime": null,
+                "playerName": "Pablo Rosario",
+                "relatedPlayer": null,
+                "teamName": "Oporto",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.7",
-                "away": "41.3"
+                "home": "58.8",
+                "away": "41.2"
               },
               {
                 "key": "totalShots",
@@ -69020,7 +69040,7 @@
               {
                 "key": "yellowCards",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -69061,7 +69081,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "41'",
+          "clock": "42'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69508,8 +69528,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "47.6",
-                "away": "52.4"
+                "home": "48.2",
+                "away": "51.8"
               },
               {
                 "key": "totalShots",
@@ -69553,8 +69573,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "133",
-                "away": "152"
+                "home": "147",
+                "away": "164"
               },
               {
                 "key": "passPct",
@@ -69580,7 +69600,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "41'",
+          "clock": "42'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
