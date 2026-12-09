@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:20:57Z",
+  "lastUpdated": "2026-12-09T19:22:03Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,8 +65187,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
-          "statusText": "Second Half",
+          "clock": "80'",
+          "statusText": "In Progress",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -65708,13 +65708,33 @@
                 "relatedPlayer": null,
                 "teamName": "Como",
                 "text": null
+              },
+              {
+                "id": "56244971_26",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Real Betis",
+                "text": null
+              },
+              {
+                "id": "56244969_27",
+                "type": "YELLOW_CARD",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Abde Ezzalzouli",
+                "relatedPlayer": null,
+                "teamName": "Real Betis",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "39.9",
-                "away": "60.1"
+                "home": "40.4",
+                "away": "59.6"
               },
               {
                 "key": "totalShots",
@@ -65733,7 +65753,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "9",
+                "home": "10",
                 "away": "17"
               },
               {
@@ -65743,7 +65763,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "1",
+                "home": "2",
                 "away": "3"
               },
               {
@@ -65758,7 +65778,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "273",
+                "home": "280",
                 "away": "456"
               },
               {
@@ -66309,8 +66329,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "27.9",
-                "away": "72.1"
+                "home": "29.4",
+                "away": "70.6"
               },
               {
                 "key": "totalShots",
@@ -66330,7 +66350,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "8",
-                "away": "9"
+                "away": "11"
               },
               {
                 "key": "offsides",
@@ -66354,8 +66374,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "190",
-                "away": "592"
+                "home": "210",
+                "away": "597"
               },
               {
                 "key": "passPct",
