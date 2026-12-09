@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:02:34Z",
+  "lastUpdated": "2026-12-09T21:03:42Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -67586,8 +67586,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
           "details": {
@@ -68017,6 +68017,16 @@
                 "extraTime": null,
                 "playerName": "Yvan Dibango",
                 "relatedPlayer": null,
+                "teamName": "LASK",
+                "text": null
+              },
+              {
+                "id": "56255122_6",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "George Bello",
+                "relatedPlayer": "Yvan Dibango",
                 "teamName": "LASK",
                 "text": null
               }
@@ -69650,7 +69660,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "46'",
+          "clock": "47'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
