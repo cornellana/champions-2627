@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:27:35Z",
+  "lastUpdated": "2026-12-09T19:28:42Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65728,13 +65728,23 @@
                 "relatedPlayer": null,
                 "teamName": "Real Betis",
                 "text": null
+              },
+              {
+                "id": "56245230_32",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Como",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40.9",
-                "away": "59.1"
+                "home": "40.8",
+                "away": "59.2"
               },
               {
                 "key": "totalShots",
@@ -65753,7 +65763,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "11",
+                "home": "12",
                 "away": "17"
               },
               {
@@ -65778,8 +65788,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "293",
-                "away": "473"
+                "home": "295",
+                "away": "477"
               },
               {
                 "key": "passPct",
@@ -65805,7 +65815,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
