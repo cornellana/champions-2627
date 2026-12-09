@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T17:48:17Z",
+  "lastUpdated": "2026-12-09T17:49:23Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65462,22 +65462,22 @@
                   "athleteID": "337970"
                 },
                 {
-                  "id": "309241",
-                  "jersey": 5,
-                  "name": "Máximo Perrone",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "309241"
-                },
-                {
                   "id": "291285",
                   "jersey": 7,
                   "name": "Lucas Da Cunha",
-                  "position": "RM",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "291285"
+                },
+                {
+                  "id": "309241",
+                  "jersey": 5,
+                  "name": "Máximo Perrone",
+                  "position": "RM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "309241"
                 },
                 {
                   "id": "364742",
@@ -65674,8 +65674,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
-          "statusText": "In Progress",
+          "clock": "4'",
+          "statusText": "First Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
           "details": {
@@ -66107,8 +66107,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "15.2",
-                "away": "84.8"
+                "home": "14.3",
+                "away": "85.7"
               },
               {
                 "key": "totalShots",
@@ -66147,17 +66147,17 @@
               },
               {
                 "key": "saves",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
                 "key": "accuratePasses",
                 "home": "4",
-                "away": "27"
+                "away": "35"
               },
               {
                 "key": "passPct",
-                "home": "0.8",
+                "home": "0.7",
                 "away": "1.0"
               }
             ],
