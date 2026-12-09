@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:39:47Z",
+  "lastUpdated": "2026-12-09T19:40:54Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65182,13 +65182,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "0-0",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+8'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -65750,10 +65750,10 @@
                 "text": null
               },
               {
-                "id": "56245630_34",
-                "type": "RED_CARD",
+                "id": "56245640_40",
+                "type": "YELLOW_CARD",
                 "minute": 90,
-                "extraTime": 5,
+                "extraTime": 8,
                 "playerName": "Facundo Bernal",
                 "relatedPlayer": null,
                 "teamName": "Real Betis",
@@ -65808,7 +65808,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "359",
+                "home": "361",
                 "away": "508"
               },
               {
