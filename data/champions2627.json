@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:32:00Z",
+  "lastUpdated": "2026-12-09T19:33:07Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65743,8 +65743,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.4",
-                "away": "58.6"
+                "home": "41.7",
+                "away": "58.3"
               },
               {
                 "key": "totalShots",
@@ -65788,8 +65788,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "311",
-                "away": "491"
+                "home": "321",
+                "away": "496"
               },
               {
                 "key": "passPct",
@@ -65815,7 +65815,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66380,8 +66380,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 89,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Lassina Traoré",
+                "relatedPlayer": "Luca Meirelles",
                 "teamName": "Shajtar Donetsk",
                 "text": null
               }
