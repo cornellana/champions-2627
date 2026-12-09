@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:57:26Z",
+  "lastUpdated": "2026-12-09T21:58:33Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -67153,13 +67153,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-1",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
           "details": {
@@ -67719,22 +67719,32 @@
                 "relatedPlayer": "Julian Ryerson",
                 "teamName": "Borussia Dortmund",
                 "text": null
+              },
+              {
+                "id": "56262653_26",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": "Maximilian Beier",
+                "relatedPlayer": "Fábio Silva",
+                "teamName": "Borussia Dortmund",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.3",
-                "away": "42.7"
+                "home": "57.6",
+                "away": "42.4"
               },
               {
                 "key": "totalShots",
-                "home": "8",
+                "home": "9",
                 "away": "11"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "4",
+                "home": "5",
                 "away": "4"
               },
               {
@@ -67744,7 +67754,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "10",
+                "home": "11",
                 "away": "9"
               },
               {
@@ -67769,8 +67779,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "524",
-                "away": "367"
+                "home": "536",
+                "away": "369"
               },
               {
                 "key": "passPct",
@@ -71796,22 +71806,22 @@
   ],
   "standings": [
     {
+      "team": "Real Madrid",
+      "played": 6,
+      "won": 6,
+      "drawn": 0,
+      "lost": 0,
+      "goalsFor": 22,
+      "goalsAgainst": 10,
+      "position": 1
+    },
+    {
       "team": "FC Barcelona",
       "played": 6,
       "won": 5,
       "drawn": 0,
       "lost": 1,
       "goalsFor": 20,
-      "goalsAgainst": 8,
-      "position": 1
-    },
-    {
-      "team": "Real Madrid",
-      "played": 5,
-      "won": 5,
-      "drawn": 0,
-      "lost": 0,
-      "goalsFor": 18,
       "goalsAgainst": 8,
       "position": 2
     },
@@ -71856,16 +71866,6 @@
       "position": 6
     },
     {
-      "team": "Arsenal",
-      "played": 5,
-      "won": 3,
-      "drawn": 2,
-      "lost": 0,
-      "goalsFor": 9,
-      "goalsAgainst": 4,
-      "position": 7
-    },
-    {
       "team": "Sporting de Portugal",
       "played": 6,
       "won": 3,
@@ -71873,6 +71873,16 @@
       "lost": 1,
       "goalsFor": 10,
       "goalsAgainst": 6,
+      "position": 7
+    },
+    {
+      "team": "Arsenal",
+      "played": 6,
+      "won": 3,
+      "drawn": 2,
+      "lost": 1,
+      "goalsFor": 11,
+      "goalsAgainst": 8,
       "position": 8
     },
     {
@@ -71976,6 +71986,16 @@
       "position": 18
     },
     {
+      "team": "Atlético de Madrid",
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "goalsFor": 7,
+      "goalsAgainst": 6,
+      "position": 19
+    },
+    {
       "team": "Manchester United",
       "played": 6,
       "won": 2,
@@ -71983,7 +72003,7 @@
       "lost": 2,
       "goalsFor": 11,
       "goalsAgainst": 11,
-      "position": 19
+      "position": 20
     },
     {
       "team": "Shajtar Donetsk",
@@ -71992,16 +72012,6 @@
       "drawn": 1,
       "lost": 3,
       "goalsFor": 7,
-      "goalsAgainst": 5,
-      "position": 20
-    },
-    {
-      "team": "Atlético de Madrid",
-      "played": 5,
-      "won": 2,
-      "drawn": 1,
-      "lost": 2,
-      "goalsFor": 6,
       "goalsAgainst": 5,
       "position": 21
     },
@@ -72096,6 +72106,16 @@
       "position": 30
     },
     {
+      "team": "PSV",
+      "played": 6,
+      "won": 1,
+      "drawn": 2,
+      "lost": 3,
+      "goalsFor": 5,
+      "goalsAgainst": 10,
+      "position": 31
+    },
+    {
       "team": "Slavia de Praga",
       "played": 6,
       "won": 1,
@@ -72103,16 +72123,6 @@
       "lost": 4,
       "goalsFor": 10,
       "goalsAgainst": 13,
-      "position": 31
-    },
-    {
-      "team": "PSV",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 4,
-      "goalsAgainst": 9,
       "position": 32
     },
     {
@@ -72452,6 +72462,12 @@
       "athleteID": null
     },
     {
+      "player": "Fábio Silva",
+      "team": "Borussia Dortmund",
+      "goals": 3,
+      "athleteID": null
+    },
+    {
       "player": "Maghnes Akliouche",
       "team": "Paris Saint-Germain",
       "goals": 3,
@@ -72508,12 +72524,6 @@
     {
       "player": "Donyell Malen",
       "team": "Roma",
-      "goals": 2,
-      "athleteID": null
-    },
-    {
-      "player": "Fábio Silva",
-      "team": "Borussia Dortmund",
       "goals": 2,
       "athleteID": null
     },
