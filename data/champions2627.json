@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:55:15Z",
+  "lastUpdated": "2026-12-09T21:56:21Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -67158,7 +67158,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67708,6 +67708,16 @@
                 "playerName": "Henrikh Mkhitaryan",
                 "relatedPlayer": "Nicolò Barella",
                 "teamName": "Inter de Milán",
+                "text": null
+              },
+              {
+                "id": "56262633_25",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Borussia Dortmund",
                 "text": null
               }
             ],
@@ -71837,12 +71847,12 @@
     },
     {
       "team": "Liverpool",
-      "played": 5,
+      "played": 6,
       "won": 4,
       "drawn": 0,
-      "lost": 1,
-      "goalsFor": 17,
-      "goalsAgainst": 10,
+      "lost": 2,
+      "goalsFor": 18,
+      "goalsAgainst": 12,
       "position": 6
     },
     {
@@ -71916,6 +71926,16 @@
       "position": 13
     },
     {
+      "team": "Oporto",
+      "played": 6,
+      "won": 3,
+      "drawn": 0,
+      "lost": 3,
+      "goalsFor": 9,
+      "goalsAgainst": 8,
+      "position": 14
+    },
+    {
       "team": "Brujas",
       "played": 6,
       "won": 3,
@@ -71923,7 +71943,7 @@
       "lost": 3,
       "goalsFor": 12,
       "goalsAgainst": 12,
-      "position": 14
+      "position": 15
     },
     {
       "team": "Villarreal",
@@ -71933,7 +71953,7 @@
       "lost": 3,
       "goalsFor": 13,
       "goalsAgainst": 16,
-      "position": 15
+      "position": 16
     },
     {
       "team": "Fenerbahçe",
@@ -71943,7 +71963,7 @@
       "lost": 1,
       "goalsFor": 9,
       "goalsAgainst": 13,
-      "position": 16
+      "position": 17
     },
     {
       "team": "Bayern de Múnich",
@@ -71953,7 +71973,7 @@
       "lost": 2,
       "goalsFor": 16,
       "goalsAgainst": 12,
-      "position": 17
+      "position": 18
     },
     {
       "team": "Manchester United",
@@ -71963,7 +71983,7 @@
       "lost": 2,
       "goalsFor": 11,
       "goalsAgainst": 11,
-      "position": 18
+      "position": 19
     },
     {
       "team": "Shajtar Donetsk",
@@ -71973,16 +71993,6 @@
       "lost": 3,
       "goalsFor": 7,
       "goalsAgainst": 5,
-      "position": 19
-    },
-    {
-      "team": "Stuttgart",
-      "played": 5,
-      "won": 2,
-      "drawn": 1,
-      "lost": 2,
-      "goalsFor": 7,
-      "goalsAgainst": 6,
       "position": 20
     },
     {
@@ -72006,6 +72016,16 @@
       "position": 22
     },
     {
+      "team": "Stuttgart",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 7,
+      "goalsAgainst": 7,
+      "position": 23
+    },
+    {
       "team": "Viking",
       "played": 6,
       "won": 2,
@@ -72013,7 +72033,7 @@
       "lost": 3,
       "goalsFor": 12,
       "goalsAgainst": 14,
-      "position": 23
+      "position": 24
     },
     {
       "team": "Nápoles",
@@ -72023,7 +72043,7 @@
       "lost": 3,
       "goalsFor": 10,
       "goalsAgainst": 14,
-      "position": 24
+      "position": 25
     },
     {
       "team": "RB Leipzig",
@@ -72033,7 +72053,17 @@
       "lost": 3,
       "goalsFor": 9,
       "goalsAgainst": 13,
-      "position": 25
+      "position": 26
+    },
+    {
+      "team": "Lille",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 7,
+      "goalsAgainst": 11,
+      "position": 27
     },
     {
       "team": "Bodø/Glimt",
@@ -72043,7 +72073,7 @@
       "lost": 3,
       "goalsFor": 5,
       "goalsAgainst": 13,
-      "position": 26
+      "position": 28
     },
     {
       "team": "Roma",
@@ -72053,17 +72083,7 @@
       "lost": 2,
       "goalsFor": 12,
       "goalsAgainst": 10,
-      "position": 27
-    },
-    {
-      "team": "Oporto",
-      "played": 5,
-      "won": 2,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": 7,
-      "goalsAgainst": 7,
-      "position": 28
+      "position": 29
     },
     {
       "team": "Lens",
@@ -72073,7 +72093,7 @@
       "lost": 4,
       "goalsFor": 9,
       "goalsAgainst": 19,
-      "position": 29
+      "position": 30
     },
     {
       "team": "Slavia de Praga",
@@ -72083,16 +72103,6 @@
       "lost": 4,
       "goalsFor": 10,
       "goalsAgainst": 13,
-      "position": 30
-    },
-    {
-      "team": "Lille",
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "goalsFor": 6,
-      "goalsAgainst": 11,
       "position": 31
     },
     {
