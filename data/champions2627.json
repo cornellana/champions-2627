@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:04:16Z",
+  "lastUpdated": "2026-12-09T19:05:24Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65658,28 +65658,48 @@
                 "relatedPlayer": "Yan Couto",
                 "teamName": "Como",
                 "text": null
+              },
+              {
+                "id": "56244124_21",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Cucho Hernández",
+                "relatedPlayer": "Troy Parrott",
+                "teamName": "Real Betis",
+                "text": null
+              },
+              {
+                "id": "56244125_22",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Pablo Fornals",
+                "relatedPlayer": "Dani Ceballos",
+                "teamName": "Real Betis",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.4",
-                "away": "55.6"
+                "home": "43.4",
+                "away": "56.6"
               },
               {
                 "key": "totalShots",
                 "home": "6",
-                "away": "6"
+                "away": "8"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
                 "home": "4",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "foulsCommitted",
@@ -65709,7 +65729,7 @@
               {
                 "key": "accuratePasses",
                 "home": "249",
-                "away": "339"
+                "away": "353"
               },
               {
                 "key": "passPct",
@@ -65735,7 +65755,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66206,19 +66226,9 @@
                 "text": null
               },
               {
-                "id": "56244042_7",
+                "id": "56244043_7",
                 "type": "SUBSTITUTION",
                 "minute": 60,
-                "extraTime": null,
-                "playerName": "Roman Cerepkai",
-                "relatedPlayer": "Adam Griger",
-                "teamName": "Slovan Bratislava",
-                "text": null
-              },
-              {
-                "id": "56244043_8",
-                "type": "SUBSTITUTION",
-                "minute": 61,
                 "extraTime": null,
                 "playerName": "Tigran Barseghyan",
                 "relatedPlayer": "Suleiman Camara",
@@ -66226,12 +66236,22 @@
                 "text": null
               },
               {
-                "id": "56244044_9",
+                "id": "56244044_8",
                 "type": "SUBSTITUTION",
-                "minute": 61,
+                "minute": 60,
                 "extraTime": null,
                 "playerName": "César Blackman",
                 "relatedPlayer": "Rahim Ibrahim",
+                "teamName": "Slovan Bratislava",
+                "text": null
+              },
+              {
+                "id": "56244042_9",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Roman Cerepkai",
+                "relatedPlayer": "Adam Griger",
                 "teamName": "Slovan Bratislava",
                 "text": null
               }
@@ -66239,8 +66259,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "24.8",
-                "away": "75.2"
+                "home": "25.3",
+                "away": "74.7"
               },
               {
                 "key": "totalShots",
@@ -66284,8 +66304,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "130",
-                "away": "490"
+                "home": "137",
+                "away": "502"
               },
               {
                 "key": "passPct",
