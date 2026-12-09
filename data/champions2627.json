@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T17:50:28Z",
+  "lastUpdated": "2026-12-09T17:51:34Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "5'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65602,8 +65602,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "21.7",
-                "away": "78.3"
+                "home": "22.2",
+                "away": "77.8"
               },
               {
                 "key": "totalShots",
@@ -65647,8 +65647,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "8",
-                "away": "34"
+                "home": "14",
+                "away": "58"
               },
               {
                 "key": "passPct",
@@ -66118,8 +66118,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "16.3",
-                "away": "83.7"
+                "home": "41.3",
+                "away": "58.7"
               },
               {
                 "key": "totalShots",
@@ -66133,13 +66133,13 @@
               },
               {
                 "key": "wonCorners",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
                 "key": "foulsCommitted",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "offsides",
@@ -66163,13 +66163,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "5",
+                "home": "21",
                 "away": "35"
               },
               {
                 "key": "passPct",
-                "home": "0.7",
-                "away": "1.0"
+                "home": "0.8",
+                "away": "0.9"
               }
             ],
             "penalties": null
