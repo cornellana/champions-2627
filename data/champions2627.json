@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:46:21Z",
+  "lastUpdated": "2026-12-09T21:47:27Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67051,6 +67051,16 @@
                 "relatedPlayer": "Noni Madueke",
                 "teamName": "Arsenal",
                 "text": null
+              },
+              {
+                "id": "56261748_22",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Denzel Dumfries",
+                "relatedPlayer": "Federico Valverde",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ],
             "teamStats": [
@@ -67128,7 +67138,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67736,7 +67746,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "88'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68285,8 +68295,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 87,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Irfan Can Kahveci",
+                "relatedPlayer": "Mason Greenwood",
                 "teamName": "Fenerbahçe",
                 "text": null
               }
@@ -68294,8 +68304,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.7",
-                "away": "55.3"
+                "home": "44.6",
+                "away": "55.4"
               },
               {
                 "key": "totalShots",
@@ -68315,7 +68325,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "15",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "offsides",
@@ -68339,8 +68349,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "310",
-                "away": "379"
+                "home": "311",
+                "away": "382"
               },
               {
                 "key": "passPct",
@@ -68366,7 +68376,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68922,13 +68932,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.5",
-                "away": "48.5"
+                "home": "51.9",
+                "away": "48.1"
               },
               {
                 "key": "totalShots",
                 "home": "14",
-                "away": "9"
+                "away": "8"
               },
               {
                 "key": "shotsOnTarget",
@@ -68967,8 +68977,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "381",
-                "away": "351"
+                "home": "391",
+                "away": "355"
               },
               {
                 "key": "passPct",
@@ -68994,7 +69004,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69560,8 +69570,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Dominik Szoboszlai",
+                "relatedPlayer": "Alexis Mac Allister",
                 "teamName": "Liverpool",
                 "text": null
               },
@@ -69570,8 +69580,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 85,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Milos Kerkez",
+                "relatedPlayer": "Kostas Tsimikas",
                 "teamName": "Liverpool",
                 "text": null
               },
@@ -69580,8 +69590,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 85,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Borja Sainz",
+                "relatedPlayer": "Pepê",
                 "teamName": "Oporto",
                 "text": null
               }
@@ -69589,8 +69599,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.1",
-                "away": "41.9"
+                "home": "59.5",
+                "away": "40.5"
               },
               {
                 "key": "totalShots",
@@ -69634,7 +69644,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "330",
+                "home": "350",
                 "away": "214"
               },
               {
@@ -69657,11 +69667,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "1-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -70173,6 +70183,16 @@
                 "relatedPlayer": "Ivan Perisic",
                 "teamName": "PSV",
                 "text": null
+              },
+              {
+                "id": "56261757_24",
+                "type": "GOAL",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Ricardo Pepi",
+                "relatedPlayer": null,
+                "teamName": "PSV",
+                "text": null
               }
             ],
             "teamStats": [
@@ -70183,12 +70203,12 @@
               },
               {
                 "key": "totalShots",
-                "home": "7",
+                "home": "9",
                 "away": "13"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "1",
+                "home": "3",
                 "away": "5"
               },
               {
@@ -70219,12 +70239,12 @@
               {
                 "key": "saves",
                 "home": "3",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "accuratePasses",
-                "home": "382",
-                "away": "349"
+                "home": "385",
+                "away": "352"
               },
               {
                 "key": "passPct",
@@ -70250,7 +70270,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70798,8 +70818,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 89,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Olivier Giroud",
+                "relatedPlayer": "Soriba Diaoune",
                 "teamName": "Lille",
                 "text": null
               }
