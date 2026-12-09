@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:04:27Z",
+  "lastUpdated": "2026-12-09T20:05:34Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66988,8 +66988,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
-          "statusText": "In Progress",
+          "clock": "4'",
+          "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
           "details": {
@@ -67403,8 +67403,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "80",
-                "away": "20"
+                "home": "89.6",
+                "away": "10.4"
               },
               {
                 "key": "totalShots",
@@ -67444,17 +67444,17 @@
               {
                 "key": "saves",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "accuratePasses",
-                "home": "6",
-                "away": "2"
+                "home": "37",
+                "away": "3"
               },
               {
                 "key": "passPct",
-                "home": "0.8",
-                "away": "1.0"
+                "home": "0.9",
+                "away": "0.6"
               }
             ],
             "penalties": null
@@ -67475,7 +67475,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "4'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -67547,19 +67547,10 @@
                   "athleteID": "290638"
                 },
                 {
-                  "id": "318956",
-                  "jersey": 7,
-                  "name": "Samuel Adeniran",
-                  "position": "CM-L",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "318956"
-                },
-                {
                   "id": "193294",
                   "jersey": 30,
                   "name": "Sascha Horvath",
-                  "position": "CM-R",
+                  "position": "CM-L",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "193294"
@@ -67568,10 +67559,19 @@
                   "id": "273480",
                   "jersey": 10,
                   "name": "Robert Ljubicic",
-                  "position": "CF-L",
+                  "position": "CM-R",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "273480"
+                },
+                {
+                  "id": "318956",
+                  "jersey": 7,
+                  "name": "Samuel Adeniran",
+                  "position": "CF-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "318956"
                 },
                 {
                   "id": "340760",
@@ -67872,23 +67872,23 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "100",
-                "away": "0"
+                "home": "29.5",
+                "away": "70.5"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "0"
+                "away": "2"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "foulsCommitted",
@@ -67912,18 +67912,18 @@
               },
               {
                 "key": "saves",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
                 "key": "accuratePasses",
-                "home": "4",
-                "away": "0"
+                "home": "13",
+                "away": "37"
               },
               {
                 "key": "passPct",
-                "home": "1.0",
-                "away": "0.0"
+                "home": "0.8",
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -67944,7 +67944,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68359,8 +68359,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "23.5",
-                "away": "76.5"
+                "home": "44.1",
+                "away": "55.9"
               },
               {
                 "key": "totalShots",
@@ -68380,7 +68380,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "1",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "offsides",
@@ -68404,12 +68404,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "0",
-                "away": "7"
+                "home": "9",
+                "away": "10"
               },
               {
                 "key": "passPct",
-                "home": "0.0",
+                "home": "0.6",
                 "away": "0.5"
               }
             ],
@@ -68431,7 +68431,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -68927,7 +68927,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69405,7 +69405,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "4'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -69822,8 +69822,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.4",
-                "away": "48.6"
+                "home": "52.8",
+                "away": "47.2"
               },
               {
                 "key": "totalShots",
@@ -69867,7 +69867,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "17",
+                "home": "18",
                 "away": "13"
               },
               {
