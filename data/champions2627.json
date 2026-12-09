@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:37:28Z",
+  "lastUpdated": "2026-12-09T21:38:35Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67047,8 +67047,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Max Dowman",
+                "relatedPlayer": "Noni Madueke",
                 "teamName": "Arsenal",
                 "text": null
               }
@@ -67056,8 +67056,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "45.4",
-                "away": "54.6"
+                "home": "46.8",
+                "away": "53.2"
               },
               {
                 "key": "totalShots",
@@ -67101,8 +67101,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "329",
-                "away": "413"
+                "home": "353",
+                "away": "414"
               },
               {
                 "key": "passPct",
@@ -67128,7 +67128,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67664,18 +67664,18 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.1",
-                "away": "42.9"
+                "home": "56.6",
+                "away": "43.4"
               },
               {
                 "key": "totalShots",
                 "home": "7",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "3",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "wonCorners",
@@ -67684,7 +67684,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "9",
+                "home": "10",
                 "away": "9"
               },
               {
@@ -67704,13 +67704,13 @@
               },
               {
                 "key": "saves",
-                "home": "0",
+                "home": "1",
                 "away": "2"
               },
               {
                 "key": "accuratePasses",
-                "home": "389",
-                "away": "273"
+                "home": "391",
+                "away": "282"
               },
               {
                 "key": "passPct",
@@ -67736,7 +67736,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68249,13 +68249,23 @@
                 "relatedPlayer": "Archie Brown with a cross",
                 "teamName": "Fenerbahçe",
                 "text": null
+              },
+              {
+                "id": "56260552_15",
+                "type": "YELLOW_CARD",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Matteo Guendouzi",
+                "relatedPlayer": null,
+                "teamName": "Fenerbahçe",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.3",
-                "away": "55.7"
+                "home": "44.1",
+                "away": "55.9"
               },
               {
                 "key": "totalShots",
@@ -68275,7 +68285,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "15",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "offsides",
@@ -68285,7 +68295,7 @@
               {
                 "key": "yellowCards",
                 "home": "3",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -68299,8 +68309,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "288",
-                "away": "358"
+                "home": "292",
+                "away": "366"
               },
               {
                 "key": "passPct",
@@ -68327,7 +68337,7 @@
           "shootout": null,
           "state": "in",
           "clock": "79'",
-          "statusText": "In Progress",
+          "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
           "details": {
@@ -68853,8 +68863,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 77,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Ruben Aguilar",
+                "relatedPlayer": "Saud Abdulhamid",
                 "teamName": "Lens",
                 "text": null
               }
@@ -68934,7 +68944,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "78'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69489,8 +69499,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.4",
-                "away": "42.6"
+                "home": "57.7",
+                "away": "42.3"
               },
               {
                 "key": "totalShots",
@@ -69510,7 +69520,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "15",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "offsides",
@@ -69520,7 +69530,7 @@
               {
                 "key": "yellowCards",
                 "home": "2",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "redCards",
@@ -69534,12 +69544,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "301",
+                "home": "305",
                 "away": "204"
               },
               {
                 "key": "passPct",
-                "home": "0.8",
+                "home": "0.9",
                 "away": "0.8"
               }
             ],
@@ -69561,7 +69571,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -70043,13 +70053,23 @@
                 "relatedPlayer": null,
                 "teamName": "Atlético de Madrid",
                 "text": null
+              },
+              {
+                "id": "56260528_21",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Atlético de Madrid",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.3",
-                "away": "48.7"
+                "home": "50.9",
+                "away": "49.1"
               },
               {
                 "key": "totalShots",
@@ -70093,8 +70113,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "337",
-                "away": "324"
+                "home": "341",
+                "away": "332"
               },
               {
                 "key": "passPct",
@@ -70120,7 +70140,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70632,13 +70652,23 @@
                 "relatedPlayer": null,
                 "teamName": "Lille",
                 "text": null
+              },
+              {
+                "id": "56260580_22",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Maurits Kjærgaard",
+                "relatedPlayer": "Hákon Haraldsson",
+                "teamName": "Lille",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.7",
-                "away": "45.3"
+                "home": "54.8",
+                "away": "45.2"
               },
               {
                 "key": "totalShots",
@@ -70658,7 +70688,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "17",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "offsides",
@@ -70682,8 +70712,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "382",
-                "away": "311"
+                "home": "385",
+                "away": "312"
               },
               {
                 "key": "passPct",
