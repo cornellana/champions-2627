@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:40:47Z",
+  "lastUpdated": "2026-12-09T21:41:54Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67056,12 +67056,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "47",
-                "away": "53"
+                "home": "47.2",
+                "away": "52.8"
               },
               {
                 "key": "totalShots",
-                "home": "11",
+                "home": "12",
                 "away": "10"
               },
               {
@@ -67101,8 +67101,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "355",
-                "away": "414"
+                "home": "361",
+                "away": "417"
               },
               {
                 "key": "passPct",
@@ -67128,7 +67128,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67664,8 +67664,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.3",
-                "away": "42.7"
+                "home": "57.6",
+                "away": "42.4"
               },
               {
                 "key": "totalShots",
@@ -67709,8 +67709,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "412",
-                "away": "284"
+                "home": "422",
+                "away": "288"
               },
               {
                 "key": "passPct",
@@ -67732,11 +67732,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-2",
+          "result": "2-2",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68265,7 +68265,17 @@
                 "type": "SUBSTITUTION",
                 "minute": 81,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Christoph Lang",
+                "relatedPlayer": "Samuel Adeniran",
+                "teamName": "LASK",
+                "text": null
+              },
+              {
+                "id": "56261048_17",
+                "type": "GOAL",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": "Christoph Lang",
                 "relatedPlayer": null,
                 "teamName": "LASK",
                 "text": null
@@ -68274,18 +68284,18 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44",
-                "away": "56"
+                "home": "44.7",
+                "away": "55.3"
               },
               {
                 "key": "totalShots",
-                "home": "14",
-                "away": "22"
+                "home": "16",
+                "away": "23"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "4",
-                "away": "4"
+                "home": "6",
+                "away": "5"
               },
               {
                 "key": "wonCorners",
@@ -68295,7 +68305,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "15",
-                "away": "6"
+                "away": "7"
               },
               {
                 "key": "offsides",
@@ -68314,13 +68324,13 @@
               },
               {
                 "key": "saves",
-                "home": "2",
-                "away": "3"
+                "home": "3",
+                "away": "4"
               },
               {
                 "key": "accuratePasses",
-                "home": "292",
-                "away": "370"
+                "home": "305",
+                "away": "372"
               },
               {
                 "key": "passPct",
@@ -68346,7 +68356,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68902,8 +68912,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "52",
-                "away": "48"
+                "home": "51.6",
+                "away": "48.4"
               },
               {
                 "key": "totalShots",
@@ -68947,8 +68957,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "364",
-                "away": "327"
+                "home": "366",
+                "away": "335"
               },
               {
                 "key": "passPct",
@@ -68974,7 +68984,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69611,7 +69621,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -70128,12 +70138,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.3",
-                "away": "48.7"
+                "home": "51.9",
+                "away": "48.1"
               },
               {
                 "key": "totalShots",
-                "home": "3",
+                "home": "4",
                 "away": "11"
               },
               {
@@ -70173,7 +70183,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "357",
+                "home": "367",
                 "away": "340"
               },
               {
@@ -70200,7 +70210,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70727,12 +70737,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "55.5",
-                "away": "44.5"
+                "home": "55.8",
+                "away": "44.2"
               },
               {
                 "key": "totalShots",
-                "home": "10",
+                "home": "11",
                 "away": "12"
               },
               {
@@ -70742,7 +70752,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "6",
+                "home": "8",
                 "away": "3"
               },
               {
@@ -70772,7 +70782,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "396",
+                "home": "399",
                 "away": "315"
               },
               {
