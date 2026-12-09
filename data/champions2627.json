@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:18:16Z",
+  "lastUpdated": "2026-12-09T18:19:22Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "33'",
+          "clock": "34'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65613,8 +65613,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.7",
-                "away": "57.3"
+                "home": "42.9",
+                "away": "57.1"
               },
               {
                 "key": "totalShots",
@@ -65658,8 +65658,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "143",
-                "away": "197"
+                "home": "148",
+                "away": "204"
               },
               {
                 "key": "passPct",
@@ -65685,7 +65685,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "33'",
+          "clock": "34'",
           "statusText": "First Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66129,8 +66129,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "29.2",
-                "away": "70.8"
+                "home": "29.6",
+                "away": "70.4"
               },
               {
                 "key": "totalShots",
@@ -66149,7 +66149,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "4",
+                "home": "5",
                 "away": "2"
               },
               {
@@ -66174,13 +66174,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "77",
-                "away": "229"
+                "home": "97",
+                "away": "280"
               },
               {
                 "key": "passPct",
                 "home": "0.8",
-                "away": "1.0"
+                "away": "0.9"
               }
             ],
             "penalties": null
