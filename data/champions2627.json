@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:02:04Z",
+  "lastUpdated": "2026-12-09T19:03:10Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,8 +65187,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "60'",
-          "statusText": "In Progress",
+          "clock": "61'",
+          "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -65648,13 +65648,23 @@
                 "relatedPlayer": null,
                 "teamName": "Como",
                 "text": null
+              },
+              {
+                "id": "56244016_20",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Tasos Douvikas",
+                "relatedPlayer": "Yan Couto",
+                "teamName": "Como",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.6",
-                "away": "55.4"
+                "home": "44.3",
+                "away": "55.7"
               },
               {
                 "key": "totalShots",
@@ -65673,7 +65683,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "7",
+                "home": "8",
                 "away": "14"
               },
               {
@@ -65699,7 +65709,7 @@
               {
                 "key": "accuratePasses",
                 "home": "248",
-                "away": "335"
+                "away": "339"
               },
               {
                 "key": "passPct",
@@ -65725,7 +65735,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
