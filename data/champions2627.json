@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:09:52Z",
+  "lastUpdated": "2026-12-09T19:10:58Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65683,8 +65683,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.7",
-                "away": "56.3"
+                "home": "44",
+                "away": "56"
               },
               {
                 "key": "totalShots",
@@ -65698,7 +65698,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "5",
+                "home": "6",
                 "away": "3"
               },
               {
@@ -65724,12 +65724,12 @@
               {
                 "key": "saves",
                 "home": "2",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "accuratePasses",
-                "home": "260",
-                "away": "364"
+                "home": "263",
+                "away": "365"
               },
               {
                 "key": "passPct",
@@ -65755,7 +65755,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "67'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66254,13 +66254,23 @@
                 "relatedPlayer": "Adam Griger",
                 "teamName": "Slovan Bratislava",
                 "text": null
+              },
+              {
+                "id": "56244381_10",
+                "type": "SUBSTITUTION",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": "Newerton",
+                "relatedPlayer": "Gleiker Mendoza",
+                "teamName": "Shajtar Donetsk",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "24.5",
-                "away": "75.5"
+                "home": "24.7",
+                "away": "75.3"
               },
               {
                 "key": "totalShots",
@@ -66279,7 +66289,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "7",
+                "home": "8",
                 "away": "7"
               },
               {
@@ -66304,13 +66314,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "143",
-                "away": "546"
+                "home": "148",
+                "away": "553"
               },
               {
                 "key": "passPct",
                 "home": "0.8",
-                "away": "1.0"
+                "away": "0.9"
               }
             ],
             "penalties": null
