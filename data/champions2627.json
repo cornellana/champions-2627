@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:58:13Z",
+  "lastUpdated": "2026-12-09T21:02:34Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -69650,8 +69650,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
           "details": {
@@ -70082,6 +70082,26 @@
                 "relatedPlayer": null,
                 "teamName": "Stuttgart",
                 "text": null
+              },
+              {
+                "id": "56255035_9",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Dzenan Pejcinovic",
+                "relatedPlayer": "Ermedin Demirovic",
+                "teamName": "Stuttgart",
+                "text": null
+              },
+              {
+                "id": "56255059_10",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Stuttgart",
+                "text": null
               }
             ],
             "teamStats": [
@@ -70132,7 +70152,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "254",
+                "home": "255",
                 "away": "238"
               },
               {
