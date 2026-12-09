@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:28:19Z",
+  "lastUpdated": "2026-12-09T18:29:26Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "43'",
+          "clock": "44'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65608,13 +65608,23 @@
                 "relatedPlayer": null,
                 "teamName": "Real Betis",
                 "text": null
+              },
+              {
+                "id": "56243484_6",
+                "type": "YELLOW_CARD",
+                "minute": 43,
+                "extraTime": null,
+                "playerName": "Nico Paz",
+                "relatedPlayer": null,
+                "teamName": "Como",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.7",
-                "away": "58.3"
+                "home": "41.8",
+                "away": "58.2"
               },
               {
                 "key": "totalShots",
@@ -65634,7 +65644,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "6",
-                "away": "7"
+                "away": "9"
               },
               {
                 "key": "offsides",
@@ -65644,7 +65654,7 @@
               {
                 "key": "yellowCards",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -65658,7 +65668,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "188",
+                "home": "189",
                 "away": "279"
               },
               {
@@ -65685,7 +65695,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "42'",
+          "clock": "44'",
           "statusText": "First Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66129,13 +66139,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "28.2",
-                "away": "71.8"
+                "home": "28.1",
+                "away": "71.9"
               },
               {
                 "key": "totalShots",
                 "home": "2",
-                "away": "8"
+                "away": "9"
               },
               {
                 "key": "shotsOnTarget",
@@ -66175,7 +66185,7 @@
               {
                 "key": "accuratePasses",
                 "home": "112",
-                "away": "351"
+                "away": "352"
               },
               {
                 "key": "passPct",
