@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:34:41Z",
+  "lastUpdated": "2026-12-09T20:35:47Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "33'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66956,8 +66956,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "50.3",
-                "away": "49.7"
+                "home": "48.3",
+                "away": "51.7"
               },
               {
                 "key": "totalShots",
@@ -66972,11 +66972,11 @@
               {
                 "key": "wonCorners",
                 "home": "2",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "foulsCommitted",
-                "home": "5",
+                "home": "6",
                 "away": "2"
               },
               {
@@ -67002,7 +67002,7 @@
               {
                 "key": "accuratePasses",
                 "home": "151",
-                "away": "152"
+                "away": "165"
               },
               {
                 "key": "passPct",
@@ -67028,7 +67028,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "33'",
+          "clock": "34'",
           "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67454,13 +67454,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "67.5",
-                "away": "32.5"
+                "home": "67.4",
+                "away": "32.6"
               },
               {
                 "key": "totalShots",
                 "home": "3",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "shotsOnTarget",
@@ -67480,7 +67480,7 @@
               {
                 "key": "offsides",
                 "home": "0",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "yellowCards",
@@ -67499,8 +67499,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "227",
-                "away": "93"
+                "home": "238",
+                "away": "97"
               },
               {
                 "key": "passPct",
@@ -67526,7 +67526,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68012,7 +68012,7 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "aggregate": null,
           "shootout": null,
           "state": "in",
@@ -68444,7 +68444,7 @@
                 "minute": 34,
                 "extraTime": null,
                 "playerName": "Franjo Ivanovic",
-                "relatedPlayer": null,
+                "relatedPlayer": "Florian Thauvin with a cross",
                 "teamName": "Lens",
                 "text": null
               }
@@ -68452,8 +68452,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60.1",
-                "away": "39.9"
+                "home": "60.2",
+                "away": "39.8"
               },
               {
                 "key": "totalShots",
@@ -68497,7 +68497,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "187",
+                "home": "188",
                 "away": "105"
               },
               {
@@ -68524,7 +68524,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "32'",
+          "clock": "33'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69031,7 +69031,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69468,8 +69468,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "42.2",
-                "away": "57.8"
+                "home": "42.7",
+                "away": "57.3"
               },
               {
                 "key": "totalShots",
@@ -69488,7 +69488,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "5",
+                "home": "7",
                 "away": "3"
               },
               {
@@ -69513,8 +69513,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "92",
-                "away": "144"
+                "home": "100",
+                "away": "151"
               },
               {
                 "key": "passPct",
@@ -69540,7 +69540,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "33'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
