@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:15:26Z",
+  "lastUpdated": "2026-12-09T19:16:32Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "73'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65703,13 +65703,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.7",
-                "away": "58.3"
+                "home": "41.1",
+                "away": "58.9"
               },
               {
                 "key": "totalShots",
                 "home": "8",
-                "away": "11"
+                "away": "13"
               },
               {
                 "key": "shotsOnTarget",
@@ -65748,8 +65748,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "266",
-                "away": "413"
+                "home": "267",
+                "away": "427"
               },
               {
                 "key": "passPct",
@@ -65775,7 +65775,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66283,6 +66283,16 @@
                 "playerName": "Newerton",
                 "relatedPlayer": "Gleiker Mendoza",
                 "teamName": "Shajtar Donetsk",
+                "text": null
+              },
+              {
+                "id": "56244707_11",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Slovan Bratislava",
                 "text": null
               }
             ],
