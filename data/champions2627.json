@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:09:20Z",
+  "lastUpdated": "2026-12-09T18:10:28Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,8 +65187,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "24'",
-          "statusText": "First Half",
+          "clock": "25'",
+          "statusText": "In Progress",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -65598,12 +65598,23 @@
                 }
               ]
             },
-            "events": null,
+            "events": [
+              {
+                "id": "56242820_1",
+                "type": "YELLOW_CARD",
+                "minute": 24,
+                "extraTime": null,
+                "playerName": "Aitor Ruibal",
+                "relatedPlayer": null,
+                "teamName": "Real Betis",
+                "text": null
+              }
+            ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "36.5",
-                "away": "63.5"
+                "home": "36.2",
+                "away": "63.8"
               },
               {
                 "key": "totalShots",
@@ -65632,7 +65643,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "0",
+                "home": "1",
                 "away": "0"
               },
               {
@@ -65647,7 +65658,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "100",
+                "home": "99",
                 "away": "185"
               },
               {
@@ -65674,7 +65685,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "24'",
+          "clock": "25'",
           "statusText": "First Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
