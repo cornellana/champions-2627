@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:07:37Z",
+  "lastUpdated": "2026-12-09T19:08:45Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,8 +65187,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "66'",
-          "statusText": "In Progress",
+          "clock": "67'",
+          "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -65683,8 +65683,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.5",
-                "away": "56.5"
+                "home": "43.9",
+                "away": "56.1"
               },
               {
                 "key": "totalShots",
@@ -65723,13 +65723,13 @@
               },
               {
                 "key": "saves",
-                "home": "1",
+                "home": "2",
                 "away": "0"
               },
               {
                 "key": "accuratePasses",
-                "home": "249",
-                "away": "353"
+                "home": "259",
+                "away": "360"
               },
               {
                 "key": "passPct",
@@ -65755,8 +65755,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "65'",
-          "statusText": "In Progress",
+          "clock": "66'",
+          "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
           "details": {
@@ -66259,13 +66259,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "24.8",
-                "away": "75.2"
+                "home": "24.5",
+                "away": "75.5"
               },
               {
                 "key": "totalShots",
                 "home": "3",
-                "away": "17"
+                "away": "18"
               },
               {
                 "key": "shotsOnTarget",
@@ -66275,7 +66275,7 @@
               {
                 "key": "wonCorners",
                 "home": "1",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "foulsCommitted",
@@ -66304,8 +66304,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "139",
-                "away": "527"
+                "home": "140",
+                "away": "537"
               },
               {
                 "key": "passPct",
