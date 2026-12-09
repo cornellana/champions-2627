@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:05:57Z",
+  "lastUpdated": "2026-12-09T21:07:05Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "46'",
+          "clock": "47'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66989,6 +66989,16 @@
                 "extraTime": null,
                 "playerName": "Bruno Guimarães",
                 "relatedPlayer": "Myles Lewis-Skelly",
+                "teamName": "Arsenal",
+                "text": null
+              },
+              {
+                "id": "56255364_11",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "William Saliba",
+                "relatedPlayer": "Ezri Konsa",
                 "teamName": "Arsenal",
                 "text": null
               }
@@ -67596,7 +67606,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "48'",
+          "clock": "49'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68054,8 +68064,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.7",
-                "away": "56.3"
+                "home": "43.3",
+                "away": "56.7"
               },
               {
                 "key": "totalShots",
@@ -68075,7 +68085,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "10",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "offsides",
@@ -68099,8 +68109,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "162",
-                "away": "216"
+                "home": "168",
+                "away": "226"
               },
               {
                 "key": "passPct",
@@ -68126,7 +68136,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68644,7 +68654,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69161,7 +69171,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "46'",
+          "clock": "47'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69680,7 +69690,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "49'",
+          "clock": "50'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
