@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:24:16Z",
+  "lastUpdated": "2026-12-09T19:25:23Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65733,8 +65733,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40.4",
-                "away": "59.6"
+                "home": "40.1",
+                "away": "59.9"
               },
               {
                 "key": "totalShots",
@@ -65753,7 +65753,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "10",
+                "home": "11",
                 "away": "17"
               },
               {
@@ -65778,8 +65778,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "280",
-                "away": "456"
+                "home": "281",
+                "away": "466"
               },
               {
                 "key": "passPct",
@@ -65805,7 +65805,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66340,8 +66340,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Prosper Obah",
+                "relatedPlayer": "Yehor Nazaryna",
                 "teamName": "Shajtar Donetsk",
                 "text": null
               },
@@ -66350,8 +66350,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Alexej Maros",
+                "relatedPlayer": "Nino Marcelli",
                 "teamName": "Slovan Bratislava",
                 "text": null
               }
@@ -66359,18 +66359,18 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "30.5",
-                "away": "69.5"
+                "home": "30.8",
+                "away": "69.2"
               },
               {
                 "key": "totalShots",
                 "home": "7",
-                "away": "19"
+                "away": "20"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "1",
-                "away": "6"
+                "away": "7"
               },
               {
                 "key": "wonCorners",
@@ -66399,13 +66399,13 @@
               },
               {
                 "key": "saves",
-                "home": "3",
+                "home": "4",
                 "away": "1"
               },
               {
                 "key": "accuratePasses",
-                "home": "224",
-                "away": "600"
+                "home": "228",
+                "away": "603"
               },
               {
                 "key": "passPct",
