@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:28:30Z",
+  "lastUpdated": "2026-12-09T21:29:37Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67118,8 +67118,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "66'",
-          "statusText": "Second Half",
+          "clock": "67'",
+          "statusText": "In Progress",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
           "details": {
@@ -67611,7 +67611,17 @@
                 "text": null
               },
               {
-                "id": "56258509_19",
+                "id": "56259044_19",
+                "type": "YELLOW_CARD",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": "Nicolò Barella",
+                "relatedPlayer": null,
+                "teamName": "Inter de Milán",
+                "text": null
+              },
+              {
+                "id": "56258509_20",
                 "type": "PENALTY",
                 "minute": 63,
                 "extraTime": null,
@@ -67621,22 +67631,22 @@
                 "text": null
               },
               {
-                "id": "56258818_20",
+                "id": "56258818_21",
                 "type": "SUBSTITUTION",
                 "minute": 64,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Djed Spence",
+                "relatedPlayer": "Andy Diouf",
                 "teamName": "Inter de Milán",
                 "text": null
               },
               {
-                "id": "56258819_21",
+                "id": "56258819_22",
                 "type": "SUBSTITUTION",
                 "minute": 64,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Francesco Pio Esposito",
+                "relatedPlayer": "Marcus Thuram",
                 "teamName": "Inter de Milán",
                 "text": null
               }
@@ -67644,8 +67654,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.4",
-                "away": "41.6"
+                "home": "58.8",
+                "away": "41.2"
               },
               {
                 "key": "totalShots",
@@ -67675,7 +67685,7 @@
               {
                 "key": "yellowCards",
                 "home": "1",
-                "away": "2"
+                "away": "3"
               },
               {
                 "key": "redCards",
@@ -67689,8 +67699,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "354",
-                "away": "233"
+                "home": "362",
+                "away": "235"
               },
               {
                 "key": "passPct",
@@ -67716,7 +67726,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "70'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68204,8 +68214,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "45.5",
-                "away": "54.5"
+                "home": "46.9",
+                "away": "53.1"
               },
               {
                 "key": "totalShots",
@@ -68219,7 +68229,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "1",
+                "home": "2",
                 "away": "5"
               },
               {
@@ -68249,7 +68259,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "263",
+                "home": "277",
                 "away": "310"
               },
               {
@@ -68276,7 +68286,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "70'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68791,7 +68801,7 @@
               {
                 "id": "56258760_13",
                 "type": "GOAL",
-                "minute": 69,
+                "minute": 68,
                 "extraTime": null,
                 "playerName": "Florian Thauvin",
                 "relatedPlayer": "Matthieu Udol",
@@ -68802,8 +68812,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "50.7",
-                "away": "49.3"
+                "home": "50.6",
+                "away": "49.4"
               },
               {
                 "key": "totalShots",
@@ -68848,7 +68858,7 @@
               {
                 "key": "accuratePasses",
                 "home": "293",
-                "away": "278"
+                "away": "280"
               },
               {
                 "key": "passPct",
@@ -68874,7 +68884,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "70'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69369,8 +69379,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.8",
-                "away": "42.2"
+                "home": "58",
+                "away": "42"
               },
               {
                 "key": "totalShots",
@@ -69414,7 +69424,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "267",
+                "home": "272",
                 "away": "180"
               },
               {
@@ -69441,7 +69451,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69903,6 +69913,16 @@
                 "relatedPlayer": "Paul Wanner",
                 "teamName": "PSV",
                 "text": null
+              },
+              {
+                "id": "56259112_19",
+                "type": "YELLOW_CARD",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Pablo Barrios",
+                "relatedPlayer": null,
+                "teamName": "Atlético de Madrid",
+                "text": null
               }
             ],
             "teamStats": [
@@ -69980,7 +70000,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70462,6 +70482,16 @@
                 "relatedPlayer": "Chris Führich",
                 "teamName": "Stuttgart",
                 "text": null
+              },
+              {
+                "id": "56259124_19",
+                "type": "YELLOW_CARD",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Nathan Ngoy",
+                "relatedPlayer": null,
+                "teamName": "Lille",
+                "text": null
               }
             ],
             "teamStats": [
@@ -70498,7 +70528,7 @@
               {
                 "key": "yellowCards",
                 "home": "2",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
