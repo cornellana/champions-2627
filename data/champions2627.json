@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:39:10Z",
+  "lastUpdated": "2026-12-09T20:40:18Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66477,11 +66477,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "1-3",
+          "result": "2-3",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "38'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66951,22 +66951,32 @@
                 "relatedPlayer": null,
                 "teamName": "Arsenal",
                 "text": null
+              },
+              {
+                "id": "56253190_6",
+                "type": "GOAL",
+                "minute": 38,
+                "extraTime": null,
+                "playerName": "Viktor Gyökeres",
+                "relatedPlayer": "Declan Rice with a cross following a corner",
+                "teamName": "Arsenal",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.4",
-                "away": "48.6"
+                "home": "51.6",
+                "away": "48.4"
               },
               {
                 "key": "totalShots",
-                "home": "3",
+                "home": "4",
                 "away": "4"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "2",
+                "home": "3",
                 "away": "3"
               },
               {
@@ -67028,7 +67038,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "37'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67454,12 +67464,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "68",
-                "away": "32"
+                "home": "68.5",
+                "away": "31.5"
               },
               {
                 "key": "totalShots",
-                "home": "3",
+                "home": "4",
                 "away": "3"
               },
               {
@@ -67469,7 +67479,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "0",
+                "home": "1",
                 "away": "2"
               },
               {
@@ -67499,7 +67509,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "263",
+                "home": "267",
                 "away": "105"
               },
               {
@@ -67526,7 +67536,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -67954,8 +67964,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.8",
-                "away": "56.2"
+                "home": "45",
+                "away": "55"
               },
               {
                 "key": "totalShots",
@@ -67999,8 +68009,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "130",
-                "away": "179"
+                "home": "142",
+                "away": "181"
               },
               {
                 "key": "passPct",
@@ -68026,7 +68036,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "38'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68462,8 +68472,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.3",
-                "away": "43.7"
+                "home": "53.5",
+                "away": "46.5"
               },
               {
                 "key": "totalShots",
@@ -68483,7 +68493,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "5",
-                "away": "7"
+                "away": "8"
               },
               {
                 "key": "offsides",
@@ -68507,8 +68517,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "191",
-                "away": "133"
+                "home": "193",
+                "away": "152"
               },
               {
                 "key": "passPct",
@@ -68534,7 +68544,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "36'",
+          "clock": "38'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -68969,17 +68979,17 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59.2",
-                "away": "40.8"
+                "home": "59.1",
+                "away": "40.9"
               },
               {
                 "key": "totalShots",
-                "home": "8",
+                "home": "10",
                 "away": "3"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "3",
+                "home": "4",
                 "away": "0"
               },
               {
@@ -69010,12 +69020,12 @@
               {
                 "key": "saves",
                 "home": "0",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "accuratePasses",
-                "home": "151",
-                "away": "90"
+                "home": "154",
+                "away": "91"
               },
               {
                 "key": "passPct",
@@ -69041,7 +69051,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "38'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69560,7 +69570,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -71430,6 +71440,13 @@
       "athleteID": null
     },
     {
+      "player": "Viktor Gyökeres",
+      "team": "Arsenal",
+      "goals": 3,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
       "player": "Alphonso Davies",
       "team": "Bayern de Múnich",
       "goals": 2,
@@ -71446,13 +71463,6 @@
     {
       "player": "Archie Brown",
       "team": "Fenerbahçe",
-      "goals": 2,
-      "penalties": 0,
-      "athleteID": null
-    },
-    {
-      "player": "Assane Diao",
-      "team": "Como",
       "goals": 2,
       "penalties": 0,
       "athleteID": null
