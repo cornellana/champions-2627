@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:57:38Z",
+  "lastUpdated": "2026-12-09T18:58:45Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65638,6 +65638,16 @@
                 "relatedPlayer": "Antony because of an injury",
                 "teamName": "Real Betis",
                 "text": null
+              },
+              {
+                "id": "56243902_19",
+                "type": "YELLOW_CARD",
+                "minute": 55,
+                "extraTime": null,
+                "playerName": "Assane Diao",
+                "relatedPlayer": null,
+                "teamName": "Como",
+                "text": null
               }
             ],
             "teamStats": [
@@ -65648,7 +65658,7 @@
               },
               {
                 "key": "totalShots",
-                "home": "4",
+                "home": "5",
                 "away": "6"
               },
               {
@@ -65664,7 +65674,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "6",
-                "away": "13"
+                "away": "14"
               },
               {
                 "key": "offsides",
@@ -65674,7 +65684,7 @@
               {
                 "key": "yellowCards",
                 "home": "1",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "redCards",
@@ -65688,8 +65698,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "239",
-                "away": "325"
+                "home": "240",
+                "away": "327"
               },
               {
                 "key": "passPct",
@@ -66170,8 +66180,8 @@
                 "type": "GOAL",
                 "minute": 55,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Marlon Gomes",
+                "relatedPlayer": "Yehor Nazaryna with a cross following a corner",
                 "teamName": "Shajtar Donetsk",
                 "text": null
               }
@@ -66179,8 +66189,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "24.7",
-                "away": "75.3"
+                "home": "24.8",
+                "away": "75.2"
               },
               {
                 "key": "totalShots",
@@ -66199,7 +66209,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "6",
+                "home": "7",
                 "away": "7"
               },
               {
@@ -66224,7 +66234,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "119",
+                "home": "120",
                 "away": "453"
               },
               {
