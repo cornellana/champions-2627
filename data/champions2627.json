@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:53:12Z",
+  "lastUpdated": "2026-12-09T18:54:19Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65628,18 +65628,28 @@
                 "relatedPlayer": "Aitor Ruibal",
                 "teamName": "Real Betis",
                 "text": null
+              },
+              {
+                "id": "56243764_18",
+                "type": "SUBSTITUTION",
+                "minute": 49,
+                "extraTime": null,
+                "playerName": "Rodrigo Riquelme",
+                "relatedPlayer": "Antony because of an injury",
+                "teamName": "Real Betis",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40.9",
-                "away": "59.1"
+                "home": "42.4",
+                "away": "57.6"
               },
               {
                 "key": "totalShots",
                 "home": "4",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "shotsOnTarget",
@@ -65654,7 +65664,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "6",
-                "away": "9"
+                "away": "10"
               },
               {
                 "key": "offsides",
@@ -65678,7 +65688,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "203",
+                "home": "217",
                 "away": "316"
               },
               {
@@ -65705,7 +65715,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
