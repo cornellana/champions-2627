@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:54:09Z",
+  "lastUpdated": "2026-12-09T21:55:15Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66476,13 +66476,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-4",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Emirates Stadium",
           "venueCity": "London",
           "details": {
@@ -67086,18 +67086,18 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49.7",
-                "away": "50.3"
+                "home": "50.1",
+                "away": "49.9"
               },
               {
                 "key": "totalShots",
-                "home": "14",
-                "away": "10"
+                "home": "17",
+                "away": "11"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "3",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "wonCorners",
@@ -67131,7 +67131,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "426",
+                "home": "434",
                 "away": "441"
               },
               {
@@ -67158,7 +67158,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67714,12 +67714,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.3",
-                "away": "43.7"
+                "home": "56.7",
+                "away": "43.3"
               },
               {
                 "key": "totalShots",
-                "home": "9",
+                "home": "8",
                 "away": "11"
               },
               {
@@ -67759,13 +67759,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "493",
-                "away": "362"
+                "home": "509",
+                "away": "366"
               },
               {
                 "key": "passPct",
                 "home": "0.9",
-                "away": "0.9"
+                "away": "0.8"
               }
             ],
             "penalties": null
@@ -69756,13 +69756,13 @@
           "tieId": null,
           "leg": null,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-1",
           "aggregate": null,
           "shootout": null,
-          "state": "in",
-          "clock": "90'+4'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
           "details": {
@@ -70303,18 +70303,28 @@
                 "relatedPlayer": "Koke",
                 "teamName": "Atlético de Madrid",
                 "text": null
+              },
+              {
+                "id": "56262550_27",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 4,
+                "playerName": "Sergiño Dest",
+                "relatedPlayer": null,
+                "teamName": "PSV",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53.5",
-                "away": "46.5"
+                "home": "53.4",
+                "away": "46.6"
               },
               {
                 "key": "totalShots",
-                "home": "8",
-                "away": "14"
+                "home": "9",
+                "away": "15"
               },
               {
                 "key": "shotsOnTarget",
@@ -70328,7 +70338,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "15",
+                "home": "16",
                 "away": "12"
               },
               {
@@ -70338,7 +70348,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "2",
+                "home": "3",
                 "away": "2"
               },
               {
@@ -70354,7 +70364,7 @@
               {
                 "key": "accuratePasses",
                 "home": "423",
-                "away": "358"
+                "away": "360"
               },
               {
                 "key": "passPct",
@@ -71926,6 +71936,16 @@
       "position": 15
     },
     {
+      "team": "Fenerbahçe",
+      "played": 6,
+      "won": 2,
+      "drawn": 3,
+      "lost": 1,
+      "goalsFor": 9,
+      "goalsAgainst": 13,
+      "position": 16
+    },
+    {
       "team": "Bayern de Múnich",
       "played": 6,
       "won": 2,
@@ -71933,7 +71953,7 @@
       "lost": 2,
       "goalsFor": 16,
       "goalsAgainst": 12,
-      "position": 16
+      "position": 17
     },
     {
       "team": "Manchester United",
@@ -71942,16 +71962,6 @@
       "drawn": 2,
       "lost": 2,
       "goalsFor": 11,
-      "goalsAgainst": 11,
-      "position": 17
-    },
-    {
-      "team": "Fenerbahçe",
-      "played": 5,
-      "won": 2,
-      "drawn": 2,
-      "lost": 1,
-      "goalsFor": 7,
       "goalsAgainst": 11,
       "position": 18
     },
@@ -71986,6 +71996,16 @@
       "position": 21
     },
     {
+      "team": "LASK",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "goalsFor": 12,
+      "goalsAgainst": 12,
+      "position": 22
+    },
+    {
       "team": "Viking",
       "played": 6,
       "won": 2,
@@ -71993,7 +72013,7 @@
       "lost": 3,
       "goalsFor": 12,
       "goalsAgainst": 14,
-      "position": 22
+      "position": 23
     },
     {
       "team": "Nápoles",
@@ -72003,7 +72023,7 @@
       "lost": 3,
       "goalsFor": 10,
       "goalsAgainst": 14,
-      "position": 23
+      "position": 24
     },
     {
       "team": "RB Leipzig",
@@ -72013,17 +72033,17 @@
       "lost": 3,
       "goalsFor": 9,
       "goalsAgainst": 13,
-      "position": 24
+      "position": 25
     },
     {
       "team": "Bodø/Glimt",
-      "played": 5,
+      "played": 6,
       "won": 2,
       "drawn": 1,
-      "lost": 2,
+      "lost": 3,
       "goalsFor": 5,
-      "goalsAgainst": 9,
-      "position": 25
+      "goalsAgainst": 13,
+      "position": 26
     },
     {
       "team": "Roma",
@@ -72032,16 +72052,6 @@
       "drawn": 3,
       "lost": 2,
       "goalsFor": 12,
-      "goalsAgainst": 10,
-      "position": 26
-    },
-    {
-      "team": "LASK",
-      "played": 5,
-      "won": 2,
-      "drawn": 0,
-      "lost": 3,
-      "goalsFor": 10,
       "goalsAgainst": 10,
       "position": 27
     },
@@ -72056,6 +72066,16 @@
       "position": 28
     },
     {
+      "team": "Lens",
+      "played": 6,
+      "won": 2,
+      "drawn": 0,
+      "lost": 4,
+      "goalsFor": 9,
+      "goalsAgainst": 19,
+      "position": 29
+    },
+    {
       "team": "Slavia de Praga",
       "played": 6,
       "won": 1,
@@ -72063,7 +72083,7 @@
       "lost": 4,
       "goalsFor": 10,
       "goalsAgainst": 13,
-      "position": 29
+      "position": 30
     },
     {
       "team": "Lille",
@@ -72073,7 +72093,7 @@
       "lost": 3,
       "goalsFor": 6,
       "goalsAgainst": 11,
-      "position": 30
+      "position": 31
     },
     {
       "team": "PSV",
@@ -72083,7 +72103,7 @@
       "lost": 3,
       "goalsFor": 4,
       "goalsAgainst": 9,
-      "position": 31
+      "position": 32
     },
     {
       "team": "AEK Atenas",
@@ -72093,7 +72113,7 @@
       "lost": 4,
       "goalsFor": 8,
       "goalsAgainst": 15,
-      "position": 32
+      "position": 33
     },
     {
       "team": "Feyenoord",
@@ -72103,7 +72123,7 @@
       "lost": 5,
       "goalsFor": 6,
       "goalsAgainst": 15,
-      "position": 33
+      "position": 34
     },
     {
       "team": "Sabah",
@@ -72113,16 +72133,6 @@
       "lost": 5,
       "goalsFor": 7,
       "goalsAgainst": 18,
-      "position": 34
-    },
-    {
-      "team": "Lens",
-      "played": 5,
-      "won": 1,
-      "drawn": 0,
-      "lost": 4,
-      "goalsFor": 5,
-      "goalsAgainst": 19,
       "position": 35
     },
     {
