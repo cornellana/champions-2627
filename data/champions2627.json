@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:30:54Z",
+  "lastUpdated": "2026-12-09T19:32:00Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65743,12 +65743,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.1",
-                "away": "58.9"
+                "home": "41.4",
+                "away": "58.6"
               },
               {
                 "key": "totalShots",
-                "home": "8",
+                "home": "9",
                 "away": "12"
               },
               {
@@ -65788,7 +65788,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "307",
+                "home": "311",
                 "away": "491"
               },
               {
@@ -65815,7 +65815,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66370,6 +66370,16 @@
                 "type": "SUBSTITUTION",
                 "minute": 89,
                 "extraTime": null,
+                "playerName": "Dmytro Kryskiv",
+                "relatedPlayer": "Marlon Gomes",
+                "teamName": "Shajtar Donetsk",
+                "text": null
+              },
+              {
+                "id": "56245388_16",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
                 "playerName": null,
                 "relatedPlayer": null,
                 "teamName": "Shajtar Donetsk",
@@ -66379,8 +66389,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "29.7",
-                "away": "70.3"
+                "home": "29.8",
+                "away": "70.2"
               },
               {
                 "key": "totalShots",
@@ -66424,8 +66434,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "234",
-                "away": "656"
+                "home": "236",
+                "away": "659"
               },
               {
                 "key": "passPct",
