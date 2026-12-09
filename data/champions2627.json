@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:03:10Z",
+  "lastUpdated": "2026-12-09T19:04:16Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65663,8 +65663,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.3",
-                "away": "55.7"
+                "home": "44.4",
+                "away": "55.6"
               },
               {
                 "key": "totalShots",
@@ -65688,7 +65688,7 @@
               },
               {
                 "key": "offsides",
-                "home": "2",
+                "home": "3",
                 "away": "3"
               },
               {
@@ -65708,7 +65708,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "248",
+                "home": "249",
                 "away": "339"
               },
               {
@@ -65735,7 +65735,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66204,13 +66204,43 @@
                 "relatedPlayer": "Marlon Gomes",
                 "teamName": "Shajtar Donetsk",
                 "text": null
+              },
+              {
+                "id": "56244042_7",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Roman Cerepkai",
+                "relatedPlayer": "Adam Griger",
+                "teamName": "Slovan Bratislava",
+                "text": null
+              },
+              {
+                "id": "56244043_8",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Tigran Barseghyan",
+                "relatedPlayer": "Suleiman Camara",
+                "teamName": "Slovan Bratislava",
+                "text": null
+              },
+              {
+                "id": "56244044_9",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "César Blackman",
+                "relatedPlayer": "Rahim Ibrahim",
+                "teamName": "Slovan Bratislava",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "23.8",
-                "away": "76.2"
+                "home": "24.8",
+                "away": "75.2"
               },
               {
                 "key": "totalShots",
@@ -66254,7 +66284,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "122",
+                "home": "130",
                 "away": "490"
               },
               {
