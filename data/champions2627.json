@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:19:30Z",
+  "lastUpdated": "2026-12-09T21:20:37Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67006,8 +67006,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49.8",
-                "away": "50.2"
+                "home": "49.3",
+                "away": "50.7"
               },
               {
                 "key": "totalShots",
@@ -67026,7 +67026,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "8",
+                "home": "9",
                 "away": "3"
               },
               {
@@ -67051,8 +67051,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "280",
-                "away": "286"
+                "home": "285",
+                "away": "297"
               },
               {
                 "key": "passPct",
@@ -67078,7 +67078,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67534,8 +67534,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "58.9",
-                "away": "41.1"
+                "home": "58.5",
+                "away": "41.5"
               },
               {
                 "key": "totalShots",
@@ -67554,7 +67554,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "8",
+                "home": "9",
                 "away": "6"
               },
               {
@@ -67579,8 +67579,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "334",
-                "away": "213"
+                "home": "338",
+                "away": "220"
               },
               {
                 "key": "passPct",
@@ -67606,7 +67606,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68074,8 +68074,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "47.8",
-                "away": "52.2"
+                "home": "47.1",
+                "away": "52.9"
               },
               {
                 "key": "totalShots",
@@ -68094,7 +68094,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "11",
+                "home": "12",
                 "away": "5"
               },
               {
@@ -68119,8 +68119,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "248",
-                "away": "268"
+                "home": "249",
+                "away": "279"
               },
               {
                 "key": "passPct",
@@ -68142,11 +68142,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "3-0",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68587,22 +68587,32 @@
                 "relatedPlayer": null,
                 "teamName": "Bodø/Glimt",
                 "text": null
+              },
+              {
+                "id": "56257714_6",
+                "type": "GOAL",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Andrija Bulatovic",
+                "relatedPlayer": "Florian Thauvin with a through ball",
+                "teamName": "Lens",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "50.2",
-                "away": "49.8"
+                "home": "51.4",
+                "away": "48.6"
               },
               {
                 "key": "totalShots",
-                "home": "11",
+                "home": "12",
                 "away": "3"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "5",
+                "home": "6",
                 "away": "1"
               },
               {
@@ -68618,7 +68628,7 @@
               {
                 "key": "offsides",
                 "home": "2",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "yellowCards",
@@ -68637,8 +68647,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "258",
-                "away": "249"
+                "home": "276",
+                "away": "252"
               },
               {
                 "key": "passPct",
@@ -68660,12 +68670,12 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "60'",
-          "statusText": "Second Half",
+          "clock": "62'",
+          "statusText": "In Progress",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
           "details": {
@@ -69104,22 +69114,32 @@
                 "relatedPlayer": null,
                 "teamName": "Oporto",
                 "text": null
+              },
+              {
+                "id": "56257647_5",
+                "type": "GOAL",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Florian Wirtz",
+                "relatedPlayer": "Bradley Barcola following a fast break",
+                "teamName": "Liverpool",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "57.7",
-                "away": "42.3"
+                "home": "57.6",
+                "away": "42.4"
               },
               {
                 "key": "totalShots",
-                "home": "15",
+                "home": "16",
                 "away": "7"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "6",
+                "home": "7",
                 "away": "0"
               },
               {
@@ -69154,12 +69174,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "230",
-                "away": "155"
+                "home": "232",
+                "away": "157"
               },
               {
                 "key": "passPct",
-                "home": "0.8",
+                "home": "0.9",
                 "away": "0.8"
               }
             ],
@@ -69181,7 +69201,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69628,8 +69648,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "50.9",
-                "away": "49.1"
+                "home": "50.6",
+                "away": "49.4"
               },
               {
                 "key": "totalShots",
@@ -69673,8 +69693,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "261",
-                "away": "256"
+                "home": "262",
+                "away": "261"
               },
               {
                 "key": "passPct",
@@ -69700,7 +69720,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70167,8 +70187,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "52.8",
-                "away": "47.2"
+                "home": "53.9",
+                "away": "46.1"
               },
               {
                 "key": "totalShots",
@@ -70182,7 +70202,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "4",
+                "home": "5",
                 "away": "2"
               },
               {
@@ -70212,8 +70232,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "315",
-                "away": "281"
+                "home": "333",
+                "away": "282"
               },
               {
                 "key": "passPct",
@@ -71536,6 +71556,13 @@
       "athleteID": null
     },
     {
+      "player": "Florian Wirtz",
+      "team": "Liverpool",
+      "goals": 3,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
       "player": "Georges Mikautadze",
       "team": "Villarreal",
       "goals": 3,
@@ -71636,13 +71663,6 @@
     {
       "player": "Alphonso Davies",
       "team": "Bayern de Múnich",
-      "goals": 2,
-      "penalties": 0,
-      "athleteID": null
-    },
-    {
-      "player": "Andreas Helmersen",
-      "team": "Bodø/Glimt",
       "goals": 2,
       "penalties": 0,
       "athleteID": null
