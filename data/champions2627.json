@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:45:57Z",
+  "lastUpdated": "2026-12-09T20:47:04Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66976,12 +66976,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "54.8",
-                "away": "45.2"
+                "home": "54.7",
+                "away": "45.3"
               },
               {
                 "key": "totalShots",
-                "home": "6",
+                "home": "7",
                 "away": "4"
               },
               {
@@ -67021,8 +67021,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "211",
-                "away": "172"
+                "home": "215",
+                "away": "175"
               },
               {
                 "key": "passPct",
@@ -67044,11 +67044,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67479,6 +67479,16 @@
                 "relatedPlayer": null,
                 "teamName": "Inter de Milán",
                 "text": null
+              },
+              {
+                "id": "56253987_11",
+                "type": "GOAL",
+                "minute": 44,
+                "extraTime": null,
+                "playerName": "Federico Dimarco",
+                "relatedPlayer": "Lautaro Martínez",
+                "teamName": "Inter de Milán",
+                "text": null
               }
             ],
             "teamStats": [
@@ -67490,12 +67500,12 @@
               {
                 "key": "totalShots",
                 "home": "4",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
@@ -67557,7 +67567,7 @@
           "shootout": null,
           "state": "in",
           "clock": "45'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
           "details": {
@@ -67979,13 +67989,23 @@
                 "relatedPlayer": null,
                 "teamName": "LASK",
                 "text": null
+              },
+              {
+                "id": "56254049_4",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Yvan Dibango",
+                "relatedPlayer": null,
+                "teamName": "LASK",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.4",
-                "away": "55.6"
+                "home": "44.1",
+                "away": "55.9"
               },
               {
                 "key": "totalShots",
@@ -68004,7 +68024,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "9",
+                "home": "10",
                 "away": "3"
               },
               {
@@ -68014,7 +68034,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "2",
+                "home": "3",
                 "away": "0"
               },
               {
@@ -68029,8 +68049,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "160",
-                "away": "208"
+                "home": "159",
+                "away": "210"
               },
               {
                 "key": "passPct",
@@ -68056,7 +68076,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68502,8 +68522,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53",
-                "away": "47"
+                "home": "55.2",
+                "away": "44.8"
               },
               {
                 "key": "totalShots",
@@ -68517,7 +68537,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "1",
+                "home": "2",
                 "away": "2"
               },
               {
@@ -68547,8 +68567,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "202",
-                "away": "164"
+                "home": "239",
+                "away": "180"
               },
               {
                 "key": "passPct",
@@ -68574,7 +68594,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69019,8 +69039,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60.3",
-                "away": "39.7"
+                "home": "60.6",
+                "away": "39.4"
               },
               {
                 "key": "totalShots",
@@ -69039,8 +69059,8 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "5",
-                "away": "6"
+                "home": "6",
+                "away": "7"
               },
               {
                 "key": "offsides",
@@ -69064,8 +69084,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "179",
-                "away": "102"
+                "home": "186",
+                "away": "105"
               },
               {
                 "key": "passPct",
@@ -69091,7 +69111,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69538,8 +69558,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49",
-                "away": "51"
+                "home": "50.1",
+                "away": "49.9"
               },
               {
                 "key": "totalShots",
@@ -69559,7 +69579,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "8",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "offsides",
@@ -69583,8 +69603,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "156",
-                "away": "166"
+                "home": "166",
+                "away": "169"
               },
               {
                 "key": "passPct",
@@ -69611,7 +69631,7 @@
           "shootout": null,
           "state": "in",
           "clock": "45'+1'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
           "details": {
@@ -70036,7 +70056,7 @@
               {
                 "id": "56253889_7",
                 "type": "YELLOW_CARD",
-                "minute": 45,
+                "minute": 44,
                 "extraTime": null,
                 "playerName": "Nikolas Nartey",
                 "relatedPlayer": null,
@@ -70047,8 +70067,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "52.1",
-                "away": "47.9"
+                "home": "51.6",
+                "away": "48.4"
               },
               {
                 "key": "totalShots",
@@ -70067,7 +70087,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "8",
+                "home": "9",
                 "away": "3"
               },
               {
@@ -70092,8 +70112,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "247",
-                "away": "227"
+                "home": "254",
+                "away": "238"
               },
               {
                 "key": "passPct",
@@ -71650,6 +71670,12 @@
       "athleteID": null
     },
     {
+      "player": "Lautaro Martínez",
+      "team": "Inter de Milán",
+      "goals": 2,
+      "athleteID": null
+    },
+    {
       "player": "Leonardo Spinazzola with a cross",
       "team": "Nápoles",
       "goals": 2,
@@ -71759,12 +71785,6 @@
     },
     {
       "player": "Aleksey Batrakov",
-      "team": "Galatasaray",
-      "goals": 1,
-      "athleteID": null
-    },
-    {
-      "player": "Aleksey Batrakov with a cross following a corner",
       "team": "Galatasaray",
       "goals": 1,
       "athleteID": null
