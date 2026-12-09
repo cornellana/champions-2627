@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:03:42Z",
+  "lastUpdated": "2026-12-09T21:04:50Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66981,6 +66981,16 @@
                 "relatedPlayer": "Dean Huijsen following a corner",
                 "teamName": "Real Madrid",
                 "text": null
+              },
+              {
+                "id": "56255244_10",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Arsenal",
+                "text": null
               }
             ],
             "teamStats": [
@@ -67586,7 +67596,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "46'",
+          "clock": "47'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68029,13 +68039,23 @@
                 "relatedPlayer": "Yvan Dibango",
                 "teamName": "LASK",
                 "text": null
+              },
+              {
+                "id": "56255160_7",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Sasa Kalajdzic",
+                "relatedPlayer": "Moses Usor",
+                "teamName": "LASK",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.1",
-                "away": "55.9"
+                "home": "43.7",
+                "away": "56.3"
               },
               {
                 "key": "totalShots",
@@ -68079,8 +68099,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "159",
-                "away": "210"
+                "home": "162",
+                "away": "216"
               },
               {
                 "key": "passPct",
@@ -68106,8 +68126,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
           "details": {
@@ -68552,8 +68572,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "55.4",
-                "away": "44.6"
+                "home": "55.6",
+                "away": "44.4"
               },
               {
                 "key": "totalShots",
@@ -68597,7 +68617,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "239",
+                "home": "241",
                 "away": "180"
               },
               {
@@ -68624,8 +68644,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "45'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
           "details": {
@@ -69660,7 +69680,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70108,8 +70128,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 45,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Jamie Leweling",
+                "relatedPlayer": "Josha Vagnoman",
                 "teamName": "Stuttgart",
                 "text": null
               }
@@ -70117,12 +70137,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.6",
-                "away": "48.4"
+                "home": "51.9",
+                "away": "48.1"
               },
               {
                 "key": "totalShots",
-                "home": "4",
+                "home": "6",
                 "away": "5"
               },
               {
@@ -70132,7 +70152,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "3",
+                "home": "4",
                 "away": "1"
               },
               {
@@ -70162,8 +70182,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "255",
-                "away": "238"
+                "home": "261",
+                "away": "241"
               },
               {
                 "key": "passPct",
