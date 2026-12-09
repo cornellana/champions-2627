@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:12:05Z",
+  "lastUpdated": "2026-12-09T19:13:13Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65678,13 +65678,33 @@
                 "relatedPlayer": "Dani Ceballos",
                 "teamName": "Real Betis",
                 "text": null
+              },
+              {
+                "id": "56244501_23",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Como",
+                "text": null
+              },
+              {
+                "id": "56244502_24",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Como",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "43.1",
-                "away": "56.9"
+                "home": "43.2",
+                "away": "56.8"
               },
               {
                 "key": "totalShots",
@@ -65728,8 +65748,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "263",
-                "away": "381"
+                "home": "266",
+                "away": "383"
               },
               {
                 "key": "passPct",
@@ -65755,7 +65775,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "70'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
