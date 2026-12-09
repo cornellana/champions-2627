@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:49:41Z",
+  "lastUpdated": "2026-12-09T21:50:48Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67066,8 +67066,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "49.2",
-                "away": "50.8"
+                "home": "48.8",
+                "away": "51.2"
               },
               {
                 "key": "totalShots",
@@ -67092,7 +67092,7 @@
               {
                 "key": "offsides",
                 "home": "1",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "yellowCards",
@@ -67112,7 +67112,7 @@
               {
                 "key": "accuratePasses",
                 "home": "409",
-                "away": "431"
+                "away": "439"
               },
               {
                 "key": "passPct",
@@ -67138,7 +67138,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "87'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67674,12 +67674,12 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "56.6",
-                "away": "43.4"
+                "home": "56.8",
+                "away": "43.2"
               },
               {
                 "key": "totalShots",
-                "home": "9",
+                "home": "8",
                 "away": "11"
               },
               {
@@ -67719,8 +67719,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "460",
-                "away": "333"
+                "home": "473",
+                "away": "340"
               },
               {
                 "key": "passPct",
@@ -67746,7 +67746,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68314,8 +68314,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "45.3",
-                "away": "54.7"
+                "home": "45.2",
+                "away": "54.8"
               },
               {
                 "key": "totalShots",
@@ -68360,7 +68360,7 @@
               {
                 "key": "accuratePasses",
                 "home": "324",
-                "away": "385"
+                "away": "387"
               },
               {
                 "key": "passPct",
@@ -68386,8 +68386,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'",
-          "statusText": "Second Half",
+          "clock": "90'+2'",
+          "statusText": "In Progress",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
           "details": {
@@ -68952,23 +68952,23 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "50.4",
-                "away": "49.6"
+                "home": "50.1",
+                "away": "49.9"
               },
               {
                 "key": "totalShots",
                 "home": "14",
-                "away": "8"
+                "away": "10"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "7",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "wonCorners",
                 "home": "3",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "foulsCommitted",
@@ -68992,13 +68992,13 @@
               },
               {
                 "key": "saves",
-                "home": "1",
+                "home": "2",
                 "away": "3"
               },
               {
                 "key": "accuratePasses",
-                "home": "392",
-                "away": "380"
+                "home": "393",
+                "away": "388"
               },
               {
                 "key": "passPct",
@@ -69024,7 +69024,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69624,6 +69624,26 @@
                 "relatedPlayer": null,
                 "teamName": "Oporto",
                 "text": null
+              },
+              {
+                "id": "56262068_21",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Borja Sainz",
+                "relatedPlayer": null,
+                "teamName": "Oporto",
+                "text": null
+              },
+              {
+                "id": "56262173_22",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": "Alisson Becker",
+                "relatedPlayer": null,
+                "teamName": "Liverpool",
+                "text": null
               }
             ],
             "teamStats": [
@@ -69659,7 +69679,7 @@
               },
               {
                 "key": "yellowCards",
-                "home": "2",
+                "home": "3",
                 "away": "4"
               },
               {
@@ -69674,7 +69694,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "353",
+                "home": "354",
                 "away": "225"
               },
               {
@@ -70248,8 +70268,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "52.7",
-                "away": "47.3"
+                "home": "52.9",
+                "away": "47.1"
               },
               {
                 "key": "totalShots",
@@ -70293,8 +70313,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "398",
-                "away": "352"
+                "home": "404",
+                "away": "353"
               },
               {
                 "key": "passPct",
@@ -70320,7 +70340,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70877,8 +70897,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "55.7",
-                "away": "44.3"
+                "home": "55.9",
+                "away": "44.1"
               },
               {
                 "key": "totalShots",
@@ -70922,8 +70942,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "428",
-                "away": "336"
+                "home": "441",
+                "away": "342"
               },
               {
                 "key": "passPct",
