@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:22:03Z",
+  "lastUpdated": "2026-12-09T19:23:10Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,8 +65187,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "80'",
-          "statusText": "In Progress",
+          "clock": "81'",
+          "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -65714,8 +65714,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 79,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Valentín Gómez",
+                "relatedPlayer": "Natan",
                 "teamName": "Real Betis",
                 "text": null
               },
@@ -65805,7 +65805,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "79'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66323,6 +66323,16 @@
                 "playerName": "Cristian Martínez",
                 "relatedPlayer": "Artur Gajdos",
                 "teamName": "Slovan Bratislava",
+                "text": null
+              },
+              {
+                "id": "56244984_12",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Isaque",
+                "relatedPlayer": "Alisson Santana",
+                "teamName": "Shajtar Donetsk",
                 "text": null
               }
             ],
