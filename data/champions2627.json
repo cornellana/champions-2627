@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:29:48Z",
+  "lastUpdated": "2026-12-09T19:30:54Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65734,8 +65734,8 @@
                 "type": "SUBSTITUTION",
                 "minute": 86,
                 "extraTime": null,
-                "playerName": null,
-                "relatedPlayer": null,
+                "playerName": "Samuele Ricci",
+                "relatedPlayer": "Máximo Perrone",
                 "teamName": "Como",
                 "text": null
               }
@@ -65743,8 +65743,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40.8",
-                "away": "59.2"
+                "home": "41.1",
+                "away": "58.9"
               },
               {
                 "key": "totalShots",
@@ -65764,12 +65764,12 @@
               {
                 "key": "foulsCommitted",
                 "home": "12",
-                "away": "17"
+                "away": "18"
               },
               {
                 "key": "offsides",
                 "home": "3",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "yellowCards",
@@ -65788,8 +65788,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "295",
-                "away": "477"
+                "home": "307",
+                "away": "491"
               },
               {
                 "key": "passPct",
@@ -65815,7 +65815,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66364,13 +66364,23 @@
                 "relatedPlayer": "Nino Marcelli",
                 "teamName": "Slovan Bratislava",
                 "text": null
+              },
+              {
+                "id": "56245355_15",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Shajtar Donetsk",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "31.2",
-                "away": "68.8"
+                "home": "29.7",
+                "away": "70.3"
               },
               {
                 "key": "totalShots",
@@ -66414,8 +66424,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "233",
-                "away": "605"
+                "home": "234",
+                "away": "656"
               },
               {
                 "key": "passPct",
