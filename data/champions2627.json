@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:29:26Z",
+  "lastUpdated": "2026-12-09T18:30:33Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65623,8 +65623,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "41.8",
-                "away": "58.2"
+                "home": "43",
+                "away": "57"
               },
               {
                 "key": "totalShots",
@@ -65638,7 +65638,7 @@
               },
               {
                 "key": "wonCorners",
-                "home": "0",
+                "home": "1",
                 "away": "1"
               },
               {
@@ -65668,7 +65668,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "189",
+                "home": "197",
                 "away": "279"
               },
               {
@@ -65695,7 +65695,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66134,18 +66134,28 @@
                 "relatedPlayer": null,
                 "teamName": "Shajtar Donetsk",
                 "text": null
+              },
+              {
+                "id": "56243491_2",
+                "type": "YELLOW_CARD",
+                "minute": 44,
+                "extraTime": null,
+                "playerName": "Alisson Santana",
+                "relatedPlayer": null,
+                "teamName": "Shajtar Donetsk",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "28.1",
-                "away": "71.9"
+                "home": "28",
+                "away": "72"
               },
               {
                 "key": "totalShots",
                 "home": "2",
-                "away": "9"
+                "away": "10"
               },
               {
                 "key": "shotsOnTarget",
@@ -66155,12 +66165,12 @@
               {
                 "key": "wonCorners",
                 "home": "1",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "foulsCommitted",
                 "home": "6",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "offsides",
@@ -66170,7 +66180,7 @@
               {
                 "key": "yellowCards",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -66184,8 +66194,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "112",
-                "away": "352"
+                "home": "113",
+                "away": "355"
               },
               {
                 "key": "passPct",
