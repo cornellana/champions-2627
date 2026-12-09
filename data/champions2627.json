@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T18:01:31Z",
+  "lastUpdated": "2026-12-09T18:02:39Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "16'",
+          "clock": "18'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65602,8 +65602,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "38",
-                "away": "62"
+                "home": "36.5",
+                "away": "63.5"
               },
               {
                 "key": "totalShots",
@@ -65622,7 +65622,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "2",
+                "home": "3",
                 "away": "3"
               },
               {
@@ -65647,12 +65647,12 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "66",
-                "away": "117"
+                "home": "69",
+                "away": "133"
               },
               {
                 "key": "passPct",
-                "home": "0.9",
+                "home": "0.8",
                 "away": "0.9"
               }
             ],
@@ -65674,7 +65674,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "16'",
+          "clock": "17'",
           "statusText": "First Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66118,8 +66118,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "24.4",
-                "away": "75.6"
+                "home": "28.3",
+                "away": "71.7"
               },
               {
                 "key": "totalShots",
@@ -66163,8 +66163,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "32",
-                "away": "131"
+                "home": "42",
+                "away": "135"
               },
               {
                 "key": "passPct",
