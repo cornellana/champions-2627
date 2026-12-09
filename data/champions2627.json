@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:40:18Z",
+  "lastUpdated": "2026-12-09T20:41:25Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66966,8 +66966,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "51.6",
-                "away": "48.4"
+                "home": "51",
+                "away": "49"
               },
               {
                 "key": "totalShots",
@@ -67011,8 +67011,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "174",
-                "away": "165"
+                "home": "177",
+                "away": "172"
               },
               {
                 "key": "passPct",
@@ -67038,7 +67038,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67536,7 +67536,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "40'",
+          "clock": "41'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -67964,8 +67964,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "45",
-                "away": "55"
+                "home": "46",
+                "away": "54"
               },
               {
                 "key": "totalShots",
@@ -67984,7 +67984,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "7",
+                "home": "8",
                 "away": "3"
               },
               {
@@ -68009,8 +68009,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "142",
-                "away": "181"
+                "home": "152",
+                "away": "185"
               },
               {
                 "key": "passPct",
@@ -68036,7 +68036,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68467,22 +68467,32 @@
                 "relatedPlayer": "Florian Thauvin with a cross",
                 "teamName": "Lens",
                 "text": null
+              },
+              {
+                "id": "56253304_3",
+                "type": "YELLOW_CARD",
+                "minute": 39,
+                "extraTime": null,
+                "playerName": "Odin Bjørtuft",
+                "relatedPlayer": null,
+                "teamName": "Bodø/Glimt",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53.5",
-                "away": "46.5"
+                "home": "54.5",
+                "away": "45.5"
               },
               {
                 "key": "totalShots",
-                "home": "5",
+                "home": "6",
                 "away": "2"
               },
               {
                 "key": "shotsOnTarget",
-                "home": "3",
+                "home": "4",
                 "away": "1"
               },
               {
@@ -68503,7 +68513,7 @@
               {
                 "key": "yellowCards",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "redCards",
@@ -68517,8 +68527,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "193",
-                "away": "152"
+                "home": "202",
+                "away": "153"
               },
               {
                 "key": "passPct",
@@ -68544,7 +68554,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "38'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -68979,8 +68989,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "59.1",
-                "away": "40.9"
+                "home": "58.7",
+                "away": "41.3"
               },
               {
                 "key": "totalShots",
@@ -68989,7 +68999,7 @@
               },
               {
                 "key": "shotsOnTarget",
-                "home": "4",
+                "home": "5",
                 "away": "0"
               },
               {
@@ -69000,7 +69010,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "5",
-                "away": "5"
+                "away": "6"
               },
               {
                 "key": "offsides",
@@ -69024,8 +69034,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "154",
-                "away": "91"
+                "home": "164",
+                "away": "100"
               },
               {
                 "key": "passPct",
@@ -69051,7 +69061,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "40'",
+          "clock": "41'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69489,7 +69499,7 @@
                 "type": "YELLOW_CARD",
                 "minute": 38,
                 "extraTime": null,
-                "playerName": "Ruben Van Bommel",
+                "playerName": "Ruben van Bommel",
                 "relatedPlayer": null,
                 "teamName": "PSV",
                 "text": null
@@ -69498,8 +69508,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.9",
-                "away": "55.1"
+                "home": "47.6",
+                "away": "52.4"
               },
               {
                 "key": "totalShots",
@@ -69519,7 +69529,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "7",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "offsides",
@@ -69538,13 +69548,13 @@
               },
               {
                 "key": "saves",
-                "home": "1",
+                "home": "2",
                 "away": "0"
               },
               {
                 "key": "accuratePasses",
-                "home": "115",
-                "away": "153"
+                "home": "133",
+                "away": "152"
               },
               {
                 "key": "passPct",
@@ -69570,7 +69580,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "40'",
+          "clock": "41'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -69987,8 +69997,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "53.6",
-                "away": "46.4"
+                "home": "50.9",
+                "away": "49.1"
               },
               {
                 "key": "totalShots",
@@ -70007,7 +70017,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "5",
+                "home": "6",
                 "away": "2"
               },
               {
@@ -70032,8 +70042,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "223",
-                "away": "192"
+                "home": "228",
+                "away": "223"
               },
               {
                 "key": "passPct",
