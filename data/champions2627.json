@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:45:15Z",
+  "lastUpdated": "2026-12-09T21:46:21Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "84'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -67101,8 +67101,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "391",
-                "away": "422"
+                "home": "395",
+                "away": "426"
               },
               {
                 "key": "passPct",
@@ -67128,7 +67128,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67664,8 +67664,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "55.7",
-                "away": "44.3"
+                "home": "56.4",
+                "away": "43.6"
               },
               {
                 "key": "totalShots",
@@ -67709,7 +67709,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "439",
+                "home": "453",
                 "away": "330"
               },
               {
@@ -67736,7 +67736,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -68279,13 +68279,23 @@
                 "relatedPlayer": null,
                 "teamName": "LASK",
                 "text": null
+              },
+              {
+                "id": "56261567_18",
+                "type": "SUBSTITUTION",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Fenerbahçe",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "44.6",
-                "away": "55.4"
+                "home": "44.7",
+                "away": "55.3"
               },
               {
                 "key": "totalShots",
@@ -68329,8 +68339,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "305",
-                "away": "375"
+                "home": "310",
+                "away": "379"
               },
               {
                 "key": "passPct",
@@ -68356,7 +68366,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68984,8 +68994,8 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "86'",
-          "statusText": "In Progress",
+          "clock": "87'",
+          "statusText": "Second Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
           "details": {
@@ -69544,6 +69554,36 @@
                 "relatedPlayer": null,
                 "teamName": "Oporto",
                 "text": null
+              },
+              {
+                "id": "56261482_17",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Liverpool",
+                "text": null
+              },
+              {
+                "id": "56261483_18",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Liverpool",
+                "text": null
+              },
+              {
+                "id": "56261484_19",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Oporto",
+                "text": null
               }
             ],
             "teamStats": [
@@ -69621,7 +69661,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -70752,6 +70792,16 @@
                 "relatedPlayer": "Ayase Ueda",
                 "teamName": "Lille",
                 "text": null
+              },
+              {
+                "id": "56261602_25",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": null,
+                "relatedPlayer": null,
+                "teamName": "Lille",
+                "text": null
               }
             ],
             "teamStats": [
@@ -70763,7 +70813,7 @@
               {
                 "key": "totalShots",
                 "home": "11",
-                "away": "12"
+                "away": "13"
               },
               {
                 "key": "shotsOnTarget",
@@ -70802,8 +70852,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "401",
-                "away": "318"
+                "home": "418",
+                "away": "331"
               },
               {
                 "key": "passPct",
