@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:40:54Z",
+  "lastUpdated": "2026-12-09T19:45:11Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -67426,13 +67426,23 @@
     },
     {
       "team": "Como",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 1,
       "goalsFor": 20,
       "goalsAgainst": 6,
       "position": 4
+    },
+    {
+      "team": "Real Betis",
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "goalsFor": 10,
+      "goalsAgainst": 6,
+      "position": 5
     },
     {
       "team": "Liverpool",
@@ -67442,16 +67452,6 @@
       "lost": 1,
       "goalsFor": 17,
       "goalsAgainst": 10,
-      "position": 5
-    },
-    {
-      "team": "Real Betis",
-      "played": 5,
-      "won": 4,
-      "drawn": 0,
-      "lost": 1,
-      "goalsFor": 10,
-      "goalsAgainst": 6,
       "position": 6
     },
     {
