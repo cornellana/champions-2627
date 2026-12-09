@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:44:50Z",
+  "lastUpdated": "2026-12-09T20:45:57Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66481,7 +66481,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "43'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66996,7 +66996,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "6",
+                "home": "7",
                 "away": "3"
               },
               {
@@ -67048,7 +67048,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "42'",
+          "clock": "44'",
           "statusText": "First Half",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67469,13 +67469,23 @@
                 "relatedPlayer": "Piotr Zielinski because of an injury",
                 "teamName": "Inter de Milán",
                 "text": null
+              },
+              {
+                "id": "56253856_10",
+                "type": "YELLOW_CARD",
+                "minute": 42,
+                "extraTime": null,
+                "playerName": "Manuel Akanji",
+                "relatedPlayer": null,
+                "teamName": "Inter de Milán",
+                "text": null
               }
             ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "68.7",
-                "away": "31.3"
+                "home": "66",
+                "away": "34"
               },
               {
                 "key": "totalShots",
@@ -67520,7 +67530,7 @@
               {
                 "key": "accuratePasses",
                 "home": "293",
-                "away": "114"
+                "away": "133"
               },
               {
                 "key": "passPct",
@@ -67546,7 +67556,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
@@ -67974,8 +67984,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "45.8",
-                "away": "54.2"
+                "home": "44.4",
+                "away": "55.6"
               },
               {
                 "key": "totalShots",
@@ -68019,8 +68029,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "158",
-                "away": "193"
+                "home": "160",
+                "away": "208"
               },
               {
                 "key": "passPct",
@@ -68046,7 +68056,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "43'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68564,7 +68574,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "42'",
+          "clock": "44'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -69009,13 +69019,13 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "60.4",
-                "away": "39.6"
+                "home": "60.3",
+                "away": "39.7"
               },
               {
                 "key": "totalShots",
                 "home": "11",
-                "away": "3"
+                "away": "4"
               },
               {
                 "key": "shotsOnTarget",
@@ -69054,8 +69064,8 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "177",
-                "away": "101"
+                "home": "179",
+                "away": "102"
               },
               {
                 "key": "passPct",
@@ -69081,7 +69091,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69600,7 +69610,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "44'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -70019,6 +70029,16 @@
                 "minute": 41,
                 "extraTime": null,
                 "playerName": "Josha Vagnoman",
+                "relatedPlayer": null,
+                "teamName": "Stuttgart",
+                "text": null
+              },
+              {
+                "id": "56253889_7",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Nikolas Nartey",
                 "relatedPlayer": null,
                 "teamName": "Stuttgart",
                 "text": null
