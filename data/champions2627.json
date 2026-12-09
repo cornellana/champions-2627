@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T17:49:23Z",
+  "lastUpdated": "2026-12-09T17:50:28Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -65187,7 +65187,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "4'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -65670,11 +65670,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "4'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Národny Futbalovy Stadión",
           "venueCity": "Bratislava",
@@ -66103,22 +66103,33 @@
                 }
               ]
             },
-            "events": null,
+            "events": [
+              {
+                "id": "56242139_1",
+                "type": "GOAL",
+                "minute": 4,
+                "extraTime": null,
+                "playerName": "Alisson Santana",
+                "relatedPlayer": null,
+                "teamName": "Shajtar Donetsk",
+                "text": null
+              }
+            ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "14.3",
-                "away": "85.7"
+                "home": "16.3",
+                "away": "83.7"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "1"
+                "away": "3"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "0"
+                "away": "2"
               },
               {
                 "key": "wonCorners",
@@ -66152,7 +66163,7 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "4",
+                "home": "5",
                 "away": "35"
               },
               {
