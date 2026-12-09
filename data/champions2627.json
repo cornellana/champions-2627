@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:03:20Z",
+  "lastUpdated": "2026-12-09T20:04:27Z",
   "season": "2026-27",
   "competition": "UEFA Champions League",
   "matchDays": [
@@ -66477,11 +66477,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Emirates Stadium",
           "venueCity": "London",
@@ -66901,22 +66901,33 @@
                 }
               ]
             },
-            "events": null,
+            "events": [
+              {
+                "id": "56246953_1",
+                "type": "GOAL",
+                "minute": 2,
+                "extraTime": null,
+                "playerName": "Kylian Mbappé",
+                "relatedPlayer": "Yan Diomande",
+                "teamName": "Real Madrid",
+                "text": null
+              }
+            ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "100",
-                "away": "0"
+                "home": "42.9",
+                "away": "57.1"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
@@ -66950,13 +66961,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "1",
-                "away": "0"
+                "home": "12",
+                "away": "15"
               },
               {
                 "key": "passPct",
                 "home": "1.0",
-                "away": "0.0"
+                "away": "0.9"
               }
             ],
             "penalties": null
@@ -66977,7 +66988,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "In Progress",
           "stadium": "Signal Iduna Park",
           "venueCity": "Aue",
@@ -67464,13 +67475,13 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Raiffeisen Arena (Linz)",
           "venueCity": "Linz",
           "details": {
             "homeLineup": {
-              "formation": "3-4-1-2",
+              "formation": "5-3-2",
               "players": [
                 {
                   "id": "224704",
@@ -67509,13 +67520,40 @@
                   "athleteID": "283026"
                 },
                 {
+                  "id": "365165",
+                  "jersey": 25,
+                  "name": "Yvan Dibango",
+                  "position": "LB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "365165"
+                },
+                {
+                  "id": "286853",
+                  "jersey": 20,
+                  "name": "Kasper Jørgensen",
+                  "position": "RB",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "286853"
+                },
+                {
                   "id": "290638",
                   "jersey": 6,
                   "name": "Melayro Bogarde",
-                  "position": "CM-L",
+                  "position": "CM",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "290638"
+                },
+                {
+                  "id": "318956",
+                  "jersey": 7,
+                  "name": "Samuel Adeniran",
+                  "position": "CM-L",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "318956"
                 },
                 {
                   "id": "193294",
@@ -67530,37 +67568,10 @@
                   "id": "273480",
                   "jersey": 10,
                   "name": "Robert Ljubicic",
-                  "position": "AM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "273480"
-                },
-                {
-                  "id": "365165",
-                  "jersey": 25,
-                  "name": "Yvan Dibango",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "365165"
-                },
-                {
-                  "id": "286853",
-                  "jersey": 20,
-                  "name": "Kasper Jørgensen",
-                  "position": "RM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "286853"
-                },
-                {
-                  "id": "318956",
-                  "jersey": 7,
-                  "name": "Samuel Adeniran",
                   "position": "CF-L",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "318956"
+                  "athleteID": "273480"
                 },
                 {
                   "id": "340760",
@@ -67933,7 +67944,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Stade Bollaert-Delelis",
           "venueCity": "Lens",
@@ -68348,8 +68359,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "12.5",
-                "away": "87.5"
+                "home": "23.5",
+                "away": "76.5"
               },
               {
                 "key": "totalShots",
@@ -68368,7 +68379,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "0",
+                "home": "1",
                 "away": "1"
               },
               {
@@ -68394,12 +68405,12 @@
               {
                 "key": "accuratePasses",
                 "home": "0",
-                "away": "5"
+                "away": "7"
               },
               {
                 "key": "passPct",
                 "home": "0.0",
-                "away": "0.7"
+                "away": "0.5"
               }
             ],
             "penalties": null
@@ -68420,7 +68431,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "1'",
+          "clock": "2'",
           "statusText": "First Half",
           "stadium": "Anfield",
           "venueCity": "Liverpool",
@@ -68438,22 +68449,22 @@
                   "athleteID": "196876"
                 },
                 {
-                  "id": "102053",
-                  "jersey": 2,
-                  "name": "Joe Gomez",
-                  "position": "CD-L",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "102053"
-                },
-                {
                   "id": "355980",
                   "jersey": 5,
                   "name": "Jérémy Jacquet",
-                  "position": "CD-R",
+                  "position": "CD-L",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "355980"
+                },
+                {
+                  "id": "270821",
+                  "jersey": 33,
+                  "name": "Ronald Araujo",
+                  "position": "CD-R",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "270821"
                 },
                 {
                   "id": "226177",
@@ -68465,13 +68476,13 @@
                   "athleteID": "226177"
                 },
                 {
-                  "id": "270821",
-                  "jersey": 33,
-                  "name": "Ronald Araujo",
+                  "id": "102053",
+                  "jersey": 2,
+                  "name": "Joe Gomez",
                   "position": "RB",
                   "isStarter": true,
                   "events": null,
-                  "athleteID": "270821"
+                  "athleteID": "102053"
                 },
                 {
                   "id": "303748",
@@ -68483,22 +68494,22 @@
                   "athleteID": "303748"
                 },
                 {
-                  "id": "249299",
-                  "jersey": 10,
-                  "name": "Alexis Mac Allister",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null,
-                  "athleteID": "249299"
-                },
-                {
                   "id": "356075",
                   "jersey": 42,
                   "name": "Trey Nyoni",
-                  "position": "RM",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null,
                   "athleteID": "356075"
+                },
+                {
+                  "id": "249299",
+                  "jersey": 10,
+                  "name": "Alexis Mac Allister",
+                  "position": "RM",
+                  "isStarter": true,
+                  "events": null,
+                  "athleteID": "249299"
                 },
                 {
                   "id": "350661",
@@ -68844,8 +68855,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "40",
-                "away": "60"
+                "home": "38.5",
+                "away": "61.5"
               },
               {
                 "key": "totalShots",
@@ -68865,7 +68876,7 @@
               {
                 "key": "foulsCommitted",
                 "home": "0",
-                "away": "1"
+                "away": "2"
               },
               {
                 "key": "offsides",
@@ -68890,12 +68901,12 @@
               {
                 "key": "accuratePasses",
                 "home": "2",
-                "away": "4"
+                "away": "5"
               },
               {
                 "key": "passPct",
-                "home": "0.7",
-                "away": "0.8"
+                "home": "0.5",
+                "away": "0.7"
               }
             ],
             "penalties": null
@@ -68916,7 +68927,7 @@
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Philips Stadion",
           "venueCity": "Eindhoven",
@@ -69322,8 +69333,8 @@
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "72.7",
-                "away": "27.3"
+                "home": "39.4",
+                "away": "60.6"
               },
               {
                 "key": "totalShots",
@@ -69342,7 +69353,7 @@
               },
               {
                 "key": "foulsCommitted",
-                "home": "0",
+                "home": "2",
                 "away": "0"
               },
               {
@@ -69367,13 +69378,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "6",
-                "away": "0"
+                "home": "9",
+                "away": "15"
               },
               {
                 "key": "passPct",
-                "home": "0.8",
-                "away": "0.0"
+                "home": "0.7",
+                "away": "0.8"
               }
             ],
             "penalties": null
@@ -69390,11 +69401,11 @@
           "leg": null,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "aggregate": null,
           "shootout": null,
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "MHPArena",
           "venueCity": "Stuttgart",
@@ -69796,22 +69807,33 @@
                 }
               ]
             },
-            "events": null,
+            "events": [
+              {
+                "id": "56246978_1",
+                "type": "GOAL",
+                "minute": 3,
+                "extraTime": null,
+                "playerName": "Ayase Ueda",
+                "relatedPlayer": "Soriba Diaoune",
+                "teamName": "Lille",
+                "text": null
+              }
+            ],
             "teamStats": [
               {
                 "key": "possessionPct",
-                "home": "46.7",
-                "away": "53.3"
+                "home": "51.4",
+                "away": "48.6"
               },
               {
                 "key": "totalShots",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "shotsOnTarget",
                 "home": "0",
-                "away": "0"
+                "away": "1"
               },
               {
                 "key": "wonCorners",
@@ -69845,13 +69867,13 @@
               },
               {
                 "key": "accuratePasses",
-                "home": "14",
+                "home": "17",
                 "away": "13"
               },
               {
                 "key": "passPct",
-                "home": "1.0",
-                "away": "0.9"
+                "home": "0.9",
+                "away": "0.8"
               }
             ],
             "penalties": null
@@ -71001,15 +71023,15 @@
   ],
   "topScorers": [
     {
-      "player": "Erling Haaland",
-      "team": "Manchester City",
-      "goals": 6,
+      "player": "Kylian Mbappé",
+      "team": "Real Madrid",
+      "goals": 7,
       "penalties": 0,
       "athleteID": null
     },
     {
-      "player": "Kylian Mbappé",
-      "team": "Real Madrid",
+      "player": "Erling Haaland",
+      "team": "Manchester City",
       "goals": 6,
       "penalties": 0,
       "athleteID": null
@@ -71122,6 +71144,13 @@
     {
       "player": "Antonio Nusa",
       "team": "RB Leipzig",
+      "goals": 3,
+      "penalties": 0,
+      "athleteID": null
+    },
+    {
+      "player": "Ayase Ueda",
+      "team": "Lille",
       "goals": 3,
       "penalties": 0,
       "athleteID": null
@@ -71269,13 +71298,6 @@
     {
       "player": "Assane Diao",
       "team": "Como",
-      "goals": 2,
-      "penalties": 0,
-      "athleteID": null
-    },
-    {
-      "player": "Ayase Ueda",
-      "team": "Lille",
       "goals": 2,
       "penalties": 0,
       "athleteID": null
@@ -71439,6 +71461,12 @@
       "athleteID": null
     },
     {
+      "player": "Yan Diomande",
+      "team": "Real Madrid",
+      "goals": 2,
+      "athleteID": null
+    },
+    {
       "player": "Yvan Dibango",
       "team": "LASK",
       "goals": 2,
@@ -71513,12 +71541,6 @@
     {
       "player": "Aleksey Batrakov with a cross following a corner",
       "team": "Galatasaray",
-      "goals": 1,
-      "athleteID": null
-    },
-    {
-      "player": "Alexander Isak",
-      "team": "Liverpool",
       "goals": 1,
       "athleteID": null
     }
